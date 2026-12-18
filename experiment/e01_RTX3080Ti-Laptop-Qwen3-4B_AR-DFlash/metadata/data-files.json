@@ -1,0 +1,8 @@
+{
+  "target": "data/models/Qwen3-4B",
+  "draft": "data/models/Qwen3-4B-DFlash-b16",
+  "prompt": {
+    "path": "data/prompts/explain-gpu-en.txt",
+    "sha256": "bcd72d7681981e8d20b5c0335c2dd1089640c968b8ddee39e136e1934ec193cb"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "environment": "metadata/host-*.json",
+  "check": "logs/check-*.log",
+  "ar": "logs/ar-*.log",
+  "smoke": "inference_responses/*_smoke-*.json",
+  "smoke_log": "logs/smoke-*.log",
+  "dflash": "logs/dflash-*.log"
+}

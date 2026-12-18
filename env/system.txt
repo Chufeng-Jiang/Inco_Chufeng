@@ -1,0 +1,80 @@
+2026-12-17T00:26:47-05:00
+Linux Chufeng 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+Thu Dec 17 00:26:48 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.47.03              KMD Version: 610.60        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 ...    On  |   00000000:01:00.0  On |                  N/A |
+| N/A   71C    P8             19W /   90W |    4041MiB /  16384MiB |     23%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A          100452      C   /python3.12                           N/A      |
++-----------------------------------------------------------------------------------------+
+name, compute_cap, memory.free [MiB], clocks.current.sm [MHz]
+NVIDIA GeForce RTX 3080 Ti Laptop GPU, 8.6, 12133 MiB, 210 MHz
+NVIDIA Nsight Systems version 2024.6.2.225-246235244400v0
+bin
+cuda
+cuda-12
+cuda-12.8
+etc
+games
+include
+lib
+man
+sbin
+share
+src
+nvidia
+uv 0.11.29 (x86_64-unknown-linux-gnu)
+Python 3.10.12
+AI Compiler
+AI_infra
+APLOS
+Alpaca
+Austin
+CSI
+FlexEngine
+GPU_Mode
+Heterogpu
+ISS
+Inco
+InfiniTensor
+JointKV
+KnowVideo
+LLM RL
+PE
+Proposal
+Research_Projects
+SplitFleet
+agent-file-sharing-security
+llvm-project
+micro
+multilingual-evidence-order-experiments
+profiling
+tokenspeed
+/home/chufeng/.cache/uv/archive-v0/5Bjer1E4nSR1bIY-/sglang_kernel-0.4.12.dist-info
+/home/chufeng/.cache/uv/archive-v0/6g_w-iARLun6uNbo/sglang_kernel-0.4.6.post1.dist-info
+/home/chufeng/.cache/uv/archive-v0/tQVtgHPA_-0g5Clc/sglang-0.0.0.dev1+g0881c2858.dist-info

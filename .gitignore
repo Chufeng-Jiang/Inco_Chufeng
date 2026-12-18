@@ -1,0 +1,6 @@
+/data/**/*.md
+/env/**/*.md
+/experiment/**/*.md
+/models/**/*.md
+/*.md
+/experiment/old/
