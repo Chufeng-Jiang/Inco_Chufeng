@@ -1,0 +1,55 @@
+These are fictional field notes from Riverside Library. The team is reviewing the computer lab.
+Week 1, Monday. Staff counted 53 visitors before lunch. The average wait was 11 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 1, Tuesday. Staff counted 66 visitors before lunch. The average wait was 18 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 1, Wednesday. Staff counted 48 visitors before lunch. The average wait was 10 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 1, Thursday. Staff counted 61 visitors before lunch. The average wait was 17 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 1, Friday. Staff counted 43 visitors before lunch. The average wait was 9 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 2, Monday. Staff counted 56 visitors before lunch. The average wait was 16 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 2, Tuesday. Staff counted 69 visitors before lunch. The average wait was 8 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 2, Wednesday. Staff counted 51 visitors before lunch. The average wait was 15 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 2, Thursday. Staff counted 64 visitors before lunch. The average wait was 7 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 2, Friday. Staff counted 46 visitors before lunch. The average wait was 14 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 3, Monday. Staff counted 59 visitors before lunch. The average wait was 6 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 3, Tuesday. Staff counted 41 visitors before lunch. The average wait was 13 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 3, Wednesday. Staff counted 54 visitors before lunch. The average wait was 5 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 3, Thursday. Staff counted 67 visitors before lunch. The average wait was 12 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 3, Friday. Staff counted 49 visitors before lunch. The average wait was 4 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 4, Monday. Staff counted 62 visitors before lunch. The average wait was 11 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 4, Tuesday. Staff counted 44 visitors before lunch. The average wait was 18 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 4, Wednesday. Staff counted 57 visitors before lunch. The average wait was 10 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 4, Thursday. Staff counted 70 visitors before lunch. The average wait was 17 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 4, Friday. Staff counted 52 visitors before lunch. The average wait was 9 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 5, Monday. Staff counted 65 visitors before lunch. The average wait was 16 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 5, Tuesday. Staff counted 47 visitors before lunch. The average wait was 8 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 5, Wednesday. Staff counted 60 visitors before lunch. The average wait was 15 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 5, Thursday. Staff counted 42 visitors before lunch. The average wait was 7 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 5, Friday. Staff counted 55 visitors before lunch. The average wait was 14 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 6, Monday. Staff counted 68 visitors before lunch. The average wait was 6 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 6, Tuesday. Staff counted 50 visitors before lunch. The average wait was 13 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 6, Wednesday. Staff counted 63 visitors before lunch. The average wait was 5 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 6, Thursday. Staff counted 45 visitors before lunch. The average wait was 12 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 6, Friday. Staff counted 58 visitors before lunch. The average wait was 4 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 7, Monday. Staff counted 40 visitors before lunch. The average wait was 11 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 7, Tuesday. Staff counted 53 visitors before lunch. The average wait was 18 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 7, Wednesday. Staff counted 66 visitors before lunch. The average wait was 10 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 7, Thursday. Staff counted 48 visitors before lunch. The average wait was 17 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 7, Friday. Staff counted 61 visitors before lunch. The average wait was 9 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 8, Monday. Staff counted 43 visitors before lunch. The average wait was 16 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 8, Tuesday. Staff counted 56 visitors before lunch. The average wait was 8 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 8, Wednesday. Staff counted 69 visitors before lunch. The average wait was 15 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 8, Thursday. Staff counted 51 visitors before lunch. The average wait was 7 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 8, Friday. Staff counted 64 visitors before lunch. The average wait was 14 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 9, Monday. Staff counted 46 visitors before lunch. The average wait was 6 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 9, Tuesday. Staff counted 59 visitors before lunch. The average wait was 13 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 9, Wednesday. Staff counted 41 visitors before lunch. The average wait was 5 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 9, Thursday. Staff counted 54 visitors before lunch. The average wait was 12 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 9, Friday. Staff counted 67 visitors before lunch. The average wait was 4 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 10, Monday. Staff counted 49 visitors before lunch. The average wait was 11 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 10, Tuesday. Staff counted 62 visitors before lunch. The average wait was 18 minutes. A volunteer recorded 4 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 10, Wednesday. Staff counted 44 visitors before lunch. The average wait was 10 minutes. A volunteer recorded 1 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 10, Thursday. Staff counted 57 visitors before lunch. The average wait was 17 minutes. A volunteer recorded 2 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+Week 10, Friday. Staff counted 70 visitors before lunch. The average wait was 9 minutes. A volunteer recorded 3 comments about long waits for a workstation. The afternoon shift did not collect comparable data.
+
+End of notes.
+Question: How could Riverside Library test whether a reservation system reduces long waits for a workstation? Explain the trial design, the comparison group, and the measures of success in plain English.
+Answer:

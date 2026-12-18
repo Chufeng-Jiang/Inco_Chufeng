@@ -122,11 +122,89 @@ def smoke_payload():
         temperature=0, max_new_tokens=128, ignore_eos=True))
 
 
+def server_args(mode, cap, interval):
+    args = [sys.executable, "-m", "sglang.launch_server", "--model-path", str(MODELS / PAIR["target"])]
+    args += f"""--host 127.0.0.1 --port 31846 --tp-size 1 --dtype bfloat16 --kv-cache-dtype bf16
+    --attention-backend flashinfer --mem-fraction-static 0.75 --context-length 4096 --max-total-tokens 5120
+    --max-running-requests {cap} --cuda-graph-max-bs-decode {cap} --cuda-graph-backend-decode full
+    --cuda-graph-bs-prefill 4 8 32 64 128 512 1024 2048 --disable-radix-cache --random-seed 731
+    --decode-log-interval {interval} --enable-metrics""".split()
+    if mode == "dflash":
+        args += ["--speculative-algorithm", "DFLASH",
+                 "--speculative-draft-model-path", str(MODELS / PAIR["draft"]),
+                 "--speculative-draft-attention-backend", "flashinfer",
+                 "--speculative-draft-kv-cache-dtype", "bf16"]
+    return args
+
+
+def profile_ar34(stamp):
+    import profiler
+    require(not list(Path("traces").glob("ar-bs[34]-*.gz")), "Preserve existing AR traces")
+    Path("raw").mkdir(exist_ok=True)
+    models()
+    report=dict(host=platform.node(),python=sys.version,stamp=stamp)
+    check(report)
+    write(HERE/f"metadata/host-{stamp}.json",report)
+    args=server_args("ar",4,1000)+["--cuda-graph-bs-decode","1","2","3","4"]
+    write(HERE/f"metadata/launch-{stamp}.json",dict(args=args,batches=[3,4],prompt="512A repeated",sampling=profiler.payload()["sampling_params"]))
+    query="timestamp,temperature.gpu,clocks.sm,clocks.mem,power.draw,memory.used,clocks_event_reasons.sw_thermal_slowdown,clocks_event_reasons.hw_thermal_slowdown"
+    with open(f"raw/gpu-{stamp}.csv","x") as out:
+        proc=subprocess.Popen(["nvidia-smi","--query-gpu="+query,"--format=csv,nounits","-lms","250"],stdout=out)
+        try:
+            profiler.server("ar",True,stamp,args,(3,4),pause=25)
+        finally:
+            proc.terminate()
+            proc.wait()
+
 def main(mode, stamp):
+    if mode=='full-counters':
+        return subprocess.run(['bash','scripts/full_counters.sh'],check=True)
+    if mode=='full-offline':
+        import full_analysis
+        return full_analysis.run()
+    if mode in ('e2e','e2e-offline'):
+        if mode=='e2e':
+            import e2e
+            e2e.run(stamp,server_args)
+        import e2e_analysis
+        return e2e_analysis.run()
+    if mode == "capacity-offline":
+        import capacity
+        return capacity.offline()
+    if mode in ("capacity","capacity-ar","capacity-dflash"):
+        import capacity
+        return capacity.run(stamp,server_args,mode.partition("-")[2] or None)
+    if mode == "counters":
+        subprocess.run(["bash","scripts/counters.sh"],check=True)
+        return
+    if mode == "counters-offline":
+        import counter_analysis
+        return counter_analysis.run()
+    if mode == "profile-ar34":
+        return profile_ar34(stamp)
+    if mode == "profile-matrix-pin":
+        import profile_matrix
+        return profile_matrix.pin()
+    if mode == "profile-matrix-offline":
+        import profile_matrix
+        return profile_matrix.run()
+    if mode == "profile-grid":
+        import projection_grid
+        return projection_grid.run()
+
+    if mode.startswith("profile-"):
+        import profiler
+        if mode == "profile-all":
+            main("check",stamp)
+        return profiler.run(mode.removeprefix("profile-"),stamp,server_args)
+
     if mode == "check":
         report = dict(timestamp=datetime.now(timezone.utc).isoformat(), hostname=platform.node(), os=platform.platform(),
             cpu=next((s.split(":",1)[1].strip() for s in Path("/proc/cpuinfo").read_text().splitlines() if s.startswith("model name")), platform.machine()), status="failed")
         try:
+            import benchmark
+            benchmark.inputs()
+            smoke_payload()
             check(report)
             report["status"] = "passed"
         except Exception as e:
@@ -152,24 +230,20 @@ def main(mode, stamp):
         print(dest)
         print(json.dumps(result, ensure_ascii=False, indent=2))
         require(result.get("meta_info", {}).get("completion_tokens") == 128, "Unexpected completion length")
-    elif mode in ("ar", "dflash"):
+    elif mode in ("bench-ar", "bench-dflash", "offline", "all"):
+        import benchmark
+        benchmark.run(mode, stamp)
+    elif mode in ("ar", "dflash", "serve-ar", "serve-dflash"):
+        formal = mode.startswith("serve-")
+        mode = mode.removeprefix("serve-")
+        cap, interval = (2, 1000) if formal else (1, 1)
         require(LOCK.is_file(), "Run bash run.sh check first")
         models()
-        args = [sys.executable, "-m", "sglang.launch_server", "--model-path", str(MODELS / PAIR["target"])]
-        args += """--host 127.0.0.1 --port 31846 --tp-size 1 --dtype bfloat16 --kv-cache-dtype bf16
-        --attention-backend flashinfer --mem-fraction-static 0.75 --context-length 4096 --max-total-tokens 5120
-        --max-running-requests 1 --cuda-graph-max-bs-decode 1 --cuda-graph-backend-decode full
-        --cuda-graph-bs-prefill 4 8 32 64 128 512 1024 2048 --disable-radix-cache --random-seed 731
-        --decode-log-interval 1 --enable-metrics""".split()
-        if mode == "dflash":
-            args += ["--speculative-algorithm", "DFLASH",
-                     "--speculative-draft-model-path", str(MODELS / PAIR["draft"]),
-                     "--speculative-draft-attention-backend", "flashinfer",
-                     "--speculative-draft-kv-cache-dtype", "bf16"]
+        args = server_args(mode, cap, interval)
         print(args, flush=True)
         os.execv(sys.executable, args)
     else:
-        sys.exit("Usage: bash run.sh [check|ar|dflash|smoke]")
+        sys.exit("Usage: bash run.sh [check|ar|dflash|smoke|serve-ar|serve-dflash|bench-ar|bench-dflash|offline|all|profile-grid|profile-ar34|profile-matrix|profile-matrix-pin|profile-matrix-offline|profile-plan|profile-all|profile-{serve-,warmup-,capture-,offline-}{dflash,ar}|profile-{dflash,ar}]")
 
 
 if __name__ == "__main__":

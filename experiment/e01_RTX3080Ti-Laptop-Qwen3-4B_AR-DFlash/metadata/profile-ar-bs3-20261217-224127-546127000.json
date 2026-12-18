@@ -1,0 +1,12 @@
+{
+  "activities": [
+    "CPU",
+    "GPU"
+  ],
+  "profile_by_stage": true,
+  "num_steps": 2,
+  "record_shapes": true,
+  "with_stack": false,
+  "output_dir": "/home/chufeng/Desktop/profiling/experiment/e02_RTX3080Ti-Laptop-Qwen3-4B_AR-BS3-4-Rerun/traces",
+  "profile_prefix": "ar-bs3"
+}

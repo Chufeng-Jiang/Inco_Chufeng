@@ -1,0 +1,2 @@
+https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/model-00005-of-00005.safetensors {'rfilename': 'model-00005-of-00005.safetensors', 'blobId': '7bbb0cbc623d70925a3a82b301a99cb52ac9ed5b', 'size': 1244659840, 'lfs': {'sha256': '20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff', 'size': 1244659840, 'pointerSize': 135}}
+SHA256 OK via .venv python

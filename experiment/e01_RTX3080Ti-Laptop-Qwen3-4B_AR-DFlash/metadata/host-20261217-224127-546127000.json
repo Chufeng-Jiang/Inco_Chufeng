@@ -1,0 +1,40 @@
+{
+  "host": "Chufeng",
+  "python": "3.12.2",
+  "stamp": "20261217-224127-546127000",
+  "sglang_commit": "fd8c58b44defdded3b9238fc13e06c73f59dbdd4",
+  "sglang_version": "0.0.0.dev1+gfd8c58b44",
+  "torch": "2.15.0+cu132",
+  "cuda_build": "13.2",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3080 Ti Laptop GPU",
+    "architecture": "SM86",
+    "sm_count": 58,
+    "vram_bytes": 17179344896,
+    "visible": "0",
+    "driver": "610.60",
+    "power_limit_w": 104.75
+  },
+  "models": {
+    "target": {
+      "repo_id": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "directory": "Qwen3-4B",
+      "config_sha256": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+      "weights_sha256": {
+        "model-00001-of-00003.safetensors": "328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223",
+        "model-00002-of-00003.safetensors": "6cd087b316306a68c562436b5492edbcf6e16c6dba3a1308279caa5a58e21ca5",
+        "model-00003-of-00003.safetensors": "e4bf436957184f4eeb86a80e9db394503f1f56446b2e6b7edeac5b81470f4ca1"
+      }
+    },
+    "draft": {
+      "repo_id": "z-lab/Qwen3-4B-DFlash-b16",
+      "revision": "b74e3a329c4d963783143b1e970d95b002be72bd",
+      "directory": "Qwen3-4B-DFlash-b16",
+      "config_sha256": "2de97cdf48f429628074d229d024753f1ea02b575732983d6ed2bc882bbd63c8",
+      "weights_sha256": {
+        "model.safetensors": "a21d0ffe5970c84e9a0710ccb12087d1a4bcbedf979e623476c92c9d005a9cd4"
+      }
+    }
+  }
+}

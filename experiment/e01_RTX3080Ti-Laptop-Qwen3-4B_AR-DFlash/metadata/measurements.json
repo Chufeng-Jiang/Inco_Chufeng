@@ -1,1 +1,34 @@
-{}
+{
+  "ar": {
+    "path": "traces/ar-1797563283.370846-TP-0-DECODE.trace.json.gz",
+    "sha256": "f7e760d38b5af61449f1ece37cc53e11eca9b0c0af3d1e55b49c88fa658430bc"
+  },
+  "dflash": {
+    "path": "traces/dflash-1797560337.1080189-TP-0-DECODE.trace.json.gz",
+    "sha256": "3011435bf22a0dcb91cad529ab2c8b69f66fcbdb830690ee49f3657d696cfaf9"
+  },
+  "ar-bs2": {
+    "path": "traces/ar-bs2-1797564997.679057-TP-0-DECODE.trace.json.gz",
+    "sha256": "0db486a3c2f05cf4f55fd9d8a6ac25016f8ade652037854237a1b3a163b94842"
+  },
+  "ar-bs3": {
+    "path": "traces/ar-bs3-1797565364.3080165-TP-0-DECODE.trace.json.gz",
+    "sha256": "6fbfed8ceb136cbf2670bde3b0a3a987c525f475de106434db16edf4c42528f7"
+  },
+  "ar-bs4": {
+    "path": "traces/ar-bs4-1797565397.376967-TP-0-DECODE.trace.json.gz",
+    "sha256": "7edaeab46778f283d09b60a523842edd8829cca31e25521f697981ed27ffc96b"
+  },
+  "dflash-bs2": {
+    "path": "traces/dflash-bs2-1797564923.491885-TP-0-DECODE.trace.json.gz",
+    "sha256": "42f723cba4b0b8c6256160958bbfce9cab73777fb7bd32e15d7d143e652f830a"
+  },
+  "dflash-bs3": {
+    "path": "traces/dflash-bs3-1797564930.04103-TP-0-DECODE.trace.json.gz",
+    "sha256": "7347edae3632012fead8f63465d2ef4012021680232e9eee26378ed34a798ff5"
+  },
+  "dflash-bs4": {
+    "path": "traces/dflash-bs4-1797564936.1677222-TP-0-DECODE.trace.json.gz",
+    "sha256": "a4268ceb746cba23fae5d2d3a605e4cc9bc5d8781765d2f1e3a5e4afc67ec2a7"
+  }
+}

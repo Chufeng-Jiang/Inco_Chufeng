@@ -1,0 +1,5 @@
+Start profiling.
+
+dflash capture {'prompt_tokens': 512, 'completion_tokens': 128, 'cached_tokens': 0, 'spec_verify_ct': 54, 'spec_accept_length': 2.3703703703703702}
+traces/dflash-1797560337.1080189-TP-0-DECODE.trace.json.gz
+traces/dflash-1797560337.1080189-TP-0-EXTEND.trace.json.gz

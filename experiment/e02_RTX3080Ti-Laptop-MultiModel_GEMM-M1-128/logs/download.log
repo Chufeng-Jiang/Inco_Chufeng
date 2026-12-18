@@ -1,0 +1,7 @@
+https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/config.json {'rfilename': 'config.json', 'blobId': 'd46195ac87f837ad233d02b2f80f148bf7c005e0', 'size': 728}
+config.json OK
+https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/model.safetensors.index.json {'rfilename': 'model.safetensors.index.json', 'blobId': '2b85c00f1b118961cd7a477e2bba0fe197a4ce1a', 'size': 32878}
+{'model-00001-of-00005.safetensors'}
+model.safetensors.index.json OK
+https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/model-00001-of-00005.safetensors {'rfilename': 'model-00001-of-00005.safetensors', 'blobId': '8d46cf470aff053c27fd6d956d4d69af9460bd2a', 'size': 3996250744, 'lfs': {'sha256': '31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f', 'size': 3996250744, 'pointerSize': 135}}
+model-00001-of-00005.safetensors OK

@@ -1,0 +1,32 @@
+Thu Dec 17 23:15:21 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.47.03              KMD Version: 610.60        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 ...    On  |   00000000:01:00.0  On |                  N/A |
+| N/A   68C    P8             20W /   96W |    2645MiB /  16384MiB |     36%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+capacity-dflash-20261217-231521-173730530 ['/home/chufeng/Desktop/profiling/.venv/bin/python', '-m', 'sglang.launch_server', '--model-path', '/home/chufeng/Desktop/profiling/data/models/Qwen3-4B', '--host', '127.0.0.1', '--port', '31846', '--tp-size', '1', '--dtype', 'bfloat16', '--kv-cache-dtype', 'bf16', '--attention-backend', 'flashinfer', '--mem-fraction-static', '0.79', '--context-length', '4608', '--max-total-tokens', '17920', '--max-running-requests', '4', '--cuda-graph-max-bs-decode', '4', '--cuda-graph-backend-decode', 'full', '--cuda-graph-bs-prefill', '4', '8', '32', '64', '128', '512', '1024', '2048', '--disable-radix-cache', '--random-seed', '731', '--decode-log-interval', '1', '--enable-metrics', '--speculative-algorithm', 'DFLASH', '--speculative-draft-model-path', '/home/chufeng/Desktop/profiling/data/models/Qwen3-4B-DFlash-b16', '--speculative-draft-attention-backend', 'flashinfer', '--speculative-draft-kv-cache-dtype', 'bf16', '--cuda-graph-bs-decode', '1', '2', '3', '4', '--chunked-prefill-size', '2048']
+capacity-dflash-20261217-231521-173730530 request 1797567386.5067055
+{'prompt_tokens': 4096, 'completion_tokens': 128, 'cached_tokens': 0, 'num_retractions': 0, 'spec_verify_ct': 58, 'e2e_latency': 15.98640957698808}
+{'prompt_tokens': 4096, 'completion_tokens': 128, 'cached_tokens': 0, 'num_retractions': 0, 'spec_verify_ct': 58, 'e2e_latency': 15.987007250994793}
+{'prompt_tokens': 4096, 'completion_tokens': 128, 'cached_tokens': 0, 'num_retractions': 0, 'spec_verify_ct': 58, 'e2e_latency': 15.987088378999033}
+{'prompt_tokens': 4096, 'completion_tokens': 128, 'cached_tokens': 0, 'num_retractions': 0, 'spec_verify_ct': 58, 'e2e_latency': 15.98717839200981}
+capacity-ar-20261217-231521-173730530 ['/home/chufeng/Desktop/profiling/.venv/bin/python', '-m', 'sglang.launch_server', '--model-path', '/home/chufeng/Desktop/profiling/data/models/Qwen3-4B', '--host', '127.0.0.1', '--port', '31846', '--tp-size', '1', '--dtype', 'bfloat16', '--kv-cache-dtype', 'bf16', '--attention-backend', 'flashinfer', '--mem-fraction-static', '0.79', '--context-length', '4608', '--max-total-tokens', '17920', '--max-running-requests', '4', '--cuda-graph-max-bs-decode', '4', '--cuda-graph-backend-decode', 'full', '--cuda-graph-bs-prefill', '4', '8', '32', '64', '128', '512', '1024', '2048', '--disable-radix-cache', '--random-seed', '731', '--decode-log-interval', '1', '--enable-metrics', '--cuda-graph-bs-decode', '1', '2', '3', '4', '--chunked-prefill-size', '2048']
+capacity-ar-20261217-231521-173730530 request 1797567475.5871513
+{'prompt_tokens': 4096, 'completion_tokens': 128, 'cached_tokens': 0, 'num_retractions': 0, 'spec_verify_ct': None, 'e2e_latency': 9.024317788993358}
+{'prompt_tokens': 4096, 'completion_tokens': 128, 'cached_tokens': 0, 'num_retractions': 0, 'spec_verify_ct': None, 'e2e_latency': 9.024775856989436}
+{'prompt_tokens': 4096, 'completion_tokens': 128, 'cached_tokens': 0, 'num_retractions': 0, 'spec_verify_ct': None, 'e2e_latency': 9.024841280013788}
+{'prompt_tokens': 4096, 'completion_tokens': 128, 'cached_tokens': 0, 'num_retractions': 0, 'spec_verify_ct': None, 'e2e_latency': 9.024891053006286}

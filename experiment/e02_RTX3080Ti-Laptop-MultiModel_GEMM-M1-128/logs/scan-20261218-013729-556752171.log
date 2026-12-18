@@ -1,0 +1,51 @@
+Chufeng 3.12.2 (main, Feb 25 2024, 04:38:01) [Clang 17.0.6 ] 2.15.0+cu132 13.2 _CudaDeviceProperties(name='NVIDIA GeForce RTX 3080 Ti Laptop GPU', major=8, minor=6, total_memory=16383MB, multi_processor_count=58, uuid=d0ad2716-9bfd-9ea0-d588-3fb4c5f6d550, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=4MB) 731
+Fri Dec 18 01:37:32 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.47.03              KMD Version: 610.60        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 ...    On  |   00000000:01:00.0 Off |                  N/A |
+| N/A   63C    P8             14W /   90W |    1728MiB /  16384MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+USDT:2026-12-18 01:37:40 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:37:40 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+4B-QKV 6144 2560 9
+USDT:2026-12-18 01:37:44 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:37:44 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+4B-O 2560 4096 9
+USDT:2026-12-18 01:37:48 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:37:48 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+4B-GateUp 19456 2560 9
+USDT:2026-12-18 01:37:52 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:37:52 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+4B-Down 2560 9728 9
+USDT:2026-12-18 01:37:59 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:38:00 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+4B-LMHead 151936 2560 9
+USDT:2026-12-18 01:38:07 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:38:07 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+8B-QKV 6144 4096 9
+USDT:2026-12-18 01:38:11 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:38:11 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+8B-O 4096 4096 9
+USDT:2026-12-18 01:38:15 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:38:15 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+8B-GateUp 24576 4096 9
+USDT:2026-12-18 01:38:19 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:38:19 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+8B-Down 4096 12288 9
+USDT:2026-12-18 01:38:29 779008:779008 SyncActivityProfilerHandler.cpp:39] profiler_start
+USDT:2026-12-18 01:38:30 779008:779008 SyncActivityProfilerHandler.cpp:46] profiler_stop
+8B-LMHead 151936 4096 9

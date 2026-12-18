@@ -1,0 +1,19 @@
+{
+  "timing": "raw/*.json",
+  "gpu": "raw/*gpu*.csv",
+  "trace": "traces/*.json.gz",
+  "ncu": "traces/boundary.ncu-rep",
+  "export": "raw/boundary.csv",
+  "results": "tables/*.csv",
+  "points": "tables/points.json",
+  "plots": "figures/*.png",
+  "report": "reports/results.md",
+  "logs": "logs/*.log",
+  "verify_raw": "raw/live-*",
+  "verify_logs": "logs/verify-*.log",
+  "verify_traces": "traces/live-*.ncu-rep",
+  "verify_summary": "tables/verify-*.csv",
+  "verify_plot": "figures/verify.png",
+  "verify_report": "reports/verify.md",
+  "verify_runs": "metadata/live.json"
+}

@@ -1,0 +1,77 @@
+series,first,last,blocks,kernel,grid,block,reductions
+4B-QKV,1,1,768,"void gemv2T_kernel_val<int, int, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, float, 128, 16, 4, 4, false, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16>, float>, float, float)","[768, 1, 1]","[128, 1, 1]",0
+4B-QKV,2,16,96,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"[96, 1, 1]","[128, 1, 1]",0
+4B-QKV,17,21,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[48, 1, 1]","[128, 1, 1]",0
+4B-QKV,22,30,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,"[48, 1, 1]","[128, 1, 1]",0
+4B-QKV,31,54,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[48, 1, 1]","[128, 1, 1]",0
+4B-QKV,55,57,48,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_128x64_64x3_tn_align2>(cutlass_80_tensorop_bf16_s16816gemm_bf16_128x64_64x3_tn_align2::Params),"[8, 6, 1]","[128, 1, 1]",0
+4B-QKV,58,63,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[48, 1, 1]","[128, 1, 1]",0
+4B-QKV,64,64,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,"[48, 1, 1]","[128, 1, 1]",0
+4B-QKV,65,72,96,ampere_bf16_s16816gemm_bf16_64x128_ldg8_f2f_stages_32x6_tn,"[96, 1, 1]","[128, 1, 1]",0
+4B-QKV,73,128,96,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,"[48, 2, 1]","[128, 1, 1]",0
+4B-O,1,1,480,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),"[8, 20, 3]","[32, 1, 1]",1
+4B-O,2,16,40,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"[40, 1, 1]","[128, 1, 1]",0
+4B-O,17,34,20,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,"[20, 1, 1]","[128, 1, 1]",0
+4B-O,35,56,40,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),"[8, 5, 1]","[128, 1, 1]",0
+4B-O,57,63,48,void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_s16816gemm_bf16_256x64_32x4_tn_align8::Params),"[8, 2, 3]","[128, 1, 1]",1
+4B-O,64,64,40,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[20, 1, 2]","[128, 1, 1]",0
+4B-O,65,82,80,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[20, 2, 2]","[128, 1, 1]",0
+4B-O,83,90,50,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn,"[10, 1, 5]","[256, 1, 1]",1
+4B-O,91,128,40,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,"[20, 2, 1]","[128, 1, 1]",0
+4B-GateUp,1,1,608,ampere_bf16_s16816gemm_bf16_64x64_ldg8_f2f_stages_64x5_tn,"[304, 1, 2]","[128, 1, 1]",0
+4B-GateUp,2,16,320,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params),"[8, 10, 4]","[128, 1, 1]",1
+4B-GateUp,17,26,152,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_tn,"[152, 1, 1]","[64, 1, 1]",0
+4B-GateUp,27,39,456,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x64_32x6_tn_align8::Params),"[8, 19, 3]","[128, 1, 1]",0
+4B-GateUp,40,64,76,ampere_bf16_s16816gemm_bf16_256x64_ldg8_f2f_tn,"[76, 1, 1]","[128, 1, 1]",0
+4B-GateUp,65,128,152,ampere_bf16_s16816gemm_bf16_128x128_ldg8_f2f_stages_32x5_tn,"[152, 1, 1]","[128, 1, 1]",0
+4B-Down,1,1,480,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),"[8, 20, 3]","[32, 1, 1]",1
+4B-Down,2,16,40,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"[40, 1, 1]","[128, 1, 1]",0
+4B-Down,17,34,20,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,"[20, 1, 1]","[128, 1, 1]",0
+4B-Down,35,56,520,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,"[20, 1, 26]","[128, 1, 1]",0
+4B-Down,57,63,48,void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_s16816gemm_bf16_256x64_32x4_tn_align8::Params),"[8, 2, 3]","[128, 1, 1]",1
+4B-Down,64,64,40,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[20, 1, 2]","[128, 1, 1]",0
+4B-Down,65,82,70,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn,"[10, 1, 7]","[256, 1, 1]",1
+4B-Down,83,128,50,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn,"[10, 1, 5]","[256, 1, 1]",1
+4B-LMHead,1,1,18992,"void gemv2T_kernel_val<int, int, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, float, 128, 16, 4, 4, false, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16>, float>, float, float)","[18992, 1, 1]","[128, 1, 1]",0
+4B-LMHead,2,16,2374,ampere_bf16_s16816gemm_bf16_64x64_ldg8_f2f_stages_64x6_tn,"[2374, 1, 1]","[128, 1, 1]",0
+4B-LMHead,17,64,1187,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,"[1187, 1, 1]","[128, 1, 1]",0
+4B-LMHead,65,128,600,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params),"[8, 75, 1]","[256, 1, 1]",0
+8B-QKV,1,1,1152,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),"[8, 48, 3]","[32, 1, 1]",1
+8B-QKV,2,16,96,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"[96, 1, 1]","[128, 1, 1]",0
+8B-QKV,17,21,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[48, 1, 1]","[128, 1, 1]",0
+8B-QKV,22,23,96,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn,"[96, 1, 1]","[128, 1, 1]",0
+8B-QKV,24,30,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,"[48, 1, 1]","[128, 1, 1]",0
+8B-QKV,31,54,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[48, 1, 1]","[128, 1, 1]",0
+8B-QKV,55,57,48,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_128x64_64x3_tn_align2>(cutlass_80_tensorop_bf16_s16816gemm_bf16_128x64_64x3_tn_align2::Params),"[8, 6, 1]","[128, 1, 1]",0
+8B-QKV,58,63,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[48, 1, 1]","[128, 1, 1]",0
+8B-QKV,64,64,48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,"[48, 1, 1]","[128, 1, 1]",0
+8B-QKV,65,86,96,ampere_bf16_s16816gemm_bf16_64x128_ldg8_f2f_stages_32x6_tn,"[96, 1, 1]","[128, 1, 1]",0
+8B-QKV,87,98,96,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,"[48, 2, 1]","[128, 1, 1]",0
+8B-QKV,99,128,48,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params),"[8, 3, 2]","[256, 1, 1]",0
+8B-O,1,1,768,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),"[8, 32, 3]","[32, 1, 1]",1
+8B-O,2,5,128,ampere_bf16_s16816gemm_bf16_64x64_ldg8_f2f_stages_64x5_tn,"[64, 1, 2]","[128, 1, 1]",0
+8B-O,6,16,256,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),"[8, 32, 1]","[32, 1, 1]",0
+8B-O,17,34,32,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,"[32, 1, 1]","[128, 1, 1]",0
+8B-O,35,56,48,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_256x64_32x4_tn_align2>(cutlass_80_tensorop_bf16_s16816gemm_bf16_256x64_32x4_tn_align2::Params),"[8, 2, 3]","[128, 1, 1]",1
+8B-O,57,64,32,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[32, 1, 1]","[128, 1, 1]",0
+8B-O,65,65,128,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn,"[64, 2, 1]","[128, 1, 1]",0
+8B-O,66,82,48,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params),"[8, 2, 3]","[256, 1, 1]",1
+8B-O,83,128,48,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn,"[16, 1, 3]","[256, 1, 1]",0
+8B-GateUp,1,16,384,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params),"[8, 12, 4]","[128, 1, 1]",1
+8B-GateUp,17,29,768,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align8::Params),"[8, 96, 1]","[128, 1, 1]",0
+8B-GateUp,30,64,96,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params),"[8, 12, 1]","[128, 1, 1]",0
+8B-GateUp,65,77,576,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8::Params),"[8, 24, 3]","[128, 1, 1]",0
+8B-GateUp,78,87,288,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params),"[8, 12, 3]","[256, 1, 1]",0
+8B-GateUp,88,128,96,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn,"[96, 1, 1]","[256, 1, 1]",0
+8B-Down,1,1,1024,"std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, float, false, true, true, false, 7, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16>, float>)","[1024, 1, 1]","[32, 4, 1]",0
+8B-Down,2,16,192,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params),"[8, 2, 12]","[128, 1, 1]",1
+8B-Down,17,34,32,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,"[32, 1, 1]","[128, 1, 1]",0
+8B-Down,35,56,48,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_256x64_32x4_tn_align2>(cutlass_80_tensorop_bf16_s16816gemm_bf16_256x64_32x4_tn_align2::Params),"[8, 2, 3]","[128, 1, 1]",1
+8B-Down,57,64,32,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"[32, 1, 1]","[128, 1, 1]",0
+8B-Down,65,65,48,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn,"[16, 1, 3]","[256, 1, 1]",1
+8B-Down,66,82,48,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params),"[8, 2, 3]","[256, 1, 1]",1
+8B-Down,83,128,128,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn,"[16, 1, 8]","[256, 1, 1]",0
+8B-LMHead,1,1,18992,"std::enable_if<!(false), void>::type internal::gemvx::kernel<int, int, __nv_bfloat16, __nv_bfloat16, __nv_bfloat16, float, false, true, true, false, 7, false, cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16>, float> >(cublasGemvParamsEx<int, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16 const>, cublasGemvTensorStridedBatched<__nv_bfloat16>, float>)","[18992, 1, 1]","[16, 8, 1]",0
+8B-LMHead,2,16,2374,ampere_bf16_s16816gemm_bf16_64x64_ldg8_f2f_stages_64x6_tn,"[2374, 1, 1]","[128, 1, 1]",0
+8B-LMHead,17,64,1187,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,"[1187, 1, 1]","[128, 1, 1]",0
+8B-LMHead,65,128,600,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params),"[8, 75, 1]","[256, 1, 1]",0

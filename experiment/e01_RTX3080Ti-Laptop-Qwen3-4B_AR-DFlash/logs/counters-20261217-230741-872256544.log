@@ -1,0 +1,66 @@
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2025 NVIDIA Corporation
+Version 2025.1.1.0 (build 35528883) (public-release)
+Thu Dec 17 23:07:42 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.47.03              KMD Version: 610.60        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 ...    On  |   00000000:01:00.0  On |                  N/A |
+| N/A   69C    P8             19W /   97W |    2643MiB /  16384MiB |     22%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+fd8c58b44defdded3b9238fc13e06c73f59dbdd4
++ /opt/nvidia/nsight-compute/2025.1.1/ncu --profile-from-start off --graph-profiling node --clock-control none --cache-control all --metrics launch__grid_size,launch__block_size,gpu__time_duration.sum,sm__throughput.avg.pct_of_peak_sustained_elapsed,dram__throughput.avg.pct_of_peak_sustained_elapsed,sm__warps_active.avg.pct_of_peak_sustained_active,sm__cycles_active.avg.pct_of_peak_sustained_elapsed,dram__bytes_read.sum,dram__bytes_write.sum,sm__cycles_elapsed.avg.per_second --export traces/projection-counters python -B scripts/counter_probe.py
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 401605 (/home/chufeng/.local/share/uv/python/cpython-3.12.2-linux-x86_64-gnu/bin/python3.12)
+Chufeng 2.15.0+cu132 13.2 _CudaDeviceProperties(name='NVIDIA GeForce RTX 3080 Ti Laptop GPU', major=8, minor=6, total_memory=16383MB, multi_processor_count=58, uuid=d0ad2716-9bfd-9ea0-d588-3fb4c5f6d550, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=4MB)
+model-00001-of-00003.safetensors 328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223
+1 model.layers.0.self_attn.o_proj.weight
+==PROF== Profiling "Kernel2" - 0: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 1: 0%....50%....100% - 7 passes
+1 model.layers.0.mlp.down_proj.weight
+==PROF== Profiling "Kernel2" - 2: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 3: 0%....50%....100% - 7 passes
+2 model.layers.0.self_attn.o_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 4: 0%....50%....100% - 7 passes
+2 model.layers.0.mlp.down_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 5: 0%....50%....100% - 7 passes
+3 model.layers.0.self_attn.o_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 6: 0%....50%....100% - 7 passes
+3 model.layers.0.mlp.down_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 7: 0%....50%....100% - 7 passes
+4 model.layers.0.self_attn.o_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 8: 0%....50%....100% - 7 passes
+4 model.layers.0.mlp.down_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 9: 0%....50%....100% - 7 passes
+16 model.layers.0.self_attn.o_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 10: 0%....50%....100% - 7 passes
+16 model.layers.0.mlp.down_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 11: 0%....50%....100% - 7 passes
+32 model.layers.0.self_attn.o_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 12: 0%....50%....100% - 7 passes
+32 model.layers.0.mlp.down_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 13: 0%....50%....100% - 7 passes
+48 model.layers.0.self_attn.o_proj.weight
+==PROF== Profiling "Kernel2" - 14: 0%....50%....100% - 7 passes
+48 model.layers.0.mlp.down_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 15: 0%....50%....100% - 7 passes
+64 model.layers.0.self_attn.o_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 16: 0%....50%....100% - 7 passes
+64 model.layers.0.mlp.down_proj.weight
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 17: 0%....50%....100% - 7 passes
+==PROF== Disconnected from process 401605
+==PROF== Report: /home/chufeng/Desktop/profiling/experiment/e01_RTX3080Ti-Laptop-Qwen3-4B_AR-DFlash/traces/projection-counters.ncu-rep
++ /opt/nvidia/nsight-compute/2025.1.1/ncu --import traces/projection-counters.ncu-rep --page raw --csv --print-units base

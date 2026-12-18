@@ -1,0 +1,247 @@
+Thu Dec 17 23:27:37 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.47.03              KMD Version: 610.60        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 ...    On  |   00000000:01:00.0  On |                  N/A |
+| N/A   74C    P8             20W /   98W |    2483MiB /  16384MiB |      6%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+e2e-server-dflash-20261217-232737-304432470 ['/home/chufeng/Desktop/profiling/.venv/bin/python', '-m', 'sglang.launch_server', '--model-path', '/home/chufeng/Desktop/profiling/data/models/Qwen3-4B', '--host', '127.0.0.1', '--port', '31846', '--tp-size', '1', '--dtype', 'bfloat16', '--kv-cache-dtype', 'bf16', '--attention-backend', 'flashinfer', '--mem-fraction-static', '0.79', '--context-length', '4608', '--max-total-tokens', '17920', '--max-running-requests', '4', '--cuda-graph-max-bs-decode', '4', '--cuda-graph-backend-decode', 'full', '--cuda-graph-bs-prefill', '4', '8', '32', '64', '128', '512', '1024', '2048', '--disable-radix-cache', '--random-seed', '731', '--decode-log-interval', '1', '--enable-metrics', '--speculative-algorithm', 'DFLASH', '--speculative-draft-model-path', '/home/chufeng/Desktop/profiling/data/models/Qwen3-4B-DFlash-b16', '--speculative-draft-attention-backend', 'flashinfer', '--speculative-draft-kv-cache-dtype', 'bf16', '--cuda-graph-bs-decode', '1', '2', '3', '4', '--chunked-prefill-size', '2048']
+dflash 512 4 -1 2.896 78 83 False 0.08
+dflash 512 4 0 3.168 79 83 True 2.19
+dflash 512 4 1 3.109 79 83 True 3.33
+dflash 512 4 2 3.314 79 83 True 4.36
+dflash 512 4 3 3.02 79 83 True 6.57
+dflash 512 4 4 3.459 79 83 True 6.51
+dflash 512 4 5 3.391 79 83 True 6.57
+dflash 4096 3 -1 9.368 80 83 True 6.47
+dflash 4096 3 0 14.661 80 83 True 6.21
+dflash 4096 3 1 17.462 80 83 True 6.66
+dflash 4096 3 2 16.506 81 83 True 6.55
+dflash 4096 3 3 18.262 81 83 True 6.56
+dflash 4096 3 4 18.428 81 83 True 6.71
+dflash 4096 3 5 19.198 81 83 True 6.6
+dflash 4096 2 -1 14.391 81 83 True 6.55
+dflash 4096 2 0 15.815 81 83 True 6.55
+dflash 4096 2 1 16.963 81 83 True 6.56
+dflash 4096 2 2 15.26 81 84 True 6.82
+dflash 4096 2 3 17.335 81 82 True 6.59
+dflash 4096 2 4 12.335 81 84 True 6.54
+dflash 4096 2 5 16.507 81 83 True 6.53
+dflash 1024 2 -1 7.643 81 83 True 6.51
+dflash 1024 2 0 6.951 81 83 True 6.51
+dflash 1024 2 1 6.359 81 83 True 6.57
+dflash 1024 2 2 5.338 81 84 True 6.49
+dflash 1024 2 3 5.889 81 84 True 6.54
+dflash 1024 2 4 6.62 81 83 True 6.52
+dflash 1024 2 5 6.052 81 83 True 6.56
+dflash 2048 2 -1 8.516 81 83 True 6.5
+dflash 2048 2 0 8.365 81 83 True 6.55
+dflash 2048 2 1 11.729 81 83 True 6.48
+dflash 2048 2 2 9.835 81 83 True 6.52
+dflash 2048 2 3 8.299 81 83 True 6.58
+dflash 2048 2 4 11.1 81 83 True 6.53
+dflash 2048 2 5 9.535 81 83 True 6.56
+dflash 4096 4 -1 33.611 81 83 True 6.54
+dflash 4096 4 0 31.922 81 83 True 6.51
+dflash 4096 4 1 29.518 81 83 True 6.49
+dflash 4096 4 2 34.371 81 83 True 6.51
+dflash 4096 4 3 32.799 81 83 True 6.52
+dflash 4096 4 4 32.697 81 83 True 6.58
+dflash 4096 4 5 30.554 81 83 True 6.47
+dflash 1024 1 -1 3.852 81 84 True 6.58
+dflash 1024 1 0 4.664 81 83 True 6.54
+dflash 1024 1 1 5.328 80 83 True 6.58
+dflash 1024 1 2 3.762 80 83 True 6.55
+dflash 1024 1 3 3.126 80 83 True 6.48
+dflash 1024 1 4 3.18 80 83 True 6.48
+dflash 1024 1 5 3.863 80 83 True 6.52
+dflash 2048 3 -1 9.855 81 83 True 6.55
+dflash 2048 3 0 12.267 81 84 True 6.64
+dflash 2048 3 1 11.97 81 83 True 6.59
+dflash 2048 3 2 11.616 81 84 True 6.51
+dflash 2048 3 3 11.14 81 83 True 6.57
+dflash 2048 3 4 13.196 81 83 True 6.52
+dflash 2048 3 5 14.948 81 83 True 6.51
+dflash 4096 1 -1 14.665 81 83 True 6.63
+dflash 4096 1 0 12.577 81 83 True 6.58
+dflash 4096 1 1 16.525 81 83 True 6.62
+dflash 4096 1 2 11.312 81 83 True 6.56
+dflash 4096 1 3 16.602 81 83 True 6.57
+dflash 4096 1 4 10.664 81 83 True 6.6
+dflash 4096 1 5 13.866 81 83 True 6.6
+dflash 1024 4 -1 10.827 81 83 True 6.54
+dflash 1024 4 0 12.618 81 83 True 6.61
+dflash 1024 4 1 10.75 81 84 True 6.57
+dflash 1024 4 2 14.364 81 83 True 6.5
+dflash 1024 4 3 11.688 81 83 True 6.56
+dflash 1024 4 4 10.712 81 83 True 6.57
+dflash 1024 4 5 10.977 81 84 True 6.55
+dflash 1024 3 -1 11.521 81 83 True 6.61
+dflash 1024 3 0 10.503 81 83 True 6.6
+dflash 1024 3 1 9.114 81 83 True 6.53
+dflash 1024 3 2 10.051 81 83 True 6.92
+dflash 1024 3 3 7.386 81 84 True 6.59
+dflash 1024 3 4 11.839 81 83 True 6.65
+dflash 1024 3 5 11.218 81 84 True 6.63
+dflash 512 1 -1 5.433 81 84 True 6.59
+dflash 512 1 0 6.648 81 83 True 6.54
+dflash 512 1 1 7.705 81 83 True 6.63
+dflash 512 1 2 5.354 81 83 True 6.54
+dflash 512 1 3 4.835 81 83 True 6.54
+dflash 512 1 4 5.144 81 83 True 6.54
+dflash 512 1 5 4.904 81 83 True 6.57
+dflash 512 2 -1 7.099 80 83 True 6.56
+dflash 512 2 0 5.017 81 83 True 6.61
+dflash 512 2 1 5.04 81 83 True 6.54
+dflash 512 2 2 4.996 81 83 True 6.58
+dflash 512 2 3 5.834 80 83 True 6.56
+dflash 512 2 4 5.045 80 83 True 6.53
+dflash 512 2 5 5.034 81 83 True 6.54
+dflash 2048 1 -1 4.772 81 83 True 6.52
+dflash 2048 1 0 5.105 81 83 True 6.48
+dflash 2048 1 1 4.976 81 83 True 6.54
+dflash 2048 1 2 4.691 81 83 True 6.56
+dflash 2048 1 3 5.094 81 83 True 6.53
+dflash 2048 1 4 4.986 81 83 True 6.56
+dflash 2048 1 5 4.55 81 84 True 6.52
+dflash 2048 4 -1 11.275 81 84 True 6.51
+dflash 2048 4 0 11.364 81 83 True 6.66
+dflash 2048 4 1 15.282 81 83 True 6.5
+dflash 2048 4 2 11.637 81 83 True 6.56
+dflash 2048 4 3 13.703 81 83 True 6.55
+dflash 2048 4 4 14.899 81 84 True 6.51
+dflash 2048 4 5 13.332 81 83 True 6.55
+dflash 512 3 -1 9.438 81 83 True 6.55
+dflash 512 3 0 6.909 81 83 True 6.52
+dflash 512 3 1 7.398 81 83 True 6.57
+dflash 512 3 2 8.843 81 83 True 6.51
+dflash 512 3 3 6.18 81 83 True 6.52
+dflash 512 3 4 6.479 81 83 True 6.59
+dflash 512 3 5 7.028 81 83 True 6.52
+e2e-server-ar-20261217-232737-304432470 ['/home/chufeng/Desktop/profiling/.venv/bin/python', '-m', 'sglang.launch_server', '--model-path', '/home/chufeng/Desktop/profiling/data/models/Qwen3-4B', '--host', '127.0.0.1', '--port', '31846', '--tp-size', '1', '--dtype', 'bfloat16', '--kv-cache-dtype', 'bf16', '--attention-backend', 'flashinfer', '--mem-fraction-static', '0.79', '--context-length', '4608', '--max-total-tokens', '17920', '--max-running-requests', '4', '--cuda-graph-max-bs-decode', '4', '--cuda-graph-backend-decode', 'full', '--cuda-graph-bs-prefill', '4', '8', '32', '64', '128', '512', '1024', '2048', '--disable-radix-cache', '--random-seed', '731', '--decode-log-interval', '1', '--enable-metrics', '--cuda-graph-bs-decode', '1', '2', '3', '4', '--chunked-prefill-size', '2048']
+ar 512 4 -1 4.84 79 83 True 2.67
+ar 512 4 0 8.875 80 83 True 6.54
+ar 512 4 1 11.12 81 83 True 6.55
+ar 512 4 2 12.73 81 83 True 6.61
+ar 512 4 3 12.138 81 83 True 6.57
+ar 512 4 4 19.636 81 83 True 6.65
+ar 512 4 5 18.943 81 83 True 6.79
+ar 4096 3 -1 36.998 81 83 True 6.78
+ar 4096 3 0 36.943 81 83 True 6.7
+ar 4096 3 1 44.986 81 83 True 6.5
+ar 4096 3 2 37.067 81 83 True 6.62
+ar 4096 3 3 40.138 81 83 True 6.52
+ar 4096 3 4 34.493 81 83 True 6.66
+ar 4096 3 5 32.915 81 83 True 6.55
+ar 4096 2 -1 34.214 81 83 True 6.6
+ar 4096 2 0 34.19 82 83 True 6.52
+ar 4096 2 1 37.923 81 83 True 6.56
+ar 4096 2 2 30.163 81 83 True 6.6
+ar 4096 2 3 27.995 81 83 True 6.53
+ar 4096 2 4 27.085 81 83 True 6.56
+ar 4096 2 5 33.548 81 83 True 6.62
+ar 1024 2 -1 28.769 81 83 True 6.59
+ar 1024 2 0 25.234 82 84 True 6.63
+ar 1024 2 1 17.366 81 83 True 6.62
+ar 1024 2 2 25.412 82 83 True 6.63
+ar 1024 2 3 22.299 81 83 True 6.53
+ar 1024 2 4 22.634 81 83 True 6.64
+ar 1024 2 5 16.785 81 83 True 6.63
+ar 2048 2 -1 31.72 81 83 True 6.64
+ar 2048 2 0 23.804 81 83 True 6.55
+ar 2048 2 1 20.541 81 83 True 6.59
+ar 2048 2 2 22.657 81 83 True 6.47
+ar 2048 2 3 30.797 82 83 True 6.52
+ar 2048 2 4 26.147 81 83 True 6.58
+ar 2048 2 5 19.831 81 83 True 6.49
+ar 4096 4 -1 52.348 81 83 True 6.65
+ar 4096 4 0 43.093 81 83 True 6.52
+ar 4096 4 1 48.508 81 83 True 6.6
+ar 4096 4 2 50.439 81 83 True 6.72
+ar 4096 4 3 54.779 81 83 True 6.56
+ar 4096 4 4 52.186 81 83 True 6.66
+ar 4096 4 5 48.54 81 83 True 6.57
+ar 1024 1 -1 24.938 82 83 True 6.61
+ar 1024 1 0 17.435 81 83 True 6.6
+ar 1024 1 1 20.044 81 83 True 6.69
+ar 1024 1 2 17.751 81 83 True 6.62
+ar 1024 1 3 18.833 81 83 True 6.52
+ar 1024 1 4 22.495 81 83 True 6.55
+ar 1024 1 5 11.785 81 83 True 6.6
+ar 2048 3 -1 28.516 82 83 True 6.62
+ar 2048 3 0 28.155 81 83 True 6.69
+ar 2048 3 1 35.2 81 83 True 6.58
+ar 2048 3 2 17.233 81 83 True 6.55
+ar 2048 3 3 25.294 81 83 True 6.53
+ar 2048 3 4 20.82 81 83 True 6.53
+ar 2048 3 5 20.339 81 83 True 6.49
+ar 4096 1 -1 22.353 81 82 True 6.49
+ar 4096 1 0 14.302 81 83 True 6.51
+ar 4096 1 1 19.597 81 84 True 6.56
+ar 4096 1 2 17.852 81 83 True 6.56
+ar 4096 1 3 20.894 81 83 True 6.58
+ar 4096 1 4 24.493 81 83 True 6.58
+ar 4096 1 5 26.145 81 83 True 6.62
+ar 1024 4 -1 28.527 81 83 True 6.7
+ar 1024 4 0 26.721 81 83 True 6.65
+ar 1024 4 1 29.187 81 83 True 6.67
+ar 1024 4 2 29.855 81 83 True 6.61
+ar 1024 4 3 24.069 81 83 True 6.64
+ar 1024 4 4 29.292 82 83 True 6.59
+ar 1024 4 5 30.954 81 83 True 6.54
+ar 1024 3 -1 26.859 81 84 True 6.65
+ar 1024 3 0 22.683 81 83 True 6.64
+ar 1024 3 1 24.336 81 83 True 6.57
+ar 1024 3 2 23.393 81 83 True 6.52
+ar 1024 3 3 24.451 81 83 True 6.63
+ar 1024 3 4 23.959 81 83 True 6.58
+ar 1024 3 5 26.675 81 83 True 6.53
+ar 512 1 -1 17.993 81 83 True 6.69
+ar 512 1 0 11.042 81 83 True 6.78
+ar 512 1 1 20.933 81 83 True 6.61
+ar 512 1 2 14.978 81 83 True 6.5
+ar 512 1 3 10.715 81 83 True 6.54
+ar 512 1 4 13.289 81 83 True 6.57
+ar 512 1 5 22.577 81 84 True 6.55
+ar 512 2 -1 22.692 81 83 True 6.57
+ar 512 2 0 22.235 81 82 True 6.63
+ar 512 2 1 13.677 81 83 True 6.63
+ar 512 2 2 19.954 82 83 True 6.57
+ar 512 2 3 19.615 81 83 True 6.69
+ar 512 2 4 23.052 81 83 True 6.61
+ar 512 2 5 19.432 81 83 True 6.67
+ar 2048 1 -1 21.899 81 83 True 6.64
+ar 2048 1 0 14.831 81 83 True 6.61
+ar 2048 1 1 19.743 81 83 True 6.66
+ar 2048 1 2 23.406 81 83 True 6.57
+ar 2048 1 3 15.088 82 83 True 6.58
+ar 2048 1 4 27.385 81 83 True 6.65
+ar 2048 1 5 20.495 81 84 True 6.54
+ar 2048 4 -1 34.494 81 83 True 6.62
+ar 2048 4 0 31.095 81 83 True 6.58
+ar 2048 4 1 35.725 81 83 True 6.59
+ar 2048 4 2 35.505 81 83 True 6.61
+ar 2048 4 3 34.378 81 83 True 6.68
+ar 2048 4 4 32.363 81 83 True 6.63
+ar 2048 4 5 34.044 81 83 True 6.59
+ar 512 3 -1 22.644 81 83 True 6.6
+ar 512 3 0 20.563 81 83 True 6.58
+ar 512 3 1 24.196 81 83 True 6.61
+ar 512 3 2 21.121 81 83 True 6.61
+ar 512 3 3 19.359 81 83 True 6.56
+ar 512 3 4 17.793 81 83 True 6.62
+ar 512 3 5 15.214 81 83 True 6.56
+Validated 32 groups, 224 batches, 160 thermal flags, 100 different output pairs

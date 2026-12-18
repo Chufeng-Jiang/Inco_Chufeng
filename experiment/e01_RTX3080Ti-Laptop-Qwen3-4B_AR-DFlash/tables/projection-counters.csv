@@ -1,0 +1,17 @@
+mode,bs,logical_M,op,id,kernel,grid,blocks,threads,ncu_main_us,ncu_reduce_us,active_sm_cycles_pct,sm_throughput_pct,dram_throughput_pct,achieved_occupancy_pct,dram_read_bytes,dram_write_bytes,sm_mhz
+ar,1,1,O,0,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(T1::Params),"(8, 20, 3)",480,32,58.72,3.552,95.65,25.77,86.33,9.81,20999552,1828992,1180.42
+ar,1,1,Down,2,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(T1::Params),"(8, 20, 3)",480,32,125.472,3.488,96.48,27.28,91.38,9.39,49851136,1823872,1218.2
+ar,2,2,O,4,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"(40, 1, 1)",40,128,62.88,0,66.66,30.01,80.63,8.66,21014272,1818624,1197.53
+ar,2,2,Down,5,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"(40, 1, 1)",40,128,136.544,0,67.80,32.14,84.20,8.53,49861248,1939456,1222.93
+ar,3,3,O,6,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"(40, 1, 1)",40,128,62.592,0,66.48,29.97,80.59,8.65,21011200,1700096,1204.54
+ar,3,3,Down,7,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"(40, 1, 1)",40,128,136.48,0,67.17,31.19,84.11,8.34,49880832,1843712,1260.82
+ar,4,4,O,8,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"(40, 1, 1)",40,128,62.848,0,66.60,30.04,80.52,8.68,21019520,1783168,1196.82
+ar,4,4,Down,9,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"(40, 1, 1)",40,128,137.408,0,67.95,32.20,83.36,8.52,49902336,1732480,1213.21
+dflash,1,16,O,10,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"(40, 1, 1)",40,128,62.208,0,66.67,29.96,80.90,8.59,21185920,1479424,1212.44
+dflash,1,16,Down,11,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,"(40, 1, 1)",40,128,137.184,0,67.27,31.18,84.08,8.34,50137856,1844352,1254.86
+dflash,2,32,O,12,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,"(20, 1, 1)",20,128,111.488,0,33.84,16.10,46.02,8.34,21251328,1877888,1258.62
+dflash,2,32,Down,13,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,"(20, 1, 1)",20,128,255.744,0,34.24,16.68,45.17,8.34,50447360,1617664,1258.2
+dflash,3,48,O,14,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(T1::Params),"(8, 5, 1)",40,128,94.208,0,66.52,30.09,76.90,8.44,21400448,1749504,797.1
+dflash,3,48,Down,15,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,"(20, 1, 26)",520,128,233.696,0,94.65,29.02,70.85,8.37,50933888,1989632,791.41
+dflash,4,64,O,16,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"(20, 1, 2)",40,128,102.592,0,65.87,28.86,70.86,8.43,21513472,1718016,763.26
+dflash,4,64,Down,17,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,"(20, 1, 2)",40,128,221.952,0,67.53,31.66,74.69,8.41,51069568,1920128,763.7

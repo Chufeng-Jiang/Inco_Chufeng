@@ -1,0 +1,1153 @@
+mode,bs,round,layer,op,grid,blocks,main_us,reduce_us,total_us,kernel,ts_us,stage_us
+ar,1,1,0,O,"[8, 20, 3]",480,50.118,2.058,52.176,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257963629.655,21299.862
+ar,1,1,0,Down,"[8, 20, 3]",480,114.271,1.934,116.205,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257963924.127,21299.862
+ar,1,1,1,O,"[8, 20, 3]",480,49.806,2.089,51.895,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257964138.073,21299.862
+ar,1,1,1,Down,"[8, 20, 3]",480,113.866,2.027,115.893,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257964430.018,21299.862
+ar,1,1,2,O,"[8, 20, 3]",480,49.682,2.058,51.74,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257964643.808,21299.862
+ar,1,1,2,Down,"[8, 20, 3]",480,113.71,2.027,115.737,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257964936.19,21299.862
+ar,1,1,3,O,"[8, 20, 3]",480,49.868,2.121,51.989,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257965147.922,21299.862
+ar,1,1,3,Down,"[8, 20, 3]",480,113.959,2.027,115.986,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257965440.803,21299.862
+ar,1,1,4,O,"[8, 20, 3]",480,50.181,2.028,52.209,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257965653.376,21299.862
+ar,1,1,4,Down,"[8, 20, 3]",480,114.022,2.027,116.049,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257965945.727,21299.862
+ar,1,1,5,O,"[8, 20, 3]",480,49.807,2.027,51.834,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257966157.708,21299.862
+ar,1,1,5,Down,"[8, 20, 3]",480,114.301,2.027,116.328,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257966449.935,21299.862
+ar,1,1,6,O,"[8, 20, 3]",480,50.368,2.089,52.457,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257966663.1,21299.862
+ar,1,1,6,Down,"[8, 20, 3]",480,113.927,1.995,115.922,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257966955.577,21299.862
+ar,1,1,7,O,"[8, 20, 3]",480,50.367,2.183,52.55,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257967168.992,21299.862
+ar,1,1,7,Down,"[8, 20, 3]",480,114.053,1.965,116.018,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257967462.216,21299.862
+ar,1,1,8,O,"[8, 20, 3]",480,49.713,2.058,51.771,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257967674.883,21299.862
+ar,1,1,8,Down,"[8, 20, 3]",480,113.865,1.996,115.861,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257967966.112,21299.862
+ar,1,1,9,O,"[8, 20, 3]",480,50.274,2.089,52.363,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257968178.872,21299.862
+ar,1,1,9,Down,"[8, 20, 3]",480,114.864,1.965,116.829,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257968471.566,21299.862
+ar,1,1,10,O,"[8, 20, 3]",480,49.775,2.058,51.833,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257968684.701,21299.862
+ar,1,1,10,Down,"[8, 20, 3]",480,114.177,1.996,116.173,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257968976.834,21299.862
+ar,1,1,11,O,"[8, 20, 3]",480,49.931,2.121,52.052,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257969189.501,21299.862
+ar,1,1,11,Down,"[8, 20, 3]",480,113.678,1.965,115.643,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257969483.661,21299.862
+ar,1,1,12,O,"[8, 20, 3]",480,50.243,2.027,52.27,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257969696.546,21299.862
+ar,1,1,12,Down,"[8, 20, 3]",480,113.429,1.965,115.394,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257969989.24,21299.862
+ar,1,1,13,O,"[8, 20, 3]",480,50.743,2.121,52.864,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257970200.971,21299.862
+ar,1,1,13,Down,"[8, 20, 3]",480,114.489,1.996,116.485,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257970494.788,21299.862
+ar,1,1,14,O,"[8, 20, 3]",480,50.274,2.027,52.301,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257970707.642,21299.862
+ar,1,1,14,Down,"[8, 20, 3]",480,113.99,1.965,115.955,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257971000.368,21299.862
+ar,1,1,15,O,"[8, 20, 3]",480,49.775,2.058,51.833,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257971212.224,21299.862
+ar,1,1,15,Down,"[8, 20, 3]",480,115.518,1.965,117.483,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257971504.419,21299.862
+ar,1,1,16,O,"[8, 20, 3]",480,52.27,2.121,54.391,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257972123.209,21299.862
+ar,1,1,16,Down,"[8, 20, 3]",480,114.052,1.934,115.986,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257972418.71,21299.862
+ar,1,1,17,O,"[8, 20, 3]",480,50.336,2.121,52.457,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257972631.065,21299.862
+ar,1,1,17,Down,"[8, 20, 3]",480,114.707,2.184,116.891,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257972923.385,21299.862
+ar,1,1,18,O,"[8, 20, 3]",480,49.806,2.09,51.896,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257973136.27,21299.862
+ar,1,1,18,Down,"[8, 20, 3]",480,114.021,2.027,116.048,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257973428.465,21299.862
+ar,1,1,19,O,"[8, 20, 3]",480,50.024,2.059,52.083,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257973640.852,21299.862
+ar,1,1,19,Down,"[8, 20, 3]",480,114.114,1.933,116.047,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257973934.045,21299.862
+ar,1,1,20,O,"[8, 20, 3]",480,49.9,2.09,51.99,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257974145.994,21299.862
+ar,1,1,20,Down,"[8, 20, 3]",480,114.302,1.965,116.267,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257974437.597,21299.862
+ar,1,1,21,O,"[8, 20, 3]",480,49.837,2.058,51.895,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257974650.233,21299.862
+ar,1,1,21,Down,"[8, 20, 3]",480,114.739,1.965,116.704,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257974943.519,21299.862
+ar,1,1,22,O,"[8, 20, 3]",480,49.744,2.09,51.834,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257975156.436,21299.862
+ar,1,1,22,Down,"[8, 20, 3]",480,114.645,1.965,116.61,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257975449.442,21299.862
+ar,1,1,23,O,"[8, 20, 3]",480,49.807,2.027,51.834,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257975662.514,21299.862
+ar,1,1,23,Down,"[8, 20, 3]",480,115.487,2.027,117.514,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257975955.551,21299.862
+ar,1,1,24,O,"[8, 20, 3]",480,53.362,2.09,55.452,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257976174.861,21299.862
+ar,1,1,24,Down,"[8, 20, 3]",480,119.728,1.934,121.662,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257976485.488,21299.862
+ar,1,1,25,O,"[8, 20, 3]",480,50.492,2.058,52.55,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257976703.145,21299.862
+ar,1,1,25,Down,"[8, 20, 3]",480,113.679,2.059,115.738,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257976997.242,21299.862
+ar,1,1,26,O,"[8, 20, 3]",480,49.931,2.089,52.02,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257977209.691,21299.862
+ar,1,1,26,Down,"[8, 20, 3]",480,114.458,1.933,116.391,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257977502.853,21299.862
+ar,1,1,27,O,"[8, 20, 3]",480,49.993,2.028,52.021,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257977715.926,21299.862
+ar,1,1,27,Down,"[8, 20, 3]",480,114.24,1.964,116.204,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257978008.9,21299.862
+ar,1,1,28,O,"[8, 20, 3]",480,50.836,2.09,52.926,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257978222.347,21299.862
+ar,1,1,28,Down,"[8, 20, 3]",480,114.302,1.934,116.236,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257978515.54,21299.862
+ar,1,1,29,O,"[8, 20, 3]",480,49.994,2.09,52.084,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257978728.831,21299.862
+ar,1,1,29,Down,"[8, 20, 3]",480,114.583,1.996,116.579,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257979021.494,21299.862
+ar,1,1,30,O,"[8, 20, 3]",480,49.931,2.183,52.114,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257979234.598,21299.862
+ar,1,1,30,Down,"[8, 20, 3]",480,114.489,1.995,116.484,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257979528.165,21299.862
+ar,1,1,31,O,"[8, 20, 3]",480,50.117,2.027,52.144,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257979741.051,21299.862
+ar,1,1,31,Down,"[8, 20, 3]",480,114.396,1.965,116.361,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257980034.118,21299.862
+ar,1,1,32,O,"[8, 20, 3]",480,49.837,2.058,51.895,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257980247.628,21299.862
+ar,1,1,32,Down,"[8, 20, 3]",480,114.396,2.059,116.455,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257980539.573,21299.862
+ar,1,1,33,O,"[8, 20, 3]",480,49.869,2.152,52.021,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257980751.928,21299.862
+ar,1,1,33,Down,"[8, 20, 3]",480,113.897,1.965,115.862,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257981046.026,21299.862
+ar,1,1,34,O,"[8, 20, 3]",480,50.149,2.058,52.207,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257981258.787,21299.862
+ar,1,1,34,Down,"[8, 20, 3]",480,113.865,1.996,115.861,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257981550.358,21299.862
+ar,1,1,35,O,"[8, 20, 3]",480,49.713,2.09,51.803,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257981762.682,21299.862
+ar,1,1,35,Down,"[8, 20, 3]",480,114.083,1.996,116.079,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257982054.534,21299.862
+ar,1,2,0,O,"[8, 20, 3]",480,49.838,2.09,51.928,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257984213.577,20918.378
+ar,1,2,0,Down,"[8, 20, 3]",480,114.022,2.089,116.111,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257984507.799,20918.378
+ar,1,2,1,O,"[8, 20, 3]",480,50.212,2.09,52.302,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257984719.718,20918.378
+ar,1,2,1,Down,"[8, 20, 3]",480,114.427,1.996,116.423,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257985012.88,20918.378
+ar,1,2,2,O,"[8, 20, 3]",480,49.837,2.027,51.864,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257985227.294,20918.378
+ar,1,2,2,Down,"[8, 20, 3]",480,114.739,1.965,116.704,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257985519.083,20918.378
+ar,1,2,3,O,"[8, 20, 3]",480,50.056,2.09,52.146,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257985733.06,20918.378
+ar,1,2,3,Down,"[8, 20, 3]",480,114.458,2.152,116.61,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257986024.85,20918.378
+ar,1,2,4,O,"[8, 20, 3]",480,49.993,2.027,52.02,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257986237.486,20918.378
+ar,1,2,4,Down,"[8, 20, 3]",480,114.052,1.996,116.048,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257986529.244,20918.378
+ar,1,2,5,O,"[8, 20, 3]",480,49.743,1.996,51.739,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257986741.693,20918.378
+ar,1,2,5,Down,"[8, 20, 3]",480,113.99,1.933,115.923,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257987033.919,20918.378
+ar,1,2,6,O,"[8, 20, 3]",480,50.086,2.09,52.176,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257987246.181,20918.378
+ar,1,2,6,Down,"[8, 20, 3]",480,114.926,1.934,116.86,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257987538.157,20918.378
+ar,1,2,7,O,"[8, 20, 3]",480,49.931,2.058,51.989,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257987750.606,20918.378
+ar,1,2,7,Down,"[8, 20, 3]",480,113.772,1.934,115.706,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257988043.612,20918.378
+ar,1,2,8,O,"[8, 20, 3]",480,50.212,2.027,52.239,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257988255.312,20918.378
+ar,1,2,8,Down,"[8, 20, 3]",480,114.021,1.934,115.955,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257988547.882,20918.378
+ar,1,2,9,O,"[8, 20, 3]",480,50.43,2.027,52.457,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257988759.831,20918.378
+ar,1,2,9,Down,"[8, 20, 3]",480,114.49,1.934,116.424,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257989052.556,20918.378
+ar,1,2,10,O,"[8, 20, 3]",480,50.056,2.121,52.177,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257989265.13,20918.378
+ar,1,2,10,Down,"[8, 20, 3]",480,114.489,2.059,116.548,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257989556.982,20918.378
+ar,1,2,11,O,"[8, 20, 3]",480,49.869,2.058,51.927,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257989769.555,20918.378
+ar,1,2,11,Down,"[8, 20, 3]",480,113.647,2.09,115.737,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257990068.955,20918.378
+ar,1,2,12,O,"[8, 20, 3]",480,50.056,2.028,52.084,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257990281.684,20918.378
+ar,1,2,12,Down,"[8, 20, 3]",480,113.834,1.965,115.799,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257990572.881,20918.378
+ar,1,2,13,O,"[8, 20, 3]",480,50.212,2.028,52.24,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257990784.176,20918.378
+ar,1,2,13,Down,"[8, 20, 3]",480,114.27,2.027,116.297,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257991076.652,20918.378
+ar,1,2,14,O,"[8, 20, 3]",480,49.775,2.027,51.802,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257991289.537,20918.378
+ar,1,2,14,Down,"[8, 20, 3]",480,113.741,1.997,115.738,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257991580.609,20918.378
+ar,1,2,15,O,"[8, 20, 3]",480,50.055,2.058,52.113,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257991792.778,20918.378
+ar,1,2,15,Down,"[8, 20, 3]",480,113.617,1.902,115.519,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257992085.44,20918.378
+ar,1,2,16,O,"[8, 20, 3]",480,49.868,2.058,51.926,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257992296.455,20918.378
+ar,1,2,16,Down,"[8, 20, 3]",480,114.022,1.964,115.986,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257992588.712,20918.378
+ar,1,2,17,O,"[8, 20, 3]",480,49.869,2.058,51.927,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257992801.223,20918.378
+ar,1,2,17,Down,"[8, 20, 3]",480,115.144,2.028,117.172,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257993093.512,20918.378
+ar,1,2,18,O,"[8, 20, 3]",480,49.807,2.059,51.866,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257993306.989,20918.378
+ar,1,2,18,Down,"[8, 20, 3]",480,114.302,1.934,116.236,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257993600.682,20918.378
+ar,1,2,19,O,"[8, 20, 3]",480,50.056,2.027,52.083,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257993813.785,20918.378
+ar,1,2,19,Down,"[8, 20, 3]",480,113.866,1.933,115.799,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257994106.292,20918.378
+ar,1,2,20,O,"[8, 20, 3]",480,51.178,2.277,53.455,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257994321.985,20918.378
+ar,1,2,20,Down,"[8, 20, 3]",480,116.547,2.308,118.855,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257994621.696,20918.378
+ar,1,2,21,O,"[8, 20, 3]",480,51.209,2.432,53.641,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257994841.63,20918.378
+ar,1,2,21,Down,"[8, 20, 3]",480,115.518,2.276,117.794,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257995143.087,20918.378
+ar,1,2,22,O,"[8, 20, 3]",480,50.929,2.401,53.33,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257995362.304,20918.378
+ar,1,2,22,Down,"[8, 20, 3]",480,123.503,2.308,125.811,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257995669.219,20918.378
+ar,1,2,23,O,"[8, 20, 3]",480,54.546,2.308,56.854,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257995901.192,20918.378
+ar,1,2,23,Down,"[8, 20, 3]",480,115.549,2.309,117.858,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257996220.052,20918.378
+ar,1,2,24,O,"[8, 20, 3]",480,51.24,2.433,53.673,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257996439.362,20918.378
+ar,1,2,24,Down,"[8, 20, 3]",480,115.55,2.214,117.764,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257996741.349,20918.378
+ar,1,2,25,O,"[8, 20, 3]",480,51.303,2.432,53.735,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257996960.254,20918.378
+ar,1,2,25,Down,"[8, 20, 3]",480,115.238,2.37,117.608,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257997262.959,20918.378
+ar,1,2,26,O,"[8, 20, 3]",480,51.428,2.432,53.86,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257997481.552,20918.378
+ar,1,2,26,Down,"[8, 20, 3]",480,115.393,2.246,117.639,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257997782.199,20918.378
+ar,1,2,27,O,"[8, 20, 3]",480,51.272,2.37,53.642,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257998002.725,20918.378
+ar,1,2,27,Down,"[8, 20, 3]",480,115.144,2.245,117.389,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257998303.902,20918.378
+ar,1,2,28,O,"[8, 20, 3]",480,51.241,2.37,53.611,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257998521.965,20918.378
+ar,1,2,28,Down,"[8, 20, 3]",480,115.363,2.245,117.608,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257998825.044,20918.378
+ar,1,2,29,O,"[8, 20, 3]",480,51.179,2.432,53.611,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257999043.075,20918.378
+ar,1,2,29,Down,"[8, 20, 3]",480,115.58,2.307,117.887,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257999344.471,20918.378
+ar,1,2,30,O,"[8, 20, 3]",480,51.553,2.371,53.924,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257999562.814,20918.378
+ar,1,2,30,Down,"[8, 20, 3]",480,115.986,2.308,118.294,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706257999864.365,20918.378
+ar,1,2,31,O,"[8, 20, 3]",480,51.21,2.308,53.518,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258000083.55,20918.378
+ar,1,2,31,Down,"[8, 20, 3]",480,115.643,2.308,117.951,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258000383.573,20918.378
+ar,1,2,32,O,"[8, 20, 3]",480,51.74,2.37,54.11,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258000603.694,20918.378
+ar,1,2,32,Down,"[8, 20, 3]",480,115.581,2.308,117.889,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258000903.998,20918.378
+ar,1,2,33,O,"[8, 20, 3]",480,51.147,2.401,53.548,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258001122.435,20918.378
+ar,1,2,33,Down,"[8, 20, 3]",480,115.018,2.37,117.388,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258001423.02,20918.378
+ar,1,2,34,O,"[8, 20, 3]",480,50.96,2.371,53.331,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258001641.737,20918.378
+ar,1,2,34,Down,"[8, 20, 3]",480,115.675,2.339,118.014,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258001941.666,20918.378
+ar,1,2,35,O,"[8, 20, 3]",480,51.241,2.433,53.674,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258002705.322,20918.378
+ar,1,2,35,Down,"[8, 20, 3]",480,116.329,2.401,118.73,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params),6706258003005.407,20918.378
+ar,2,1,0,O,"[40, 1, 1]",40,54.522,0,54.522,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972161026.603,25277.624
+ar,2,1,0,Down,"[40, 1, 1]",40,121.974,0,121.974,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972161354.451,25277.624
+ar,2,1,1,O,"[40, 1, 1]",40,54.684,0,54.684,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972161592.276,25277.624
+ar,2,1,1,Down,"[40, 1, 1]",40,123.635,0,123.635,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972161919.602,25277.624
+ar,2,1,2,O,"[40, 1, 1]",40,53.642,0,53.642,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972162160.033,25277.624
+ar,2,1,2,Down,"[40, 1, 1]",40,124.743,0,124.743,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972162487.359,25277.624
+ar,2,1,3,O,"[40, 1, 1]",40,54.782,0,54.782,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972162729.809,25277.624
+ar,2,1,3,Down,"[40, 1, 1]",40,123.178,0,123.178,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972163056.159,25277.624
+ar,2,1,4,O,"[40, 1, 1]",40,54.099,0,54.099,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972163294.862,25277.624
+ar,2,1,4,Down,"[40, 1, 1]",40,122.886,0,122.886,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972163621.831,25277.624
+ar,2,1,5,O,"[40, 1, 1]",40,54.717,0,54.717,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972163857.832,25277.624
+ar,2,1,5,Down,"[40, 1, 1]",40,123.603,0,123.603,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972164187.242,25277.624
+ar,2,1,6,O,"[40, 1, 1]",40,53.448,0,53.448,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972164422.559,25277.624
+ar,2,1,6,Down,"[40, 1, 1]",40,122.299,0,122.299,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972164750.212,25277.624
+ar,2,1,7,O,"[40, 1, 1]",40,54.261,0,54.261,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972164986.343,25277.624
+ar,2,1,7,Down,"[40, 1, 1]",40,123.407,0,123.407,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972165314.418,25277.624
+ar,2,1,8,O,"[40, 1, 1]",40,53.87,0,53.87,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972165552.08,25277.624
+ar,2,1,8,Down,"[40, 1, 1]",40,122.788,0,122.788,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972165877.974,25277.624
+ar,2,1,9,O,"[40, 1, 1]",40,54.685,0,54.685,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972166116.873,25277.624
+ar,2,1,9,Down,"[40, 1, 1]",40,123.016,0,123.016,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972166444.297,25277.624
+ar,2,1,10,O,"[40, 1, 1]",40,53.903,0,53.903,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972166682.252,25277.624
+ar,2,1,10,Down,"[40, 1, 1]",40,123.993,0,123.993,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972167010.426,25277.624
+ar,2,1,11,O,"[40, 1, 1]",40,55.369,0,55.369,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972167249.293,25277.624
+ar,2,1,11,Down,"[40, 1, 1]",40,123.016,0,123.016,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972167576.88,25277.624
+ar,2,1,12,O,"[40, 1, 1]",40,54.684,0,54.684,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972167815.194,25277.624
+ar,2,1,12,Down,"[40, 1, 1]",40,125.23,0,125.23,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972168140.403,25277.624
+ar,2,1,13,O,"[40, 1, 1]",40,54.522,0,54.522,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972168378.26,25277.624
+ar,2,1,13,Down,"[40, 1, 1]",40,122.821,0,122.821,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972168706.824,25277.624
+ar,2,1,14,O,"[40, 1, 1]",40,54.49,0,54.49,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972168944.095,25277.624
+ar,2,1,14,Down,"[40, 1, 1]",40,123.798,0,123.798,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972169273.571,25277.624
+ar,2,1,15,O,"[40, 1, 1]",40,54.652,0,54.652,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972169509.898,25277.624
+ar,2,1,15,Down,"[40, 1, 1]",40,130.051,0,130.051,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972169838.788,25277.624
+ar,2,1,16,O,"[40, 1, 1]",40,57.746,0,57.746,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972170086.286,25277.624
+ar,2,1,16,Down,"[40, 1, 1]",40,123.048,0,123.048,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972170423.514,25277.624
+ar,2,1,17,O,"[40, 1, 1]",40,54.685,0,54.685,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972170662.315,25277.624
+ar,2,1,17,Down,"[40, 1, 1]",40,123.928,0,123.928,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972170989.544,25277.624
+ar,2,1,18,O,"[40, 1, 1]",40,54.49,0,54.49,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972171229.323,25277.624
+ar,2,1,18,Down,"[40, 1, 1]",40,123.896,0,123.896,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972171554.858,25277.624
+ar,2,1,19,O,"[40, 1, 1]",40,54.783,0,54.783,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972171794.409,25277.624
+ar,2,1,19,Down,"[40, 1, 1]",40,122.104,0,122.104,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972172121.671,25277.624
+ar,2,1,20,O,"[40, 1, 1]",40,56.28,0,56.28,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972172360.538,25277.624
+ar,2,1,20,Down,"[40, 1, 1]",40,123.863,0,123.863,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972172689.786,25277.624
+ar,2,1,21,O,"[40, 1, 1]",40,54.196,0,54.196,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972172927.383,25277.624
+ar,2,1,21,Down,"[40, 1, 1]",40,121.648,0,121.648,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972173257.315,25277.624
+ar,2,1,22,O,"[40, 1, 1]",40,54.522,0,54.522,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972173491.882,25277.624
+ar,2,1,22,Down,"[40, 1, 1]",40,122.527,0,122.527,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972174142.725,25277.624
+ar,2,1,23,O,"[40, 1, 1]",40,731.029,0,731.029,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972174379.833,25277.624
+ar,2,1,23,Down,"[40, 1, 1]",40,124.775,0,124.775,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972175387.999,25277.624
+ar,2,1,24,O,"[40, 1, 1]",40,55.955,0,55.955,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972175625.986,25277.624
+ar,2,1,24,Down,"[40, 1, 1]",40,124.449,0,124.449,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972176819.084,25277.624
+ar,2,1,25,O,"[40, 1, 1]",40,54.684,0,54.684,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972177060.98,25277.624
+ar,2,1,25,Down,"[40, 1, 1]",40,123.147,0,123.147,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972177385.928,25277.624
+ar,2,1,26,O,"[40, 1, 1]",40,54.782,0,54.782,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972177627.238,25277.624
+ar,2,1,26,Down,"[40, 1, 1]",40,125.263,0,125.263,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972177954.695,25277.624
+ar,2,1,27,O,"[40, 1, 1]",40,55.531,0,55.531,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972178195.386,25277.624
+ar,2,1,27,Down,"[40, 1, 1]",40,122.365,0,122.365,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972178523.787,25277.624
+ar,2,1,28,O,"[40, 1, 1]",40,54.555,0,54.555,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972178762.719,25277.624
+ar,2,1,28,Down,"[40, 1, 1]",40,125.459,0,125.459,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972179089.427,25277.624
+ar,2,1,29,O,"[40, 1, 1]",40,54.424,0,54.424,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972179329.043,25277.624
+ar,2,1,29,Down,"[40, 1, 1]",40,124.482,0,124.482,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972179658.487,25277.624
+ar,2,1,30,O,"[40, 1, 1]",40,54.392,0,54.392,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972179896.507,25277.624
+ar,2,1,30,Down,"[40, 1, 1]",40,123.179,0,123.179,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972180226.602,25277.624
+ar,2,1,31,O,"[40, 1, 1]",40,54.652,0,54.652,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972180462.57,25277.624
+ar,2,1,31,Down,"[40, 1, 1]",40,122.528,0,122.528,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972180792.958,25277.624
+ar,2,1,32,O,"[40, 1, 1]",40,53.414,0,53.414,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972181029.936,25277.624
+ar,2,1,32,Down,"[40, 1, 1]",40,125.296,0,125.296,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972181355.276,25277.624
+ar,2,1,33,O,"[40, 1, 1]",40,55.238,0,55.238,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972181595.902,25277.624
+ar,2,1,33,Down,"[40, 1, 1]",40,124.547,0,124.547,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972181922.707,25277.624
+ar,2,1,34,O,"[40, 1, 1]",40,55.206,0,55.206,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972182163.332,25277.624
+ar,2,1,34,Down,"[40, 1, 1]",40,123.538,0,123.538,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972182491.766,25277.624
+ar,2,1,35,O,"[40, 1, 1]",40,54.652,0,54.652,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972182730.145,25277.624
+ar,2,1,35,Down,"[40, 1, 1]",40,123.081,0,123.081,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972183057.146,25277.624
+ar,2,2,0,O,"[40, 1, 1]",40,54.164,0,54.164,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972185356.802,24801.485
+ar,2,2,0,Down,"[40, 1, 1]",40,123.211,0,123.211,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972185683.673,24801.485
+ar,2,2,1,O,"[40, 1, 1]",40,54.164,0,54.164,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972185922.344,24801.485
+ar,2,2,1,Down,"[40, 1, 1]",40,123.081,0,123.081,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972186248.433,24801.485
+ar,2,2,2,O,"[40, 1, 1]",40,53.773,0,53.773,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972186486.681,24801.485
+ar,2,2,2,Down,"[40, 1, 1]",40,123.309,0,123.309,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972186811.663,24801.485
+ar,2,2,3,O,"[40, 1, 1]",40,54.88,0,54.88,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972187051.637,24801.485
+ar,2,2,3,Down,"[40, 1, 1]",40,124.612,0,124.612,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972187378.019,24801.485
+ar,2,2,4,O,"[40, 1, 1]",40,54.522,0,54.522,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972187619.035,24801.485
+ar,2,2,4,Down,"[40, 1, 1]",40,124.156,0,124.156,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972187946.851,24801.485
+ar,2,2,5,O,"[40, 1, 1]",40,55.466,0,55.466,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972188190.343,24801.485
+ar,2,2,5,Down,"[40, 1, 1]",40,124.384,0,124.384,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972188534.182,24801.485
+ar,2,2,6,O,"[40, 1, 1]",40,54.88,0,54.88,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972188778.651,24801.485
+ar,2,2,6,Down,"[40, 1, 1]",40,124.287,0,124.287,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972189122.816,24801.485
+ar,2,2,7,O,"[40, 1, 1]",40,55.238,0,55.238,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972189366.243,24801.485
+ar,2,2,7,Down,"[40, 1, 1]",40,124.645,0,124.645,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972189709.854,24801.485
+ar,2,2,8,O,"[40, 1, 1]",40,55.433,0,55.433,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972189954.584,24801.485
+ar,2,2,8,Down,"[40, 1, 1]",40,133.21,0,133.21,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972190301.713,24801.485
+ar,2,2,9,O,"[40, 1, 1]",40,59.374,0,59.374,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972190563.933,24801.485
+ar,2,2,9,Down,"[40, 1, 1]",40,125.035,0,125.035,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972190910.801,24801.485
+ar,2,2,10,O,"[40, 1, 1]",40,55.011,0,55.011,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972191159.569,24801.485
+ar,2,2,10,Down,"[40, 1, 1]",40,125.264,0,125.264,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972191500.574,24801.485
+ar,2,2,11,O,"[40, 1, 1]",40,55.433,0,55.433,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972191748.627,24801.485
+ar,2,2,11,Down,"[40, 1, 1]",40,124.092,0,124.092,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972192088.394,24801.485
+ar,2,2,12,O,"[40, 1, 1]",40,55.336,0,55.336,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972192335.535,24801.485
+ar,2,2,12,Down,"[40, 1, 1]",40,125.46,0,125.46,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972192676.442,24801.485
+ar,2,2,13,O,"[40, 1, 1]",40,55.466,0,55.466,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972192920.879,24801.485
+ar,2,2,13,Down,"[40, 1, 1]",40,124.254,0,124.254,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972193265.956,24801.485
+ar,2,2,14,O,"[40, 1, 1]",40,55.206,0,55.206,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972193509.48,24801.485
+ar,2,2,14,Down,"[40, 1, 1]",40,125.134,0,125.134,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972193853.189,24801.485
+ar,2,2,15,O,"[40, 1, 1]",40,55.728,0,55.728,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972194097.658,24801.485
+ar,2,2,15,Down,"[40, 1, 1]",40,125.166,0,125.166,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972194921.023,24801.485
+ar,2,2,16,O,"[40, 1, 1]",40,55.727,0,55.727,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972196384.385,24801.485
+ar,2,2,16,Down,"[40, 1, 1]",40,123.831,0,123.831,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972196723.827,24801.485
+ar,2,2,17,O,"[40, 1, 1]",40,55.108,0,55.108,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972196970.837,24801.485
+ar,2,2,17,Down,"[40, 1, 1]",40,125.655,0,125.655,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972197309.139,24801.485
+ar,2,2,18,O,"[40, 1, 1]",40,55.434,0,55.434,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972197557.777,24801.485
+ar,2,2,18,Down,"[40, 1, 1]",40,124.416,0,124.416,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972197896.764,24801.485
+ar,2,2,19,O,"[40, 1, 1]",40,55.271,0,55.271,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972198144.033,24801.485
+ar,2,2,19,Down,"[40, 1, 1]",40,124.84,0,124.84,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972198484.323,24801.485
+ar,2,2,20,O,"[40, 1, 1]",40,55.889,0,55.889,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972198732.766,24801.485
+ar,2,2,20,Down,"[40, 1, 1]",40,124.971,0,124.971,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972199075.204,24801.485
+ar,2,2,21,O,"[40, 1, 1]",40,54.881,0,54.881,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972199320.194,24801.485
+ar,2,2,21,Down,"[40, 1, 1]",40,123.309,0,123.309,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972199665.858,24801.485
+ar,2,2,22,O,"[40, 1, 1]",40,55.207,0,55.207,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972199908.958,24801.485
+ar,2,2,22,Down,"[40, 1, 1]",40,123.668,0,123.668,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972200250.388,24801.485
+ar,2,2,23,O,"[40, 1, 1]",40,55.433,0,55.433,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972200493.848,24801.485
+ar,2,2,23,Down,"[40, 1, 1]",40,123.732,0,123.732,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972200839.869,24801.485
+ar,2,2,24,O,"[40, 1, 1]",40,55.498,0,55.498,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972201082.547,24801.485
+ar,2,2,24,Down,"[40, 1, 1]",40,124.677,0,124.677,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972201423.357,24801.485
+ar,2,2,25,O,"[40, 1, 1]",40,55.629,0,55.629,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972201670.79,24801.485
+ar,2,2,25,Down,"[40, 1, 1]",40,123.863,0,123.863,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972202009.418,24801.485
+ar,2,2,26,O,"[40, 1, 1]",40,55.304,0,55.304,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972202256.688,24801.485
+ar,2,2,26,Down,"[40, 1, 1]",40,124.97,0,124.97,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972202598.313,24801.485
+ar,2,2,27,O,"[40, 1, 1]",40,55.63,0,55.63,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972202846.527,24801.485
+ar,2,2,27,Down,"[40, 1, 1]",40,124.808,0,124.808,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972203186.393,24801.485
+ar,2,2,28,O,"[40, 1, 1]",40,55.564,0,55.564,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972203434.184,24801.485
+ar,2,2,28,Down,"[40, 1, 1]",40,125.295,0,125.295,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972203774.116,24801.485
+ar,2,2,29,O,"[40, 1, 1]",40,55.141,0,55.141,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972204018.03,24801.485
+ar,2,2,29,Down,"[40, 1, 1]",40,123.863,0,123.863,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972204360.73,24801.485
+ar,2,2,30,O,"[40, 1, 1]",40,55.109,0,55.109,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972204604.71,24801.485
+ar,2,2,30,Down,"[40, 1, 1]",40,123.602,0,123.602,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972204948.322,24801.485
+ar,2,2,31,O,"[40, 1, 1]",40,55.467,0,55.467,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972205190.641,24801.485
+ar,2,2,31,Down,"[40, 1, 1]",40,124.123,0,124.123,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972205534.644,24801.485
+ar,2,2,32,O,"[40, 1, 1]",40,55.043,0,55.043,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972205778.135,24801.485
+ar,2,2,32,Down,"[40, 1, 1]",40,125.784,0,125.784,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972206116.21,24801.485
+ar,2,2,33,O,"[40, 1, 1]",40,55.661,0,55.661,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972206365.467,24801.485
+ar,2,2,33,Down,"[40, 1, 1]",40,124.156,0,124.156,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972206704.812,24801.485
+ar,2,2,34,O,"[40, 1, 1]",40,55.76,0,55.76,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972206951.593,24801.485
+ar,2,2,34,Down,"[40, 1, 1]",40,125.427,0,125.427,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972207292.012,24801.485
+ar,2,2,35,O,"[40, 1, 1]",40,55.304,0,55.304,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972207540.162,24801.485
+ar,2,2,35,Down,"[40, 1, 1]",40,124.449,0,124.449,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6707972207880.321,24801.485
+ar,3,1,0,O,"[40, 1, 1]",40,52.512,0,52.512,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338875923.059,22570.727
+ar,3,1,0,Down,"[40, 1, 1]",40,119.18,0,119.18,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338876239.136,22570.727
+ar,3,1,1,O,"[40, 1, 1]",40,52.701,0,52.701,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338876476.491,22570.727
+ar,3,1,1,Down,"[40, 1, 1]",40,120.059,0,120.059,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338876792.756,22570.727
+ar,3,1,2,O,"[40, 1, 1]",40,52.512,0,52.512,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338877032.309,22570.727
+ar,3,1,2,Down,"[40, 1, 1]",40,118.803,0,118.803,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338877346.942,22570.727
+ar,3,1,3,O,"[40, 1, 1]",40,52.418,0,52.418,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338877584.078,22570.727
+ar,3,1,3,Down,"[40, 1, 1]",40,119.243,0,119.243,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338877899.338,22570.727
+ar,3,1,4,O,"[40, 1, 1]",40,52.858,0,52.858,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338878137.478,22570.727
+ar,3,1,4,Down,"[40, 1, 1]",40,119.118,0,119.118,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338878454.528,22570.727
+ar,3,1,5,O,"[40, 1, 1]",40,52.606,0,52.606,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338878690.001,22570.727
+ar,3,1,5,Down,"[40, 1, 1]",40,120.373,0,120.373,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338879010.942,22570.727
+ar,3,1,6,O,"[40, 1, 1]",40,52.732,0,52.732,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338879246.383,22570.727
+ar,3,1,6,Down,"[40, 1, 1]",40,118.96,0,118.96,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338879565.787,22570.727
+ar,3,1,7,O,"[40, 1, 1]",40,51.979,0,51.979,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338879798.623,22570.727
+ar,3,1,7,Down,"[40, 1, 1]",40,119.495,0,119.495,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338880117.21,22570.727
+ar,3,1,8,O,"[40, 1, 1]",40,52.7,0,52.7,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338880352.84,22570.727
+ar,3,1,8,Down,"[40, 1, 1]",40,118.74,0,118.74,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338880667.159,22570.727
+ar,3,1,9,O,"[40, 1, 1]",40,52.669,0,52.669,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338880903.698,22570.727
+ar,3,1,9,Down,"[40, 1, 1]",40,118.206,0,118.206,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338881221.627,22570.727
+ar,3,1,10,O,"[40, 1, 1]",40,52.951,0,52.951,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338881458.166,22570.727
+ar,3,1,10,Down,"[40, 1, 1]",40,118.646,0,118.646,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338881773.835,22570.727
+ar,3,1,11,O,"[40, 1, 1]",40,52.009,0,52.009,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338882011.473,22570.727
+ar,3,1,11,Down,"[40, 1, 1]",40,118.709,0,118.709,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338882325.007,22570.727
+ar,3,1,12,O,"[40, 1, 1]",40,52.355,0,52.355,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338882563.273,22570.727
+ar,3,1,12,Down,"[40, 1, 1]",40,119.525,0,119.525,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338882877.906,22570.727
+ar,3,1,13,O,"[40, 1, 1]",40,53.453,0,53.453,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338883113.41,22570.727
+ar,3,1,13,Down,"[40, 1, 1]",40,120.121,0,120.121,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338883434.791,22570.727
+ar,3,1,14,O,"[40, 1, 1]",40,52.795,0,52.795,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338883670.514,22570.727
+ar,3,1,14,Down,"[40, 1, 1]",40,118.207,0,118.207,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338883990.075,22570.727
+ar,3,1,15,O,"[40, 1, 1]",40,51.884,0,51.884,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338884224.009,22570.727
+ar,3,1,15,Down,"[40, 1, 1]",40,120.341,0,120.341,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338884542.785,22570.727
+ar,3,1,16,O,"[40, 1, 1]",40,53.203,0,53.203,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338884778.383,22570.727
+ar,3,1,16,Down,"[40, 1, 1]",40,118.489,0,118.489,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338885096.469,22570.727
+ar,3,1,17,O,"[40, 1, 1]",40,52.512,0,52.512,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338885332.883,22570.727
+ar,3,1,17,Down,"[40, 1, 1]",40,120.53,0,120.53,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338885649.022,22570.727
+ar,3,1,18,O,"[40, 1, 1]",40,52.261,0,52.261,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338885888.92,22570.727
+ar,3,1,18,Down,"[40, 1, 1]",40,119.494,0,119.494,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338886204.149,22570.727
+ar,3,1,19,O,"[40, 1, 1]",40,52.731,0,52.731,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338886443.106,22570.727
+ar,3,1,19,Down,"[40, 1, 1]",40,119.776,0,119.776,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338886758.178,22570.727
+ar,3,1,20,O,"[40, 1, 1]",40,52.763,0,52.763,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338886998.704,22570.727
+ar,3,1,20,Down,"[40, 1, 1]",40,119.4,0,119.4,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338887317.668,22570.727
+ar,3,1,21,O,"[40, 1, 1]",40,52.669,0,52.669,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338887552.669,22570.727
+ar,3,1,21,Down,"[40, 1, 1]",40,119.808,0,119.808,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338887871.414,22570.727
+ar,3,1,22,O,"[40, 1, 1]",40,52.7,0,52.7,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338888106.259,22570.727
+ar,3,1,22,Down,"[40, 1, 1]",40,119.117,0,119.117,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338888424.156,22570.727
+ar,3,1,23,O,"[40, 1, 1]",40,52.167,0,52.167,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338888658.09,22570.727
+ar,3,1,23,Down,"[40, 1, 1]",40,127.466,0,127.466,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338888988.04,22570.727
+ar,3,1,24,O,"[40, 1, 1]",40,55.337,0,55.337,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338889235.66,22570.727
+ar,3,1,24,Down,"[40, 1, 1]",40,120.154,0,120.154,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338889554.592,22570.727
+ar,3,1,25,O,"[40, 1, 1]",40,52.417,0,52.417,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338889795.056,22570.727
+ar,3,1,25,Down,"[40, 1, 1]",40,118.239,0,118.239,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338890113.643,22570.727
+ar,3,1,26,O,"[40, 1, 1]",40,52.45,0,52.45,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338890350.214,22570.727
+ar,3,1,26,Down,"[40, 1, 1]",40,119.054,0,119.054,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338890665.726,22570.727
+ar,3,1,27,O,"[40, 1, 1]",40,51.759,0,51.759,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338890903.019,22570.727
+ar,3,1,27,Down,"[40, 1, 1]",40,118.521,0,118.521,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338891217.651,22570.727
+ar,3,1,28,O,"[40, 1, 1]",40,52.48,0,52.48,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338891453.689,22570.727
+ar,3,1,28,Down,"[40, 1, 1]",40,120.09,0,120.09,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338891769.483,22570.727
+ar,3,1,29,O,"[40, 1, 1]",40,51.696,0,51.696,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338892005.301,22570.727
+ar,3,1,29,Down,"[40, 1, 1]",40,119.871,0,119.871,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338892322.758,22570.727
+ar,3,1,30,O,"[40, 1, 1]",40,53.045,0,53.045,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338892557.823,22570.727
+ar,3,1,30,Down,"[40, 1, 1]",40,120.561,0,120.561,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338892876.63,22570.727
+ar,3,1,31,O,"[40, 1, 1]",40,52.826,0,52.826,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338893114.425,22570.727
+ar,3,1,31,Down,"[40, 1, 1]",40,122.224,0,122.224,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338893436.56,22570.727
+ar,3,1,32,O,"[40, 1, 1]",40,52.512,0,52.512,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338893674.198,22570.727
+ar,3,1,32,Down,"[40, 1, 1]",40,119.588,0,119.588,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338893990.965,22570.727
+ar,3,1,33,O,"[40, 1, 1]",40,51.947,0,51.947,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338894230.11,22570.727
+ar,3,1,33,Down,"[40, 1, 1]",40,118.929,0,118.929,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338894546.657,22570.727
+ar,3,1,34,O,"[40, 1, 1]",40,53.234,0,53.234,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338894784.86,22570.727
+ar,3,1,34,Down,"[40, 1, 1]",40,118.741,0,118.741,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338895101.156,22570.727
+ar,3,1,35,O,"[40, 1, 1]",40,51.978,0,51.978,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338895338.261,22570.727
+ar,3,1,35,Down,"[40, 1, 1]",40,118.175,0,118.175,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338895654.338,22570.727
+ar,3,2,0,O,"[40, 1, 1]",40,52.449,0,52.449,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338897928.52,22389.996
+ar,3,2,0,Down,"[40, 1, 1]",40,118.93,0,118.93,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338898242.116,22389.996
+ar,3,2,1,O,"[40, 1, 1]",40,52.229,0,52.229,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338898479.127,22389.996
+ar,3,2,1,Down,"[40, 1, 1]",40,119.463,0,119.463,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338898796.553,22389.996
+ar,3,2,2,O,"[40, 1, 1]",40,52.324,0,52.324,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338899034.882,22389.996
+ar,3,2,2,Down,"[40, 1, 1]",40,118.991,0,118.991,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338899351.116,22389.996
+ar,3,2,3,O,"[40, 1, 1]",40,52.417,0,52.417,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338899588.817,22389.996
+ar,3,2,3,Down,"[40, 1, 1]",40,119.055,0,119.055,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338899902.57,22389.996
+ar,3,2,4,O,"[40, 1, 1]",40,52.669,0,52.669,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338900140.491,22389.996
+ar,3,2,4,Down,"[40, 1, 1]",40,118.019,0,118.019,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338900457.352,22389.996
+ar,3,2,5,O,"[40, 1, 1]",40,52.198,0,52.198,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338900690.439,22389.996
+ar,3,2,5,Down,"[40, 1, 1]",40,119.274,0,119.274,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338901008.901,22389.996
+ar,3,2,6,O,"[40, 1, 1]",40,52.513,0,52.513,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338901243.651,22389.996
+ar,3,2,6,Down,"[40, 1, 1]",40,121.376,0,121.376,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338901567.67,22389.996
+ar,3,2,7,O,"[40, 1, 1]",40,53.202,0,53.202,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338901809.106,22389.996
+ar,3,2,7,Down,"[40, 1, 1]",40,120.812,0,120.812,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338902135.572,22389.996
+ar,3,2,8,O,"[40, 1, 1]",40,53.422,0,53.422,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338902376.474,22389.996
+ar,3,2,8,Down,"[40, 1, 1]",40,120.435,0,120.435,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338902700.084,22389.996
+ar,3,2,9,O,"[40, 1, 1]",40,53.642,0,53.642,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338902942.995,22389.996
+ar,3,2,9,Down,"[40, 1, 1]",40,120.498,0,120.498,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338903268.708,22389.996
+ar,3,2,10,O,"[40, 1, 1]",40,53.391,0,53.391,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338903511.305,22389.996
+ar,3,2,10,Down,"[40, 1, 1]",40,120.467,0,120.467,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338903835.48,22389.996
+ar,3,2,11,O,"[40, 1, 1]",40,52.576,0,52.576,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338904079.552,22389.996
+ar,3,2,11,Down,"[40, 1, 1]",40,120.655,0,120.655,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338904402.095,22389.996
+ar,3,2,12,O,"[40, 1, 1]",40,53.391,0,53.391,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338904646.89,22389.996
+ar,3,2,12,Down,"[40, 1, 1]",40,119.494,0,119.494,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338904971.755,22389.996
+ar,3,2,13,O,"[40, 1, 1]",40,54.74,0,54.74,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338905210.272,22389.996
+ar,3,2,13,Down,"[40, 1, 1]",40,121.377,0,121.377,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338905542.011,22389.996
+ar,3,2,14,O,"[40, 1, 1]",40,53.36,0,53.36,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338905782.788,22389.996
+ar,3,2,14,Down,"[40, 1, 1]",40,120.184,0,120.184,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338906111.106,22389.996
+ar,3,2,15,O,"[40, 1, 1]",40,52.888,0,52.888,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338906349.592,22389.996
+ar,3,2,15,Down,"[40, 1, 1]",40,120.781,0,120.781,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338906676.685,22389.996
+ar,3,2,16,O,"[40, 1, 1]",40,53.955,0,53.955,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338906917.337,22389.996
+ar,3,2,16,Down,"[40, 1, 1]",40,119.557,0,119.557,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338907241.072,22389.996
+ar,3,2,17,O,"[40, 1, 1]",40,53.391,0,53.391,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338907483.387,22389.996
+ar,3,2,17,Down,"[40, 1, 1]",40,123.543,0,123.543,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338907808.158,22389.996
+ar,3,2,18,O,"[40, 1, 1]",40,53.39,0,53.39,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338908054.899,22389.996
+ar,3,2,18,Down,"[40, 1, 1]",40,128.345,0,128.345,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338908378.603,22389.996
+ar,3,2,19,O,"[40, 1, 1]",40,56.184,0,56.184,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338908635.984,22389.996
+ar,3,2,19,Down,"[40, 1, 1]",40,120.279,0,120.279,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338908975.319,22389.996
+ar,3,2,20,O,"[40, 1, 1]",40,54.552,0,54.552,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338909218.544,22389.996
+ar,3,2,20,Down,"[40, 1, 1]",40,120.592,0,120.592,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338909544.508,22389.996
+ar,3,2,21,O,"[40, 1, 1]",40,53.579,0,53.579,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338909785.536,22389.996
+ar,3,2,21,Down,"[40, 1, 1]",40,121.91,0,121.91,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338910113.132,22389.996
+ar,3,2,22,O,"[40, 1, 1]",40,53.956,0,53.956,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338910353.877,22389.996
+ar,3,2,22,Down,"[40, 1, 1]",40,120.279,0,120.279,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338910682.415,22389.996
+ar,3,2,23,O,"[40, 1, 1]",40,52.858,0,52.858,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338910922.281,22389.996
+ar,3,2,23,Down,"[40, 1, 1]",40,121.534,0,121.534,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338911248.214,22389.996
+ar,3,2,24,O,"[40, 1, 1]",40,53.956,0,53.956,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338911488.74,22389.996
+ar,3,2,24,Down,"[40, 1, 1]",40,121.314,0,121.314,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338911812.381,22389.996
+ar,3,2,25,O,"[40, 1, 1]",40,53.516,0,53.516,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338912056.768,22389.996
+ar,3,2,25,Down,"[40, 1, 1]",40,120.624,0,120.624,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338912382.763,22389.996
+ar,3,2,26,O,"[40, 1, 1]",40,53.768,0,53.768,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338912626.929,22389.996
+ar,3,2,26,Down,"[40, 1, 1]",40,120.938,0,120.938,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338912953.144,22389.996
+ar,3,2,27,O,"[40, 1, 1]",40,52.576,0,52.576,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338913196.275,22389.996
+ar,3,2,27,Down,"[40, 1, 1]",40,120.624,0,120.624,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338913519.351,22389.996
+ar,3,2,28,O,"[40, 1, 1]",40,54.175,0,54.175,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338913762.828,22389.996
+ar,3,2,28,Down,"[40, 1, 1]",40,120.687,0,120.687,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338914088.54,22389.996
+ar,3,2,29,O,"[40, 1, 1]",40,52.481,0,52.481,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338914327.309,22389.996
+ar,3,2,29,Down,"[40, 1, 1]",40,121.158,0,121.158,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338914660.586,22389.996
+ar,3,2,30,O,"[40, 1, 1]",40,54.615,0,54.615,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338914901.645,22389.996
+ar,3,2,30,Down,"[40, 1, 1]",40,120.969,0,120.969,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338915229.367,22389.996
+ar,3,2,31,O,"[40, 1, 1]",40,53.767,0,53.767,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338915468.355,22389.996
+ar,3,2,31,Down,"[40, 1, 1]",40,123.292,0,123.292,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338915796.39,22389.996
+ar,3,2,32,O,"[40, 1, 1]",40,52.889,0,52.889,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338916038.736,22389.996
+ar,3,2,32,Down,"[40, 1, 1]",40,120.749,0,120.749,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338916362.911,22389.996
+ar,3,2,33,O,"[40, 1, 1]",40,52.512,0,52.512,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338916606.89,22389.996
+ar,3,2,33,Down,"[40, 1, 1]",40,121.095,0,121.095,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338916929.903,22389.996
+ar,3,2,34,O,"[40, 1, 1]",40,54.489,0,54.489,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338917175.168,22389.996
+ar,3,2,34,Down,"[40, 1, 1]",40,120.687,0,120.687,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338917499.5,22389.996
+ar,3,2,35,O,"[40, 1, 1]",40,52.826,0,52.826,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338917742.756,22389.996
+ar,3,2,35,Down,"[40, 1, 1]",40,121.534,0,121.534,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708338918066.492,22389.996
+ar,4,1,0,O,"[40, 1, 1]",40,51.851,0,51.851,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371888836.167,22510.055
+ar,4,1,0,Down,"[40, 1, 1]",40,118.767,0,118.767,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371889149.066,22510.055
+ar,4,1,1,O,"[40, 1, 1]",40,51.604,0,51.604,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371889389.664,22510.055
+ar,4,1,1,Down,"[40, 1, 1]",40,119.047,0,119.047,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371889701.356,22510.055
+ar,4,1,2,O,"[40, 1, 1]",40,51.881,0,51.881,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371889942.11,22510.055
+ar,4,1,2,Down,"[40, 1, 1]",40,117.592,0,117.592,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371890253.895,22510.055
+ar,4,1,3,O,"[40, 1, 1]",40,51.789,0,51.789,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371890492.018,22510.055
+ar,4,1,3,Down,"[40, 1, 1]",40,117.561,0,117.561,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371890802.442,22510.055
+ar,4,1,4,O,"[40, 1, 1]",40,52.068,0,52.068,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371891040.163,22510.055
+ar,4,1,4,Down,"[40, 1, 1]",40,116.54,0,116.54,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371891350.773,22510.055
+ar,4,1,5,O,"[40, 1, 1]",40,51.448,0,51.448,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371891585.215,22510.055
+ar,4,1,5,Down,"[40, 1, 1]",40,118.087,0,118.087,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371891900.496,22510.055
+ar,4,1,6,O,"[40, 1, 1]",40,51.727,0,51.727,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371892136.175,22510.055
+ar,4,1,6,Down,"[40, 1, 1]",40,119.047,0,119.047,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371892453.281,22510.055
+ar,4,1,7,O,"[40, 1, 1]",40,51.108,0,51.108,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371892689.518,22510.055
+ar,4,1,7,Down,"[40, 1, 1]",40,118.304,0,118.304,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371893003.716,22510.055
+ar,4,1,8,O,"[40, 1, 1]",40,51.944,0,51.944,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371893240.911,22510.055
+ar,4,1,8,Down,"[40, 1, 1]",40,117.499,0,117.499,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371893552.913,22510.055
+ar,4,1,9,O,"[40, 1, 1]",40,51.666,0,51.666,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371893791.871,22510.055
+ar,4,1,9,Down,"[40, 1, 1]",40,118.149,0,118.149,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371894106.596,22510.055
+ar,4,1,10,O,"[40, 1, 1]",40,51.727,0,51.727,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371894346.637,22510.055
+ar,4,1,10,Down,"[40, 1, 1]",40,116.448,0,116.448,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371894660.433,22510.055
+ar,4,1,11,O,"[40, 1, 1]",40,51.418,0,51.418,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371894898.835,22510.055
+ar,4,1,11,Down,"[40, 1, 1]",40,119.078,0,119.078,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371895211.517,22510.055
+ar,4,1,12,O,"[40, 1, 1]",40,51.665,0,51.665,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371895451.157,22510.055
+ar,4,1,12,Down,"[40, 1, 1]",40,117.592,0,117.592,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371895762.076,22510.055
+ar,4,1,13,O,"[40, 1, 1]",40,52.593,0,52.593,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371895996.641,22510.055
+ar,4,1,13,Down,"[40, 1, 1]",40,119.913,0,119.913,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371896313.129,22510.055
+ar,4,1,14,O,"[40, 1, 1]",40,51.974,0,51.974,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371896550.015,22510.055
+ar,4,1,14,Down,"[40, 1, 1]",40,116.942,0,116.942,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371896873.278,22510.055
+ar,4,1,15,O,"[40, 1, 1]",40,51.355,0,51.355,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371897108.184,22510.055
+ar,4,1,15,Down,"[40, 1, 1]",40,117.964,0,117.964,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371897421.237,22510.055
+ar,4,1,16,O,"[40, 1, 1]",40,52.408,0,52.408,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371897656.452,22510.055
+ar,4,1,16,Down,"[40, 1, 1]",40,117.282,0,117.282,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371897970.187,22510.055
+ar,4,1,17,O,"[40, 1, 1]",40,51.696,0,51.696,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371898207.66,22510.055
+ar,4,1,17,Down,"[40, 1, 1]",40,119.85,0,119.85,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371898519.724,22510.055
+ar,4,1,18,O,"[40, 1, 1]",40,52.377,0,52.377,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371898760.755,22510.055
+ar,4,1,18,Down,"[40, 1, 1]",40,117.406,0,117.406,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371899074.366,22510.055
+ar,4,1,19,O,"[40, 1, 1]",40,51.758,0,51.758,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371899311.437,22510.055
+ar,4,1,19,Down,"[40, 1, 1]",40,120.036,0,120.036,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371899624.398,22510.055
+ar,4,1,20,O,"[40, 1, 1]",40,52.223,0,52.223,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371899865.986,22510.055
+ar,4,1,20,Down,"[40, 1, 1]",40,120.222,0,120.222,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371900181.082,22510.055
+ar,4,1,21,O,"[40, 1, 1]",40,54.79,0,54.79,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371900426.661,22510.055
+ar,4,1,21,Down,"[40, 1, 1]",40,123.346,0,123.346,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371900757.906,22510.055
+ar,4,1,22,O,"[40, 1, 1]",40,51.975,0,51.975,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371901000.051,22510.055
+ar,4,1,22,Down,"[40, 1, 1]",40,119.665,0,119.665,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371901316.724,22510.055
+ar,4,1,23,O,"[40, 1, 1]",40,51.324,0,51.324,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371901554.415,22510.055
+ar,4,1,23,Down,"[40, 1, 1]",40,119.294,0,119.294,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371901867.87,22510.055
+ar,4,1,24,O,"[40, 1, 1]",40,51.913,0,51.913,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371902104.261,22510.055
+ar,4,1,24,Down,"[40, 1, 1]",40,118.427,0,118.427,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371902417.16,22510.055
+ar,4,1,25,O,"[40, 1, 1]",40,51.944,0,51.944,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371902657.48,22510.055
+ar,4,1,25,Down,"[40, 1, 1]",40,118.118,0,118.118,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371902971.059,22510.055
+ar,4,1,26,O,"[40, 1, 1]",40,51.851,0,51.851,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371903211.317,22510.055
+ar,4,1,26,Down,"[40, 1, 1]",40,117.221,0,117.221,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371903522.669,22510.055
+ar,4,1,27,O,"[40, 1, 1]",40,51.201,0,51.201,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371903759.617,22510.055
+ar,4,1,27,Down,"[40, 1, 1]",40,117.252,0,117.252,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371904071.248,22510.055
+ar,4,1,28,O,"[40, 1, 1]",40,51.634,0,51.634,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371904308.629,22510.055
+ar,4,1,28,Down,"[40, 1, 1]",40,118.025,0,118.025,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371904622.889,22510.055
+ar,4,1,29,O,"[40, 1, 1]",40,50.861,0,50.861,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371904859.62,22510.055
+ar,4,1,29,Down,"[40, 1, 1]",40,119.231,0,119.231,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371905174.066,22510.055
+ar,4,1,30,O,"[40, 1, 1]",40,52.934,0,52.934,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371905410.704,22510.055
+ar,4,1,30,Down,"[40, 1, 1]",40,117.128,0,117.128,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371905726.666,22510.055
+ar,4,1,31,O,"[40, 1, 1]",40,51.944,0,51.944,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371905961.324,22510.055
+ar,4,1,31,Down,"[40, 1, 1]",40,120.345,0,120.345,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371906278.338,22510.055
+ar,4,1,32,O,"[40, 1, 1]",40,51.666,0,51.666,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371906517.327,22510.055
+ar,4,1,32,Down,"[40, 1, 1]",40,117.19,0,117.19,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371906830.938,22510.055
+ar,4,1,33,O,"[40, 1, 1]",40,50.923,0,50.923,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371907069.958,22510.055
+ar,4,1,33,Down,"[40, 1, 1]",40,118.706,0,118.706,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371907382.579,22510.055
+ar,4,1,34,O,"[40, 1, 1]",40,52.191,0,52.191,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371907621.754,22510.055
+ar,4,1,34,Down,"[40, 1, 1]",40,119.201,0,119.201,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371907933.261,22510.055
+ar,4,1,35,O,"[40, 1, 1]",40,51.325,0,51.325,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371908172.312,22510.055
+ar,4,1,35,Down,"[40, 1, 1]",40,117.87,0,117.87,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371908483.448,22510.055
+ar,4,2,0,O,"[40, 1, 1]",40,51.881,0,51.881,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371910631.51,21927.879
+ar,4,2,0,Down,"[40, 1, 1]",40,119.015,0,119.015,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371910944.656,21927.879
+ar,4,2,1,O,"[40, 1, 1]",40,51.726,0,51.726,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371911185.224,21927.879
+ar,4,2,1,Down,"[40, 1, 1]",40,118.737,0,118.737,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371911499.112,21927.879
+ar,4,2,2,O,"[40, 1, 1]",40,52.593,0,52.593,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371911739.773,21927.879
+ar,4,2,2,Down,"[40, 1, 1]",40,117.407,0,117.407,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371912052.331,21927.879
+ar,4,2,3,O,"[40, 1, 1]",40,51.48,0,51.48,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371912291.258,21927.879
+ar,4,2,3,Down,"[40, 1, 1]",40,117.561,0,117.561,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371912601.466,21927.879
+ar,4,2,4,O,"[40, 1, 1]",40,52.5,0,52.5,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371912839.961,21927.879
+ar,4,2,4,Down,"[40, 1, 1]",40,117.499,0,117.499,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371913151.591,21927.879
+ar,4,2,5,O,"[40, 1, 1]",40,51.418,0,51.418,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371913386.868,21927.879
+ar,4,2,5,Down,"[40, 1, 1]",40,118.613,0,118.613,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371913701.809,21927.879
+ar,4,2,6,O,"[40, 1, 1]",40,51.758,0,51.758,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371913937.829,21927.879
+ar,4,2,6,Down,"[40, 1, 1]",40,118.335,0,118.335,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371914251.81,21927.879
+ar,4,2,7,O,"[40, 1, 1]",40,51.14,0,51.14,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371914487.273,21927.879
+ar,4,2,7,Down,"[40, 1, 1]",40,117.716,0,117.716,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371914800.791,21927.879
+ar,4,2,8,O,"[40, 1, 1]",40,51.913,0,51.913,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371915036.903,21927.879
+ar,4,2,8,Down,"[40, 1, 1]",40,117.066,0,117.066,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371915349.802,21927.879
+ar,4,2,9,O,"[40, 1, 1]",40,51.726,0,51.726,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371915587.895,21927.879
+ar,4,2,9,Down,"[40, 1, 1]",40,117.747,0,117.747,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371915902.34,21927.879
+ar,4,2,10,O,"[40, 1, 1]",40,51.975,0,51.975,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371916140.247,21927.879
+ar,4,2,10,Down,"[40, 1, 1]",40,117.438,0,117.438,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371916453.022,21927.879
+ar,4,2,11,O,"[40, 1, 1]",40,51.262,0,51.262,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371916691.827,21927.879
+ar,4,2,11,Down,"[40, 1, 1]",40,119.851,0,119.851,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371917001.477,21927.879
+ar,4,2,12,O,"[40, 1, 1]",40,51.634,0,51.634,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371917241.519,21927.879
+ar,4,2,12,Down,"[40, 1, 1]",40,117.376,0,117.376,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371917553.922,21927.879
+ar,4,2,13,O,"[40, 1, 1]",40,52.624,0,52.624,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371917788.89,21927.879
+ar,4,2,13,Down,"[40, 1, 1]",40,119.418,0,119.418,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371918111.967,21927.879
+ar,4,2,14,O,"[40, 1, 1]",40,52.036,0,52.036,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371918349.658,21927.879
+ar,4,2,14,Down,"[40, 1, 1]",40,117.283,0,117.283,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371918673.044,21927.879
+ar,4,2,15,O,"[40, 1, 1]",40,50.953,0,50.953,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371918909.064,21927.879
+ar,4,2,15,Down,"[40, 1, 1]",40,119.201,0,119.201,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371919225.366,21927.879
+ar,4,2,16,O,"[40, 1, 1]",40,52.284,0,52.284,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371919462.004,21927.879
+ar,4,2,16,Down,"[40, 1, 1]",40,125.079,0,125.079,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371919784.741,21927.879
+ar,4,2,17,O,"[40, 1, 1]",40,54.883,0,54.883,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371920037.343,21927.879
+ar,4,2,17,Down,"[40, 1, 1]",40,120.531,0,120.531,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371920352.81,21927.879
+ar,4,2,18,O,"[40, 1, 1]",40,51.819,0,51.819,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371920594.213,21927.879
+ar,4,2,18,Down,"[40, 1, 1]",40,118.582,0,118.582,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371920907.637,21927.879
+ar,4,2,19,O,"[40, 1, 1]",40,52.036,0,52.036,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371921149.133,21927.879
+ar,4,2,19,Down,"[40, 1, 1]",40,119.758,0,119.758,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371921459.031,21927.879
+ar,4,2,20,O,"[40, 1, 1]",40,52.47,0,52.47,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371921698.608,21927.879
+ar,4,2,20,Down,"[40, 1, 1]",40,117.376,0,117.376,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371922014.322,21927.879
+ar,4,2,21,O,"[40, 1, 1]",40,51.293,0,51.293,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371922249.693,21927.879
+ar,4,2,21,Down,"[40, 1, 1]",40,119.479,0,119.479,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371922563.705,21927.879
+ar,4,2,22,O,"[40, 1, 1]",40,51.758,0,51.758,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371922800.591,21927.879
+ar,4,2,22,Down,"[40, 1, 1]",40,119.572,0,119.572,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371923115.408,21927.879
+ar,4,2,23,O,"[40, 1, 1]",40,51.046,0,51.046,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371923352.418,21927.879
+ar,4,2,23,Down,"[40, 1, 1]",40,118.83,0,118.83,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371923665.78,21927.879
+ar,4,2,24,O,"[40, 1, 1]",40,52.346,0,52.346,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371923904.368,21927.879
+ar,4,2,24,Down,"[40, 1, 1]",40,117.53,0,117.53,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371924218.752,21927.879
+ar,4,2,25,O,"[40, 1, 1]",40,51.511,0,51.511,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371924458.515,21927.879
+ar,4,2,25,Down,"[40, 1, 1]",40,118.118,0,118.118,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371924772.775,21927.879
+ar,4,2,26,O,"[40, 1, 1]",40,51.572,0,51.572,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371925012.786,21927.879
+ar,4,2,26,Down,"[40, 1, 1]",40,119.603,0,119.603,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371925327.695,21927.879
+ar,4,2,27,O,"[40, 1, 1]",40,52.067,0,52.067,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371925572.842,21927.879
+ar,4,2,27,Down,"[40, 1, 1]",40,118.768,0,118.768,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371925896.352,21927.879
+ar,4,2,28,O,"[40, 1, 1]",40,52.439,0,52.439,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371926140.168,21927.879
+ar,4,2,28,Down,"[40, 1, 1]",40,119.48,0,119.48,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371926461.017,21927.879
+ar,4,2,29,O,"[40, 1, 1]",40,52.716,0,52.716,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371926702.297,21927.879
+ar,4,2,29,Down,"[40, 1, 1]",40,120.068,0,120.068,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371927027.539,21927.879
+ar,4,2,30,O,"[40, 1, 1]",40,53.521,0,53.521,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371927270.613,21927.879
+ar,4,2,30,Down,"[40, 1, 1]",40,118.396,0,118.396,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371927598.114,21927.879
+ar,4,2,31,O,"[40, 1, 1]",40,52.934,0,52.934,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371927838.774,21927.879
+ar,4,2,31,Down,"[40, 1, 1]",40,120.563,0,120.563,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371928165.13,21927.879
+ar,4,2,32,O,"[40, 1, 1]",40,52.532,0,52.532,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371928408.142,21927.879
+ar,4,2,32,Down,"[40, 1, 1]",40,119.665,0,119.665,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371928730.662,21927.879
+ar,4,2,33,O,"[40, 1, 1]",40,51.912,0,51.912,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371928975.809,21927.879
+ar,4,2,33,Down,"[40, 1, 1]",40,120.098,0,120.098,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371929297.122,21927.879
+ar,4,2,34,O,"[40, 1, 1]",40,53.088,0,53.088,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371929543.475,21927.879
+ar,4,2,34,Down,"[40, 1, 1]",40,119.109,0,119.109,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371929865.531,21927.879
+ar,4,2,35,O,"[40, 1, 1]",40,52.531,0,52.531,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371930109.564,21927.879
+ar,4,2,35,Down,"[40, 1, 1]",40,120.16,0,120.16,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6708371930432.734,21927.879
+dflash,1,1,0,O,"[40, 1, 1]",40,58.474,0,58.474,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311704119.413,23895.784
+dflash,1,1,0,Down,"[40, 1, 1]",40,128.801,0,128.801,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311704464.512,23895.784
+dflash,1,1,1,O,"[40, 1, 1]",40,58.177,0,58.177,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311704717.822,23895.784
+dflash,1,1,1,Down,"[40, 1, 1]",40,133.424,0,133.424,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311705063.251,23895.784
+dflash,1,1,2,O,"[40, 1, 1]",40,62.172,0,62.172,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311705328.15,23895.784
+dflash,1,1,2,Down,"[40, 1, 1]",40,129.891,0,129.891,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311705690.781,23895.784
+dflash,1,1,3,O,"[40, 1, 1]",40,58.54,0,58.54,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311705943.332,23895.784
+dflash,1,1,3,Down,"[40, 1, 1]",40,128.438,0,128.438,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311706289.091,23895.784
+dflash,1,1,4,O,"[40, 1, 1]",40,60.686,0,60.686,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311706539.265,23895.784
+dflash,1,1,4,Down,"[40, 1, 1]",40,128.405,0,128.405,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311706887.104,23895.784
+dflash,1,1,5,O,"[40, 1, 1]",40,58.078,0,58.078,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311707138.664,23895.784
+dflash,1,1,5,Down,"[40, 1, 1]",40,127.249,0,127.249,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311707485.48,23895.784
+dflash,1,1,6,O,"[40, 1, 1]",40,58.375,0,58.375,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311707737.503,23895.784
+dflash,1,1,6,Down,"[40, 1, 1]",40,127.844,0,127.844,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311708079.134,23895.784
+dflash,1,1,7,O,"[40, 1, 1]",40,58.475,0,58.475,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311708330.001,23895.784
+dflash,1,1,7,Down,"[40, 1, 1]",40,129.395,0,129.395,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311708674.209,23895.784
+dflash,1,1,8,O,"[40, 1, 1]",40,59.762,0,59.762,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311708927.453,23895.784
+dflash,1,1,8,Down,"[40, 1, 1]",40,128.273,0,128.273,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311709272.189,23895.784
+dflash,1,1,9,O,"[40, 1, 1]",40,58.11,0,58.11,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311709523.584,23895.784
+dflash,1,1,9,Down,"[40, 1, 1]",40,129.824,0,129.824,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311709869.112,23895.784
+dflash,1,1,10,O,"[40, 1, 1]",40,58.276,0,58.276,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311710123.016,23895.784
+dflash,1,1,10,Down,"[40, 1, 1]",40,131.278,0,131.278,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311710468.214,23895.784
+dflash,1,1,11,O,"[40, 1, 1]",40,58.738,0,58.738,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311710721.954,23895.784
+dflash,1,1,11,Down,"[40, 1, 1]",40,128.471,0,128.471,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311711066.557,23895.784
+dflash,1,1,12,O,"[40, 1, 1]",40,57.979,0,57.979,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311711317.82,23895.784
+dflash,1,1,12,Down,"[40, 1, 1]",40,130.188,0,130.188,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311711660.839,23895.784
+dflash,1,1,13,O,"[40, 1, 1]",40,57.946,0,57.946,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311711914.116,23895.784
+dflash,1,1,13,Down,"[40, 1, 1]",40,128.999,0,128.999,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311712257.465,23895.784
+dflash,1,1,14,O,"[40, 1, 1]",40,58.441,0,58.441,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311712509.256,23895.784
+dflash,1,1,14,Down,"[40, 1, 1]",40,127.414,0,127.414,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311712851.846,23895.784
+dflash,1,1,15,O,"[40, 1, 1]",40,58.573,0,58.573,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311713100.765,23895.784
+dflash,1,1,15,Down,"[40, 1, 1]",40,127.513,0,127.513,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311713448.472,23895.784
+dflash,1,1,16,O,"[40, 1, 1]",40,57.946,0,57.946,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311713698.381,23895.784
+dflash,1,1,16,Down,"[40, 1, 1]",40,130.287,0,130.287,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311714047.013,23895.784
+dflash,1,1,17,O,"[40, 1, 1]",40,58.045,0,58.045,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311714296.229,23895.784
+dflash,1,1,17,Down,"[40, 1, 1]",40,128.041,0,128.041,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311714643.078,23895.784
+dflash,1,1,18,O,"[40, 1, 1]",40,57.12,0,57.12,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311714894.737,23895.784
+dflash,1,1,18,Down,"[40, 1, 1]",40,128.306,0,128.306,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311715239.836,23895.784
+dflash,1,1,19,O,"[40, 1, 1]",40,58.375,0,58.375,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311715487.863,23895.784
+dflash,1,1,19,Down,"[40, 1, 1]",40,129.362,0,129.362,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311715834.019,23895.784
+dflash,1,1,20,O,"[40, 1, 1]",40,58.375,0,58.375,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311716083.334,23895.784
+dflash,1,1,20,Down,"[40, 1, 1]",40,127.778,0,127.778,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311716432.196,23895.784
+dflash,1,1,21,O,"[40, 1, 1]",40,58.209,0,58.209,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311716679.762,23895.784
+dflash,1,1,21,Down,"[40, 1, 1]",40,129.197,0,129.197,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311717025.62,23895.784
+dflash,1,1,22,O,"[40, 1, 1]",40,57.385,0,57.385,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311717275.298,23895.784
+dflash,1,1,22,Down,"[40, 1, 1]",40,127.546,0,127.546,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311717616.237,23895.784
+dflash,1,1,23,O,"[40, 1, 1]",40,57.715,0,57.715,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311717866.575,23895.784
+dflash,1,1,23,Down,"[40, 1, 1]",40,571.665,0,571.665,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311718208.141,23895.784
+dflash,1,1,24,O,"[40, 1, 1]",40,57.714,0,57.714,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311718905.174,23895.784
+dflash,1,1,24,Down,"[40, 1, 1]",40,129.528,0,129.528,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311719248.819,23895.784
+dflash,1,1,25,O,"[40, 1, 1]",40,58.342,0,58.342,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311719500.842,23895.784
+dflash,1,1,25,Down,"[40, 1, 1]",40,127.679,0,127.679,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311719845.214,23895.784
+dflash,1,1,26,O,"[40, 1, 1]",40,57.12,0,57.12,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311720097.931,23895.784
+dflash,1,1,26,Down,"[40, 1, 1]",40,129.132,0,129.132,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311720437.548,23895.784
+dflash,1,1,27,O,"[40, 1, 1]",40,58.838,0,58.838,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311720689.504,23895.784
+dflash,1,1,27,Down,"[40, 1, 1]",40,128.372,0,128.372,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311721034.801,23895.784
+dflash,1,1,28,O,"[40, 1, 1]",40,58.573,0,58.573,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311721286.098,23895.784
+dflash,1,1,28,Down,"[40, 1, 1]",40,128.141,0,128.141,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311721630.206,23895.784
+dflash,1,1,29,O,"[40, 1, 1]",40,58.243,0,58.243,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311721882.889,23895.784
+dflash,1,1,29,Down,"[40, 1, 1]",40,127.745,0,127.745,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311722225.346,23895.784
+dflash,1,1,30,O,"[40, 1, 1]",40,58.209,0,58.209,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311722476.775,23895.784
+dflash,1,1,30,Down,"[40, 1, 1]",40,127.613,0,127.613,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311722823.458,23895.784
+dflash,1,1,31,O,"[40, 1, 1]",40,58.672,0,58.672,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311723074.424,23895.784
+dflash,1,1,31,Down,"[40, 1, 1]",40,130.155,0,130.155,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311723418.202,23895.784
+dflash,1,1,32,O,"[40, 1, 1]",40,57.615,0,57.615,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311723670.555,23895.784
+dflash,1,1,32,Down,"[40, 1, 1]",40,128.504,0,128.504,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311724013.012,23895.784
+dflash,1,1,33,O,"[40, 1, 1]",40,59.135,0,59.135,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311724265.2,23895.784
+dflash,1,1,33,Down,"[40, 1, 1]",40,127.91,0,127.91,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311724608.252,23895.784
+dflash,1,1,34,O,"[40, 1, 1]",40,57.847,0,57.847,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311724862.651,23895.784
+dflash,1,1,34,Down,"[40, 1, 1]",40,127.844,0,127.844,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311725206.561,23895.784
+dflash,1,1,35,O,"[40, 1, 1]",40,58.21,0,58.21,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311725456.801,23895.784
+dflash,1,1,35,Down,"[40, 1, 1]",40,136.89,0,136.89,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311725801.768,23895.784
+dflash,1,2,0,O,"[40, 1, 1]",40,58.837,0,58.837,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311736260.851,24446.912
+dflash,1,2,0,Down,"[40, 1, 1]",40,128.834,0,128.834,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311736606.676,24446.912
+dflash,1,2,1,O,"[40, 1, 1]",40,58.738,0,58.738,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311736858.368,24446.912
+dflash,1,2,1,Down,"[40, 1, 1]",40,128.141,0,128.141,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311737202.212,24446.912
+dflash,1,2,2,O,"[40, 1, 1]",40,58.309,0,58.309,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311737456.711,24446.912
+dflash,1,2,2,Down,"[40, 1, 1]",40,128.966,0,128.966,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311737797.518,24446.912
+dflash,1,2,3,O,"[40, 1, 1]",40,58.87,0,58.87,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311738049.969,24446.912
+dflash,1,2,3,Down,"[40, 1, 1]",40,128.999,0,128.999,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311738398.073,24446.912
+dflash,1,2,4,O,"[40, 1, 1]",40,61.578,0,61.578,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311738653.859,24446.912
+dflash,1,2,4,Down,"[40, 1, 1]",40,129.495,0,129.495,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311739009.556,24446.912
+dflash,1,2,5,O,"[40, 1, 1]",40,59.432,0,59.432,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311739266.234,24446.912
+dflash,1,2,5,Down,"[40, 1, 1]",40,128.702,0,128.702,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311739620.248,24446.912
+dflash,1,2,6,O,"[40, 1, 1]",40,58.903,0,58.903,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311739877.421,24446.912
+dflash,1,2,6,Down,"[40, 1, 1]",40,129.329,0,129.329,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311740227.704,24446.912
+dflash,1,2,7,O,"[40, 1, 1]",40,58.87,0,58.87,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311740486.066,24446.912
+dflash,1,2,7,Down,"[40, 1, 1]",40,131.112,0,131.112,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311740839.584,24446.912
+dflash,1,2,8,O,"[40, 1, 1]",40,60.356,0,60.356,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311741099.465,24446.912
+dflash,1,2,8,Down,"[40, 1, 1]",40,129.791,0,129.791,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311741452.158,24446.912
+dflash,1,2,9,O,"[40, 1, 1]",40,59.068,0,59.068,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311741710.024,24446.912
+dflash,1,2,9,Down,"[40, 1, 1]",40,131.145,0,131.145,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311742062.321,24446.912
+dflash,1,2,10,O,"[40, 1, 1]",40,59.134,0,59.134,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311742325.701,24446.912
+dflash,1,2,10,Down,"[40, 1, 1]",40,131.047,0,131.047,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311742678.922,24446.912
+dflash,1,2,11,O,"[40, 1, 1]",40,59.894,0,59.894,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311742937.581,24446.912
+dflash,1,2,11,Down,"[40, 1, 1]",40,130.287,0,130.287,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311743292.024,24446.912
+dflash,1,2,12,O,"[40, 1, 1]",40,58.64,0,58.64,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311743550.815,24446.912
+dflash,1,2,12,Down,"[40, 1, 1]",40,132.698,0,132.698,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311743903.871,24446.912
+dflash,1,2,13,O,"[40, 1, 1]",40,59.168,0,59.168,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311744164.412,24446.912
+dflash,1,2,13,Down,"[40, 1, 1]",40,129.065,0,129.065,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311744517.535,24446.912
+dflash,1,2,14,O,"[40, 1, 1]",40,59.431,0,59.431,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311744775.236,24446.912
+dflash,1,2,14,Down,"[40, 1, 1]",40,130.155,0,130.155,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311745127.268,24446.912
+dflash,1,2,15,O,"[40, 1, 1]",40,59.299,0,59.299,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311745383.121,24446.912
+dflash,1,2,15,Down,"[40, 1, 1]",40,128.669,0,128.669,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311745738.719,24446.912
+dflash,1,2,16,O,"[40, 1, 1]",40,58.87,0,58.87,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311745994.011,24446.912
+dflash,1,2,16,Down,"[40, 1, 1]",40,135.438,0,135.438,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311746349.873,24446.912
+dflash,1,2,17,O,"[40, 1, 1]",40,63.294,0,63.294,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311746615.631,24446.912
+dflash,1,2,17,Down,"[40, 1, 1]",40,129.131,0,129.131,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311746989.488,24446.912
+dflash,1,2,18,O,"[40, 1, 1]",40,58.475,0,58.475,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311747245.67,24446.912
+dflash,1,2,18,Down,"[40, 1, 1]",40,131.278,0,131.278,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311747599.519,24446.912
+dflash,1,2,19,O,"[40, 1, 1]",40,59.497,0,59.497,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311747857.155,24446.912
+dflash,1,2,19,Down,"[40, 1, 1]",40,131.046,0,131.046,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311748212.522,24446.912
+dflash,1,2,20,O,"[40, 1, 1]",40,59.398,0,59.398,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311748469.662,24446.912
+dflash,1,2,20,Down,"[40, 1, 1]",40,131.707,0,131.707,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311748826.977,24446.912
+dflash,1,2,21,O,"[40, 1, 1]",40,59.233,0,59.233,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311749085.372,24446.912
+dflash,1,2,21,Down,"[40, 1, 1]",40,129.99,0,129.99,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311749441.135,24446.912
+dflash,1,2,22,O,"[40, 1, 1]",40,58.375,0,58.375,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311749696.526,24446.912
+dflash,1,2,22,Down,"[40, 1, 1]",40,128.801,0,128.801,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311750047.799,24446.912
+dflash,1,2,23,O,"[40, 1, 1]",40,59.233,0,59.233,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311750303.982,24446.912
+dflash,1,2,23,Down,"[40, 1, 1]",40,129.858,0,129.858,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311751176.172,24446.912
+dflash,1,2,24,O,"[40, 1, 1]",40,58.342,0,58.342,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311751441.071,24446.912
+dflash,1,2,24,Down,"[40, 1, 1]",40,129.396,0,129.396,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311751792.278,24446.912
+dflash,1,2,25,O,"[40, 1, 1]",40,59.564,0,59.564,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311752049.088,24446.912
+dflash,1,2,25,Down,"[40, 1, 1]",40,129.33,0,129.33,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311752402.705,24446.912
+dflash,1,2,26,O,"[40, 1, 1]",40,58.243,0,58.243,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311752662.586,24446.912
+dflash,1,2,26,Down,"[40, 1, 1]",40,130.089,0,130.089,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311753012.539,24446.912
+dflash,1,2,27,O,"[40, 1, 1]",40,60.091,0,60.091,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311753271.198,24446.912
+dflash,1,2,27,Down,"[40, 1, 1]",40,130.122,0,130.122,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311753624.749,24446.912
+dflash,1,2,28,O,"[40, 1, 1]",40,58.838,0,58.838,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311753884.662,24446.912
+dflash,1,2,28,Down,"[40, 1, 1]",40,130.452,0,130.452,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311754237.289,24446.912
+dflash,1,2,29,O,"[40, 1, 1]",40,59.135,0,59.135,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311754495.849,24446.912
+dflash,1,2,29,Down,"[40, 1, 1]",40,131.277,0,131.277,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311754847.585,24446.912
+dflash,1,2,30,O,"[40, 1, 1]",40,59.201,0,59.201,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311755107.399,24446.912
+dflash,1,2,30,Down,"[40, 1, 1]",40,130.948,0,130.948,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311755462.172,24446.912
+dflash,1,2,31,O,"[40, 1, 1]",40,59.068,0,59.068,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311755720.501,24446.912
+dflash,1,2,31,Down,"[40, 1, 1]",40,128.999,0,128.999,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311756074.977,24446.912
+dflash,1,2,32,O,"[40, 1, 1]",40,58.475,0,58.475,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311756333.305,24446.912
+dflash,1,2,32,Down,"[40, 1, 1]",40,130.353,0,130.353,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311756686.626,24446.912
+dflash,1,2,33,O,"[40, 1, 1]",40,60.455,0,60.455,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311756945.483,24446.912
+dflash,1,2,33,Down,"[40, 1, 1]",40,130.815,0,130.815,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311757298.638,24446.912
+dflash,1,2,34,O,"[40, 1, 1]",40,58.903,0,58.903,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311757560.83,24446.912
+dflash,1,2,34,Down,"[40, 1, 1]",40,129.462,0,129.462,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311757913.787,24446.912
+dflash,1,2,35,O,"[40, 1, 1]",40,59.332,0,59.332,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311758170.729,24446.912
+dflash,1,2,35,Down,"[40, 1, 1]",40,130.121,0,130.121,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn,6703311758522.861,24446.912
+dflash,2,1,0,O,"[20, 1, 1]",20,85.794,0,85.794,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897995474.637,29704.83
+dflash,2,1,0,Down,"[20, 1, 1]",20,197.726,0,197.726,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897995856.153,29704.83
+dflash,2,1,1,O,"[20, 1, 1]",20,86.037,0,86.037,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897996196.176,29704.83
+dflash,2,1,1,Down,"[20, 1, 1]",20,197.518,0,197.518,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897996577.969,29704.83
+dflash,2,1,2,O,"[20, 1, 1]",20,86.141,0,86.141,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897996917.784,29704.83
+dflash,2,1,2,Down,"[20, 1, 1]",20,197.136,0,197.136,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897997298.988,29704.83
+dflash,2,1,3,O,"[20, 1, 1]",20,85.655,0,85.655,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897997637.555,29704.83
+dflash,2,1,3,Down,"[20, 1, 1]",20,197.518,0,197.518,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897998017.06,29704.83
+dflash,2,1,4,O,"[20, 1, 1]",20,85.621,0,85.621,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897998355.662,29704.83
+dflash,2,1,4,Down,"[20, 1, 1]",20,197.275,0,197.275,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897998737.039,29704.83
+dflash,2,1,5,O,"[20, 1, 1]",20,85.933,0,85.933,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897999077.651,29704.83
+dflash,2,1,5,Down,"[20, 1, 1]",20,197.309,0,197.309,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897999459.375,29704.83
+dflash,2,1,6,O,"[20, 1, 1]",20,86.314,0,86.314,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707897999798.427,29704.83
+dflash,2,1,6,Down,"[20, 1, 1]",20,197.171,0,197.171,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898000180.255,29704.83
+dflash,2,1,7,O,"[20, 1, 1]",20,85.725,0,85.725,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898000520.555,29704.83
+dflash,2,1,7,Down,"[20, 1, 1]",20,197.171,0,197.171,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898000908.068,29704.83
+dflash,2,1,8,O,"[20, 1, 1]",20,86.627,0,86.627,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898001253.082,29704.83
+dflash,2,1,8,Down,"[20, 1, 1]",20,197.691,0,197.691,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898001638.896,29704.83
+dflash,2,1,9,O,"[20, 1, 1]",20,86.072,0,86.072,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898001977.394,29704.83
+dflash,2,1,9,Down,"[20, 1, 1]",20,198.072,0,198.072,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898002359.43,29704.83
+dflash,2,1,10,O,"[20, 1, 1]",20,85.898,0,85.898,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898002700.666,29704.83
+dflash,2,1,10,Down,"[20, 1, 1]",20,197.206,0,197.206,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898003082.528,29704.83
+dflash,2,1,11,O,"[20, 1, 1]",20,85.933,0,85.933,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898003420.818,29704.83
+dflash,2,1,11,Down,"[20, 1, 1]",20,197.621,0,197.621,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898003803.79,29704.83
+dflash,2,1,12,O,"[20, 1, 1]",20,86.037,0,86.037,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898004143.119,29704.83
+dflash,2,1,12,Down,"[20, 1, 1]",20,197.829,0,197.829,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898004526.508,29704.83
+dflash,2,1,13,O,"[20, 1, 1]",20,86.245,0,86.245,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898004866.322,29704.83
+dflash,2,1,13,Down,"[20, 1, 1]",20,196.997,0,196.997,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898005252.449,29704.83
+dflash,2,1,14,O,"[20, 1, 1]",20,85.864,0,85.864,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898005591.084,29704.83
+dflash,2,1,14,Down,"[20, 1, 1]",20,198.245,0,198.245,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898006929.337,29704.83
+dflash,2,1,15,O,"[20, 1, 1]",20,86.73,0,86.73,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898007878.794,29704.83
+dflash,2,1,15,Down,"[20, 1, 1]",20,198.661,0,198.661,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898008263.603,29704.83
+dflash,2,1,16,O,"[20, 1, 1]",20,87.042,0,87.042,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898008602.62,29704.83
+dflash,2,1,16,Down,"[20, 1, 1]",20,199.216,0,199.216,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898008984.309,29704.83
+dflash,2,1,17,O,"[20, 1, 1]",20,86.938,0,86.938,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898009325.684,29704.83
+dflash,2,1,17,Down,"[20, 1, 1]",20,198.905,0,198.905,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898009710.354,29704.83
+dflash,2,1,18,O,"[20, 1, 1]",20,86.453,0,86.453,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898010054.398,29704.83
+dflash,2,1,18,Down,"[20, 1, 1]",20,198.904,0,198.904,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898010436.885,29704.83
+dflash,2,1,19,O,"[20, 1, 1]",20,86.522,0,86.522,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898010777.012,29704.83
+dflash,2,1,19,Down,"[20, 1, 1]",20,199.494,0,199.494,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898011158.943,29704.83
+dflash,2,1,20,O,"[20, 1, 1]",20,86.696,0,86.696,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898011499.035,29704.83
+dflash,2,1,20,Down,"[20, 1, 1]",20,199.078,0,199.078,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898011882.146,29704.83
+dflash,2,1,21,O,"[20, 1, 1]",20,86.557,0,86.557,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898012222.273,29704.83
+dflash,2,1,21,Down,"[20, 1, 1]",20,198.8,0,198.8,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898012605.279,29704.83
+dflash,2,1,22,O,"[20, 1, 1]",20,86.869,0,86.869,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898012945.302,29704.83
+dflash,2,1,22,Down,"[20, 1, 1]",20,198.869,0,198.869,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898013327.962,29704.83
+dflash,2,1,23,O,"[20, 1, 1]",20,86.834,0,86.834,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898013668.99,29704.83
+dflash,2,1,23,Down,"[20, 1, 1]",20,199.008,0,199.008,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898014052.898,29704.83
+dflash,2,1,24,O,"[20, 1, 1]",20,86.522,0,86.522,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898014392.678,29704.83
+dflash,2,1,24,Down,"[20, 1, 1]",20,199.043,0,199.043,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898014776.793,29704.83
+dflash,2,1,25,O,"[20, 1, 1]",20,86.452,0,86.452,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898015117.51,29704.83
+dflash,2,1,25,Down,"[20, 1, 1]",20,198.314,0,198.314,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898015499.65,29704.83
+dflash,2,1,26,O,"[20, 1, 1]",20,86.765,0,86.765,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898015841.336,29704.83
+dflash,2,1,26,Down,"[20, 1, 1]",20,199.009,0,199.009,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898016222.401,29704.83
+dflash,2,1,27,O,"[20, 1, 1]",20,86.695,0,86.695,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898016563.291,29704.83
+dflash,2,1,27,Down,"[20, 1, 1]",20,199.285,0,199.285,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898016945.916,29704.83
+dflash,2,1,28,O,"[20, 1, 1]",20,87.181,0,87.181,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898017288.053,29704.83
+dflash,2,1,28,Down,"[20, 1, 1]",20,198.974,0,198.974,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898017674.734,29704.83
+dflash,2,1,29,O,"[20, 1, 1]",20,86.383,0,86.383,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898018016.837,29704.83
+dflash,2,1,29,Down,"[20, 1, 1]",20,199.32,0,199.32,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898018399.843,29704.83
+dflash,2,1,30,O,"[20, 1, 1]",20,86.696,0,86.696,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898018741.287,29704.83
+dflash,2,1,30,Down,"[20, 1, 1]",20,199.043,0,199.043,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898019124.987,29704.83
+dflash,2,1,31,O,"[20, 1, 1]",20,86.488,0,86.488,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898019466.292,29704.83
+dflash,2,1,31,Down,"[20, 1, 1]",20,199.008,0,199.008,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898019849.715,29704.83
+dflash,2,1,32,O,"[20, 1, 1]",20,86.835,0,86.835,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898020189.252,29704.83
+dflash,2,1,32,Down,"[20, 1, 1]",20,198.661,0,198.661,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898020571.947,29704.83
+dflash,2,1,33,O,"[20, 1, 1]",20,87.077,0,87.077,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898020910.687,29704.83
+dflash,2,1,33,Down,"[20, 1, 1]",20,199.459,0,199.459,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898021294.491,29704.83
+dflash,2,1,34,O,"[20, 1, 1]",20,86.868,0,86.868,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898021636.802,29704.83
+dflash,2,1,34,Down,"[20, 1, 1]",20,199.563,0,199.563,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898022020.813,29704.83
+dflash,2,1,35,O,"[20, 1, 1]",20,87.146,0,87.146,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898022362.292,29704.83
+dflash,2,1,35,Down,"[20, 1, 1]",20,199.355,0,199.355,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898022761.348,29704.83
+dflash,2,2,0,O,"[20, 1, 1]",20,103.231,0,103.231,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898036736.389,32012.99
+dflash,2,2,0,Down,"[20, 1, 1]",20,237.797,0,237.797,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898037144.874,32012.99
+dflash,2,2,1,O,"[20, 1, 1]",20,103.82,0,103.82,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898037533.843,32012.99
+dflash,2,2,1,Down,"[20, 1, 1]",20,238.006,0,238.006,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898037945.135,32012.99
+dflash,2,2,2,O,"[20, 1, 1]",20,103.231,0,103.231,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898038336.981,32012.99
+dflash,2,2,2,Down,"[20, 1, 1]",20,237.556,0,237.556,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898038743.767,32012.99
+dflash,2,2,3,O,"[20, 1, 1]",20,102.952,0,102.952,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898039133.465,32012.99
+dflash,2,2,3,Down,"[20, 1, 1]",20,237.625,0,237.625,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898039542.85,32012.99
+dflash,2,2,4,O,"[20, 1, 1]",20,103.231,0,103.231,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898039932.304,32012.99
+dflash,2,2,4,Down,"[20, 1, 1]",20,237.59,0,237.59,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898040344.117,32012.99
+dflash,2,2,5,O,"[20, 1, 1]",20,103.057,0,103.057,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898040734.126,32012.99
+dflash,2,2,5,Down,"[20, 1, 1]",20,237.243,0,237.243,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898041139.664,32012.99
+dflash,2,2,6,O,"[20, 1, 1]",20,103.196,0,103.196,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898041530.366,32012.99
+dflash,2,2,6,Down,"[20, 1, 1]",20,237.555,0,237.555,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898041940.827,32012.99
+dflash,2,2,7,O,"[20, 1, 1]",20,103.196,0,103.196,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898042330.316,32012.99
+dflash,2,2,7,Down,"[20, 1, 1]",20,237.312,0,237.312,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898042740.811,32012.99
+dflash,2,2,8,O,"[20, 1, 1]",20,103.265,0,103.265,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898043129.364,32012.99
+dflash,2,2,8,Down,"[20, 1, 1]",20,237.797,0,237.797,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898043538.889,32012.99
+dflash,2,2,9,O,"[20, 1, 1]",20,103.161,0,103.161,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898043930.631,32012.99
+dflash,2,2,9,Down,"[20, 1, 1]",20,237.902,0,237.902,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898044351.421,32012.99
+dflash,2,2,10,O,"[20, 1, 1]",20,103.092,0,103.092,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898044748.363,32012.99
+dflash,2,2,10,Down,"[20, 1, 1]",20,237.867,0,237.867,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898045159.482,32012.99
+dflash,2,2,11,O,"[20, 1, 1]",20,103.611,0,103.611,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898045548.486,32012.99
+dflash,2,2,11,Down,"[20, 1, 1]",20,237.59,0,237.59,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898045957.594,32012.99
+dflash,2,2,12,O,"[20, 1, 1]",20,103.507,0,103.507,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898046347.153,32012.99
+dflash,2,2,12,Down,"[20, 1, 1]",20,237.346,0,237.346,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898046757.475,32012.99
+dflash,2,2,13,O,"[20, 1, 1]",20,102.884,0,102.884,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898047146.027,32012.99
+dflash,2,2,13,Down,"[20, 1, 1]",20,237.97,0,237.97,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898047554.998,32012.99
+dflash,2,2,14,O,"[20, 1, 1]",20,103.195,0,103.195,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898047944.591,32012.99
+dflash,2,2,14,Down,"[20, 1, 1]",20,238.56,0,238.56,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898048353.907,32012.99
+dflash,2,2,15,O,"[20, 1, 1]",20,103.197,0,103.197,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898048742.91,32012.99
+dflash,2,2,15,Down,"[20, 1, 1]",20,1583.191,0,1583.191,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898049153.267,32012.99
+dflash,2,2,16,O,"[20, 1, 1]",20,103.265,0,103.265,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898050888.184,32012.99
+dflash,2,2,16,Down,"[20, 1, 1]",20,237.659,0,237.659,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898051298.298,32012.99
+dflash,2,2,17,O,"[20, 1, 1]",20,103.474,0,103.474,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898051686.088,32012.99
+dflash,2,2,17,Down,"[20, 1, 1]",20,237.694,0,237.694,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898052094.677,32012.99
+dflash,2,2,18,O,"[20, 1, 1]",20,103.023,0,103.023,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898052485.136,32012.99
+dflash,2,2,18,Down,"[20, 1, 1]",20,237.624,0,237.624,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898052889.184,32012.99
+dflash,2,2,19,O,"[20, 1, 1]",20,103.092,0,103.092,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898053277.529,32012.99
+dflash,2,2,19,Down,"[20, 1, 1]",20,237.52,0,237.52,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898053689.931,32012.99
+dflash,2,2,20,O,"[20, 1, 1]",20,103.127,0,103.127,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898054077.374,32012.99
+dflash,2,2,20,Down,"[20, 1, 1]",20,237.971,0,237.971,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898054488.147,32012.99
+dflash,2,2,21,O,"[20, 1, 1]",20,102.468,0,102.468,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898054876.492,32012.99
+dflash,2,2,21,Down,"[20, 1, 1]",20,230.518,0,230.518,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898055283.036,32012.99
+dflash,2,2,22,O,"[20, 1, 1]",20,100.215,0,100.215,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898055662.367,32012.99
+dflash,2,2,22,Down,"[20, 1, 1]",20,230.588,0,230.588,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898056062.533,32012.99
+dflash,2,2,23,O,"[20, 1, 1]",20,100.145,0,100.145,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898056443.113,32012.99
+dflash,2,2,23,Down,"[20, 1, 1]",20,230.448,0,230.448,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898056846.156,32012.99
+dflash,2,2,24,O,"[20, 1, 1]",20,100.284,0,100.284,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898057226.25,32012.99
+dflash,2,2,24,Down,"[20, 1, 1]",20,231.003,0,231.003,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898057630.714,32012.99
+dflash,2,2,25,O,"[20, 1, 1]",20,99.833,0,99.833,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898058011.537,32012.99
+dflash,2,2,25,Down,"[20, 1, 1]",20,230.518,0,230.518,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898058413.644,32012.99
+dflash,2,2,26,O,"[20, 1, 1]",20,100.214,0,100.214,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898058796.269,32012.99
+dflash,2,2,26,Down,"[20, 1, 1]",20,230.656,0,230.656,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898059200.802,32012.99
+dflash,2,2,27,O,"[20, 1, 1]",20,100.18,0,100.18,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898059579.649,32012.99
+dflash,2,2,27,Down,"[20, 1, 1]",20,230.726,0,230.726,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898059984.494,32012.99
+dflash,2,2,28,O,"[20, 1, 1]",20,100.318,0,100.318,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898060364.762,32012.99
+dflash,2,2,28,Down,"[20, 1, 1]",20,230.484,0,230.484,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898060770.3,32012.99
+dflash,2,2,29,O,"[20, 1, 1]",20,100.18,0,100.18,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898061149.251,32012.99
+dflash,2,2,29,Down,"[20, 1, 1]",20,230.622,0,230.622,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898061554.269,32012.99
+dflash,2,2,30,O,"[20, 1, 1]",20,100.041,0,100.041,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898061934.191,32012.99
+dflash,2,2,30,Down,"[20, 1, 1]",20,230.934,0,230.934,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898062348.742,32012.99
+dflash,2,2,31,O,"[20, 1, 1]",20,100.041,0,100.041,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898062729.773,32012.99
+dflash,2,2,31,Down,"[20, 1, 1]",20,230.658,0,230.658,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898063135.102,32012.99
+dflash,2,2,32,O,"[20, 1, 1]",20,100.458,0,100.458,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898063513.88,32012.99
+dflash,2,2,32,Down,"[20, 1, 1]",20,230.795,0,230.795,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898063919.315,32012.99
+dflash,2,2,33,O,"[20, 1, 1]",20,100.527,0,100.527,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898064299.478,32012.99
+dflash,2,2,33,Down,"[20, 1, 1]",20,231.696,0,231.696,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898064703.527,32012.99
+dflash,2,2,34,O,"[20, 1, 1]",20,100.284,0,100.284,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898065086.498,32012.99
+dflash,2,2,34,Down,"[20, 1, 1]",20,230.415,0,230.415,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898065489.991,32012.99
+dflash,2,2,35,O,"[20, 1, 1]",20,100.146,0,100.146,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898065868.803,32012.99
+dflash,2,2,35,Down,"[20, 1, 1]",20,230.622,0,230.622,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn,6707898066287.653,32012.99
+dflash,3,1,0,O,"[8, 5, 1]",40,80.252,0,80.252,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904685033.014,36510.491
+dflash,3,1,0,Down,"[20, 1, 26]",520,182.872,0,182.872,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904685514.657,36510.491
+dflash,3,1,1,O,"[8, 5, 1]",40,80.509,0,80.509,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904685874.77,36510.491
+dflash,3,1,1,Down,"[20, 1, 26]",520,183.351,0,183.351,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904686359.806,36510.491
+dflash,3,1,2,O,"[8, 5, 1]",40,79.549,0,79.549,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904686722.254,36510.491
+dflash,3,1,2,Down,"[20, 1, 26]",520,182.584,0,182.584,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904687204.794,36510.491
+dflash,3,1,3,O,"[8, 5, 1]",40,81.308,0,81.308,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904687563.883,36510.491
+dflash,3,1,3,Down,"[20, 1, 26]",520,837.149,0,837.149,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904688054.134,36510.491
+dflash,3,1,4,O,"[8, 5, 1]",40,80.444,0,80.444,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904689069.643,36510.491
+dflash,3,1,4,Down,"[20, 1, 26]",520,183.577,0,183.577,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904690433.329,36510.491
+dflash,3,1,5,O,"[8, 5, 1]",40,80.765,0,80.765,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904690793.378,36510.491
+dflash,3,1,5,Down,"[20, 1, 26]",520,183.193,0,183.193,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904691311.276,36510.491
+dflash,3,1,6,O,"[8, 5, 1]",40,79.805,0,79.805,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904691671.773,36510.491
+dflash,3,1,6,Down,"[20, 1, 26]",520,182.872,0,182.872,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904692161.96,36510.491
+dflash,3,1,7,O,"[8, 5, 1]",40,80.573,0,80.573,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904692521.017,36510.491
+dflash,3,1,7,Down,"[20, 1, 26]",520,182.392,0,182.392,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904692999.461,36510.491
+dflash,3,1,8,O,"[8, 5, 1]",40,80.412,0,80.412,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904693359.286,36510.491
+dflash,3,1,8,Down,"[20, 1, 26]",520,182.968,0,182.968,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904693837.762,36510.491
+dflash,3,1,9,O,"[8, 5, 1]",40,81.276,0,81.276,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904694196.467,36510.491
+dflash,3,1,9,Down,"[20, 1, 26]",520,182.552,0,182.552,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904694681.31,36510.491
+dflash,3,1,10,O,"[8, 5, 1]",40,79.965,0,79.965,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904695042.095,36510.491
+dflash,3,1,10,Down,"[20, 1, 26]",520,183.448,0,183.448,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904695527.034,36510.491
+dflash,3,1,11,O,"[8, 5, 1]",40,80.989,0,80.989,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904695886.443,36510.491
+dflash,3,1,11,Down,"[20, 1, 26]",520,182.68,0,182.68,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904696365.591,36510.491
+dflash,3,1,12,O,"[8, 5, 1]",40,80.188,0,80.188,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904696723.88,36510.491
+dflash,3,1,12,Down,"[20, 1, 26]",520,183.864,0,183.864,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904697197.972,36510.491
+dflash,3,1,13,O,"[8, 5, 1]",40,80.893,0,80.893,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904697558.724,36510.491
+dflash,3,1,13,Down,"[20, 1, 26]",520,181.721,0,181.721,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904698058.383,36510.491
+dflash,3,1,14,O,"[8, 5, 1]",40,80.381,0,80.381,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904698415.808,36510.491
+dflash,3,1,14,Down,"[20, 1, 26]",520,184.28,0,184.28,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904698902.604,36510.491
+dflash,3,1,15,O,"[8, 5, 1]",40,80.764,0,80.764,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904699263.421,36510.491
+dflash,3,1,15,Down,"[20, 1, 26]",520,182.648,0,182.648,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904699758.12,36510.491
+dflash,3,1,16,O,"[8, 5, 1]",40,80.316,0,80.316,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904700116.825,36510.491
+dflash,3,1,16,Down,"[20, 1, 26]",520,183.256,0,183.256,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904700611.3,36510.491
+dflash,3,1,17,O,"[8, 5, 1]",40,80.477,0,80.477,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904700971.668,36510.491
+dflash,3,1,17,Down,"[20, 1, 26]",520,183.577,0,183.577,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904701449.312,36510.491
+dflash,3,1,18,O,"[8, 5, 1]",40,80.668,0,80.668,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904701811.985,36510.491
+dflash,3,1,18,Down,"[20, 1, 26]",520,182.937,0,182.937,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904702295.164,36510.491
+dflash,3,1,19,O,"[8, 5, 1]",40,80.509,0,80.509,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904702655.149,36510.491
+dflash,3,1,19,Down,"[20, 1, 26]",520,182.873,0,182.873,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904703139.064,36510.491
+dflash,3,1,20,O,"[8, 5, 1]",40,81.404,0,81.404,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904703498.282,36510.491
+dflash,3,1,20,Down,"[20, 1, 26]",520,199.479,0,199.479,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904703986.581,36510.491
+dflash,3,1,21,O,"[8, 5, 1]",40,80.7,0,80.7,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904704373.573,36510.491
+dflash,3,1,21,Down,"[20, 1, 26]",520,182.841,0,182.841,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904704877.903,36510.491
+dflash,3,1,22,O,"[8, 5, 1]",40,80.349,0,80.349,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904705236.544,36510.491
+dflash,3,1,22,Down,"[20, 1, 26]",520,183.833,0,183.833,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904705725.643,36510.491
+dflash,3,1,23,O,"[8, 5, 1]",40,80.636,0,80.636,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904706085.597,36510.491
+dflash,3,1,23,Down,"[20, 1, 26]",520,183.8,0,183.8,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904706574.696,36510.491
+dflash,3,1,24,O,"[8, 5, 1]",40,81.405,0,81.405,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904706936.536,36510.491
+dflash,3,1,24,Down,"[20, 1, 26]",520,183.959,0,183.959,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904707410.309,36510.491
+dflash,3,1,25,O,"[8, 5, 1]",40,80.797,0,80.797,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904708599.122,36510.491
+dflash,3,1,25,Down,"[20, 1, 26]",520,183.833,0,183.833,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904709902.651,36510.491
+dflash,3,1,26,O,"[8, 5, 1]",40,80.477,0,80.477,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904710265.228,36510.491
+dflash,3,1,26,Down,"[20, 1, 26]",520,184.12,0,184.12,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904710737.976,36510.491
+dflash,3,1,27,O,"[8, 5, 1]",40,80.988,0,80.988,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904711099.273,36510.491
+dflash,3,1,27,Down,"[20, 1, 26]",520,182.488,0,182.488,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904711587.604,36510.491
+dflash,3,1,28,O,"[8, 5, 1]",40,79.996,0,79.996,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904711948.069,36510.491
+dflash,3,1,28,Down,"[20, 1, 26]",520,183.288,0,183.288,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904712437.936,36510.491
+dflash,3,1,29,O,"[8, 5, 1]",40,80.54,0,80.54,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904712798.177,36510.491
+dflash,3,1,29,Down,"[20, 1, 26]",520,184.28,0,184.28,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904713276.013,36510.491
+dflash,3,1,30,O,"[8, 5, 1]",40,80.509,0,80.509,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904713638.589,36510.491
+dflash,3,1,30,Down,"[20, 1, 26]",520,183.353,0,183.353,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904714130.568,36510.491
+dflash,3,1,31,O,"[8, 5, 1]",40,81.821,0,81.821,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904714492.537,36510.491
+dflash,3,1,31,Down,"[20, 1, 26]",520,184.537,0,184.537,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904714978.788,36510.491
+dflash,3,1,32,O,"[8, 5, 1]",40,80.604,0,80.604,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904715343.35,36510.491
+dflash,3,1,32,Down,"[20, 1, 26]",520,185.528,0,185.528,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904715836.929,36510.491
+dflash,3,1,33,O,"[8, 5, 1]",40,82.108,0,82.108,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904716202.417,36510.491
+dflash,3,1,33,Down,"[20, 1, 26]",520,184.408,0,184.408,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904716686.589,36510.491
+dflash,3,1,34,O,"[8, 5, 1]",40,80.509,0,80.509,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904717054.189,36510.491
+dflash,3,1,34,Down,"[20, 1, 26]",520,184.76,0,184.76,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904717552.888,36510.491
+dflash,3,1,35,O,"[8, 5, 1]",40,81.277,0,81.277,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904717918.216,36510.491
+dflash,3,1,35,Down,"[20, 1, 26]",520,183.96,0,183.96,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904718400.724,36510.491
+dflash,3,2,0,O,"[8, 5, 1]",40,81.085,0,81.085,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904734074.59,35412.938
+dflash,3,2,0,Down,"[20, 1, 26]",520,183.064,0,183.064,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904734561.066,35412.938
+dflash,3,2,1,O,"[8, 5, 1]",40,81.021,0,81.021,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904734925.242,35412.938
+dflash,3,2,1,Down,"[20, 1, 26]",520,184.024,0,184.024,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904735434.341,35412.938
+dflash,3,2,2,O,"[8, 5, 1]",40,80.189,0,80.189,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904735803.093,35412.938
+dflash,3,2,2,Down,"[20, 1, 26]",520,183.704,0,183.704,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904736291.361,35412.938
+dflash,3,2,3,O,"[8, 5, 1]",40,81.021,0,81.021,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904736654.769,35412.938
+dflash,3,2,3,Down,"[20, 1, 26]",520,184.792,0,184.792,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904737148.636,35412.938
+dflash,3,2,4,O,"[8, 5, 1]",40,81.34,0,81.34,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904737513.805,35412.938
+dflash,3,2,4,Down,"[20, 1, 26]",520,184.344,0,184.344,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904737999.417,35412.938
+dflash,3,2,5,O,"[8, 5, 1]",40,81.149,0,81.149,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904738365.865,35412.938
+dflash,3,2,5,Down,"[20, 1, 26]",520,183.992,0,183.992,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904738889.587,35412.938
+dflash,3,2,6,O,"[8, 5, 1]",40,80.445,0,80.445,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904739253.699,35412.938
+dflash,3,2,6,Down,"[20, 1, 26]",520,184.377,0,184.377,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904739750.19,35412.938
+dflash,3,2,7,O,"[8, 5, 1]",40,81.021,0,81.021,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904740114.719,35412.938
+dflash,3,2,7,Down,"[20, 1, 26]",520,184.217,0,184.217,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904740606.602,35412.938
+dflash,3,2,8,O,"[8, 5, 1]",40,80.637,0,80.637,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904740973.115,35412.938
+dflash,3,2,8,Down,"[20, 1, 26]",520,184.92,0,184.92,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904741450.215,35412.938
+dflash,3,2,9,O,"[8, 5, 1]",40,81.341,0,81.341,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904741815.543,35412.938
+dflash,3,2,9,Down,"[20, 1, 26]",520,184.792,0,184.792,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904742300.035,35412.938
+dflash,3,2,10,O,"[8, 5, 1]",40,80.605,0,80.605,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904742668.883,35412.938
+dflash,3,2,10,Down,"[20, 1, 26]",520,183.768,0,183.768,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904743175.006,35412.938
+dflash,3,2,11,O,"[8, 5, 1]",40,81.564,0,81.564,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904743538.575,35412.938
+dflash,3,2,11,Down,"[20, 1, 26]",520,201.24,0,201.24,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904744041.209,35412.938
+dflash,3,2,12,O,"[8, 5, 1]",40,80.924,0,80.924,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904744433.609,35412.938
+dflash,3,2,12,Down,"[20, 1, 26]",520,185.081,0,185.081,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904744912.788,35412.938
+dflash,3,2,13,O,"[8, 5, 1]",40,81.597,0,81.597,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904745279.557,35412.938
+dflash,3,2,13,Down,"[20, 1, 26]",520,183.641,0,183.641,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904745778.767,35412.938
+dflash,3,2,14,O,"[8, 5, 1]",40,81.148,0,81.148,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904746142.625,35412.938
+dflash,3,2,14,Down,"[20, 1, 26]",520,186.392,0,186.392,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904746630.732,35412.938
+dflash,3,2,15,O,"[8, 5, 1]",40,81.341,0,81.341,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904746996.38,35412.938
+dflash,3,2,15,Down,"[20, 1, 26]",520,184.665,0,184.665,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904748751.922,35412.938
+dflash,3,2,16,O,"[8, 5, 1]",40,80.669,0,80.669,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904749117.155,35412.938
+dflash,3,2,16,Down,"[20, 1, 26]",520,185.049,0,185.049,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904749605.806,35412.938
+dflash,3,2,17,O,"[8, 5, 1]",40,80.892,0,80.892,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904749969.631,35412.938
+dflash,3,2,17,Down,"[20, 1, 26]",520,183.96,0,183.96,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904750447.627,35412.938
+dflash,3,2,18,O,"[8, 5, 1]",40,80.637,0,80.637,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904750814.299,35412.938
+dflash,3,2,18,Down,"[20, 1, 26]",520,184.92,0,184.92,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904751311.142,35412.938
+dflash,3,2,19,O,"[8, 5, 1]",40,81.212,0,81.212,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904751676.567,35412.938
+dflash,3,2,19,Down,"[20, 1, 26]",520,184.664,0,184.664,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904752165.378,35412.938
+dflash,3,2,20,O,"[8, 5, 1]",40,82.46,0,82.46,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904752529.587,35412.938
+dflash,3,2,20,Down,"[20, 1, 26]",520,184.216,0,184.216,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904753015.39,35412.938
+dflash,3,2,21,O,"[8, 5, 1]",40,80.892,0,80.892,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904753379.279,35412.938
+dflash,3,2,21,Down,"[20, 1, 26]",520,185.144,0,185.144,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904753898.457,35412.938
+dflash,3,2,22,O,"[8, 5, 1]",40,80.7,0,80.7,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904754263.082,35412.938
+dflash,3,2,22,Down,"[20, 1, 26]",520,184.664,0,184.664,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904754754.901,35412.938
+dflash,3,2,23,O,"[8, 5, 1]",40,81.213,0,81.213,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904755117.509,35412.938
+dflash,3,2,23,Down,"[20, 1, 26]",520,184.761,0,184.761,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904755612.56,35412.938
+dflash,3,2,24,O,"[8, 5, 1]",40,81.629,0,81.629,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904755978.273,35412.938
+dflash,3,2,24,Down,"[20, 1, 26]",520,185.529,0,185.529,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904756466.508,35412.938
+dflash,3,2,25,O,"[8, 5, 1]",40,80.925,0,80.925,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904756832.125,35412.938
+dflash,3,2,25,Down,"[20, 1, 26]",520,184.856,0,184.856,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904757334.28,35412.938
+dflash,3,2,26,O,"[8, 5, 1]",40,80.797,0,80.797,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904757701.336,35412.938
+dflash,3,2,26,Down,"[20, 1, 26]",520,185.368,0,185.368,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904758191.172,35412.938
+dflash,3,2,27,O,"[8, 5, 1]",40,81.788,0,81.788,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904758555.604,35412.938
+dflash,3,2,27,Down,"[20, 1, 26]",520,182.776,0,182.776,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904759051.167,35412.938
+dflash,3,2,28,O,"[8, 5, 1]",40,80.668,0,80.668,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904759414.0,35412.938
+dflash,3,2,28,Down,"[20, 1, 26]",520,186.616,0,186.616,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904759916.763,35412.938
+dflash,3,2,29,O,"[8, 5, 1]",40,81.277,0,81.277,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904760282.251,35412.938
+dflash,3,2,29,Down,"[20, 1, 26]",520,184.792,0,184.792,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904760767.223,35412.938
+dflash,3,2,30,O,"[8, 5, 1]",40,81.052,0,81.052,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904761129.928,35412.938
+dflash,3,2,30,Down,"[20, 1, 26]",520,156.409,0,156.409,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904761789.228,35412.938
+dflash,3,2,31,O,"[8, 5, 1]",40,68.734,0,68.734,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904762105.278,35412.938
+dflash,3,2,31,Down,"[20, 1, 26]",520,154.393,0,154.393,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904762520.813,35412.938
+dflash,3,2,32,O,"[8, 5, 1]",40,67.07,0,67.07,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904762834.335,35412.938
+dflash,3,2,32,Down,"[20, 1, 26]",520,155.354,0,155.354,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904763283.788,35412.938
+dflash,3,2,33,O,"[8, 5, 1]",40,68.157,0,68.157,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904763598.751,35412.938
+dflash,3,2,33,Down,"[20, 1, 26]",520,165.272,0,165.272,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904764021.198,35412.938
+dflash,3,2,34,O,"[8, 5, 1]",40,68.381,0,68.381,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904764356.159,35412.938
+dflash,3,2,34,Down,"[20, 1, 26]",520,155.706,0,155.706,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904764809.996,35412.938
+dflash,3,2,35,O,"[8, 5, 1]",40,67.613,0,67.613,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params),6707904765125.951,35412.938
+dflash,3,2,35,Down,"[20, 1, 26]",520,156.601,0,156.601,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn,6707904765570.252,35412.938
+dflash,4,1,0,O,"[20, 1, 2]",40,82.912,0,82.912,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910938155.316,37178.561
+dflash,4,1,0,Down,"[20, 1, 2]",40,179.52,0,179.52,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910938683.41,37178.561
+dflash,4,1,1,O,"[20, 1, 2]",40,82.4,0,82.4,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910939059.025,37178.561
+dflash,4,1,1,Down,"[20, 1, 2]",40,179.584,0,179.584,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910939577.136,37178.561
+dflash,4,1,2,O,"[20, 1, 2]",40,82.112,0,82.112,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910939954.767,37178.561
+dflash,4,1,2,Down,"[20, 1, 2]",40,180.288,0,180.288,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910940453.07,37178.561
+dflash,4,1,3,O,"[20, 1, 2]",40,82.016,0,82.016,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910940827.469,37178.561
+dflash,4,1,3,Down,"[20, 1, 2]",40,179.583,0,179.583,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910941329.452,37178.561
+dflash,4,1,4,O,"[20, 1, 2]",40,82.464,0,82.464,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910941705.643,37178.561
+dflash,4,1,4,Down,"[20, 1, 2]",40,180.16,0,180.16,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910942210.505,37178.561
+dflash,4,1,5,O,"[20, 1, 2]",40,82.176,0,82.176,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910942592.136,37178.561
+dflash,4,1,5,Down,"[20, 1, 2]",40,178.592,0,178.592,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910943107.335,37178.561
+dflash,4,1,6,O,"[20, 1, 2]",40,83.296,0,83.296,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910943483.75,37178.561
+dflash,4,1,6,Down,"[20, 1, 2]",40,180.543,0,180.543,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910943997.381,37178.561
+dflash,4,1,7,O,"[20, 1, 2]",40,82.304,0,82.304,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910944374.339,37178.561
+dflash,4,1,7,Down,"[20, 1, 2]",40,180.544,0,180.544,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910944871.522,37178.561
+dflash,4,1,8,O,"[20, 1, 2]",40,85.728,0,85.728,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910945249.121,37178.561
+dflash,4,1,8,Down,"[20, 1, 2]",40,185.6,0,185.6,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910945789.76,37178.561
+dflash,4,1,9,O,"[20, 1, 2]",40,83.617,0,83.617,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910946173.438,37178.561
+dflash,4,1,9,Down,"[20, 1, 2]",40,178.208,0,178.208,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910947164.252,37178.561
+dflash,4,1,10,O,"[20, 1, 2]",40,81.824,0,81.824,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910947542.203,37178.561
+dflash,4,1,10,Down,"[20, 1, 2]",40,178.015,0,178.015,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910948056.922,37178.561
+dflash,4,1,11,O,"[20, 1, 2]",40,82.687,0,82.687,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910948433.113,37178.561
+dflash,4,1,11,Down,"[20, 1, 2]",40,183.839,0,183.839,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910948962.232,37178.561
+dflash,4,1,12,O,"[20, 1, 2]",40,82.561,0,82.561,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910949343.926,37178.561
+dflash,4,1,12,Down,"[20, 1, 2]",40,181.056,0,181.056,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910949868.117,37178.561
+dflash,4,1,13,O,"[20, 1, 2]",40,82.24,0,82.24,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910950248.276,37178.561
+dflash,4,1,13,Down,"[20, 1, 2]",40,181.311,0,181.311,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910950741.491,37178.561
+dflash,4,1,14,O,"[20, 1, 2]",40,82.463,0,82.463,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910951121.522,37178.561
+dflash,4,1,14,Down,"[20, 1, 2]",40,179.744,0,179.744,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910951634.384,37178.561
+dflash,4,1,15,O,"[20, 1, 2]",40,82.752,0,82.752,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910952012.687,37178.561
+dflash,4,1,15,Down,"[20, 1, 2]",40,179.968,0,179.968,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910952515.726,37178.561
+dflash,4,1,16,O,"[20, 1, 2]",40,82.304,0,82.304,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910952892.013,37178.561
+dflash,4,1,16,Down,"[20, 1, 2]",40,180.671,0,180.671,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910953389.388,37178.561
+dflash,4,1,17,O,"[20, 1, 2]",40,82.367,0,82.367,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910953768.235,37178.561
+dflash,4,1,17,Down,"[20, 1, 2]",40,178.464,0,178.464,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910954254.025,37178.561
+dflash,4,1,18,O,"[20, 1, 2]",40,83.071,0,83.071,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910954634.217,37178.561
+dflash,4,1,18,Down,"[20, 1, 2]",40,179.264,0,179.264,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910955168.871,37178.561
+dflash,4,1,19,O,"[20, 1, 2]",40,82.272,0,82.272,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910955545.51,37178.561
+dflash,4,1,19,Down,"[20, 1, 2]",40,178.303,0,178.303,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910956044.389,37178.561
+dflash,4,1,20,O,"[20, 1, 2]",40,82.463,0,82.463,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910956420.26,37178.561
+dflash,4,1,20,Down,"[20, 1, 2]",40,179.551,0,179.551,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910956951.907,37178.561
+dflash,4,1,21,O,"[20, 1, 2]",40,82.495,0,82.495,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910957330.946,37178.561
+dflash,4,1,21,Down,"[20, 1, 2]",40,179.36,0,179.36,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910957841.984,37178.561
+dflash,4,1,22,O,"[20, 1, 2]",40,82.048,0,82.048,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910958220.415,37178.561
+dflash,4,1,22,Down,"[20, 1, 2]",40,180.799,0,180.799,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910958737.406,37178.561
+dflash,4,1,23,O,"[20, 1, 2]",40,82.816,0,82.816,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910959117.533,37178.561
+dflash,4,1,23,Down,"[20, 1, 2]",40,179.52,0,179.52,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910959611.899,37178.561
+dflash,4,1,24,O,"[20, 1, 2]",40,83.585,0,83.585,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910959997.754,37178.561
+dflash,4,1,24,Down,"[20, 1, 2]",40,183.328,0,183.328,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910960501.369,37178.561
+dflash,4,1,25,O,"[20, 1, 2]",40,83.744,0,83.744,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910960891.032,37178.561
+dflash,4,1,25,Down,"[20, 1, 2]",40,184.095,0,184.095,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910961430.423,37178.561
+dflash,4,1,26,O,"[20, 1, 2]",40,83.904,0,83.904,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910961824.47,37178.561
+dflash,4,1,26,Down,"[20, 1, 2]",40,182.816,0,182.816,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910962330.708,37178.561
+dflash,4,1,27,O,"[20, 1, 2]",40,84.096,0,84.096,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910962722.227,37178.561
+dflash,4,1,27,Down,"[20, 1, 2]",40,180.416,0,180.416,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910963233.362,37178.561
+dflash,4,1,28,O,"[20, 1, 2]",40,84.703,0,84.703,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910963621.745,37178.561
+dflash,4,1,28,Down,"[20, 1, 2]",40,182.111,0,182.111,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910964145.936,37178.561
+dflash,4,1,29,O,"[20, 1, 2]",40,83.744,0,83.744,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910964536.878,37178.561
+dflash,4,1,29,Down,"[20, 1, 2]",40,181.216,0,181.216,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910965073.677,37178.561
+dflash,4,1,30,O,"[20, 1, 2]",40,90.4,0,90.4,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910965468.812,37178.561
+dflash,4,1,30,Down,"[20, 1, 2]",40,180.64,0,180.64,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910966018.154,37178.561
+dflash,4,1,31,O,"[20, 1, 2]",40,83.776,0,83.776,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910966406.665,37178.561
+dflash,4,1,31,Down,"[20, 1, 2]",40,181.728,0,181.728,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910966920.84,37178.561
+dflash,4,1,32,O,"[20, 1, 2]",40,83.68,0,83.68,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910967309.895,37178.561
+dflash,4,1,32,Down,"[20, 1, 2]",40,184.415,0,184.415,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910967802.182,37178.561
+dflash,4,1,33,O,"[20, 1, 2]",40,84.607,0,84.607,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910968193.253,37178.561
+dflash,4,1,33,Down,"[20, 1, 2]",40,182.399,0,182.399,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910968689.924,37178.561
+dflash,4,1,34,O,"[20, 1, 2]",40,779.966,0,779.966,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910969081.506,37178.561
+dflash,4,1,34,Down,"[20, 1, 2]",40,180.96,0,180.96,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910971172.029,37178.561
+dflash,4,1,35,O,"[20, 1, 2]",40,83.584,0,83.584,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910971561.084,37178.561
+dflash,4,1,35,Down,"[20, 1, 2]",40,182.943,0,182.943,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910972098.779,37178.561
+dflash,4,2,0,O,"[20, 1, 2]",40,84.192,0,84.192,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910987398.258,38841.723
+dflash,4,2,0,Down,"[20, 1, 2]",40,183.359,0,183.359,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910987949.265,38841.723
+dflash,4,2,1,O,"[20, 1, 2]",40,84.351,0,84.351,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910988344.624,38841.723
+dflash,4,2,1,Down,"[20, 1, 2]",40,185.536,0,185.536,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910988893.294,38841.723
+dflash,4,2,2,O,"[20, 1, 2]",40,83.392,0,83.392,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910989293.709,38841.723
+dflash,4,2,2,Down,"[20, 1, 2]",40,183.295,0,183.295,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910989838.7,38841.723
+dflash,4,2,3,O,"[20, 1, 2]",40,84.16,0,84.16,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910990233.771,38841.723
+dflash,4,2,3,Down,"[20, 1, 2]",40,1423.548,0,1423.548,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910991206.024,38841.723
+dflash,4,2,4,O,"[20, 1, 2]",40,84.384,0,84.384,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910992845.7,38841.723
+dflash,4,2,4,Down,"[20, 1, 2]",40,183.552,0,183.552,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910993390.402,38841.723
+dflash,4,2,5,O,"[20, 1, 2]",40,84.608,0,84.608,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910993792.417,38841.723
+dflash,4,2,5,Down,"[20, 1, 2]",40,180.672,0,180.672,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910994343.744,38841.723
+dflash,4,2,6,O,"[20, 1, 2]",40,84.16,0,84.16,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910994737.279,38841.723
+dflash,4,2,6,Down,"[20, 1, 2]",40,183.488,0,183.488,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910995281.885,38841.723
+dflash,4,2,7,O,"[20, 1, 2]",40,84.32,0,84.32,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910995678.14,38841.723
+dflash,4,2,7,Down,"[20, 1, 2]",40,184.703,0,184.703,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910996218.203,38841.723
+dflash,4,2,8,O,"[20, 1, 2]",40,84.191,0,84.191,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910996616.154,38841.723
+dflash,4,2,8,Down,"[20, 1, 2]",40,185.056,0,185.056,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910997154.232,38841.723
+dflash,4,2,9,O,"[20, 1, 2]",40,84.704,0,84.704,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910997553.495,38841.723
+dflash,4,2,9,Down,"[20, 1, 2]",40,182.4,0,182.4,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910998084.854,38841.723
+dflash,4,2,10,O,"[20, 1, 2]",40,84.032,0,84.032,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910998481.653,38841.723
+dflash,4,2,10,Down,"[20, 1, 2]",40,180.416,0,180.416,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910999042.483,38841.723
+dflash,4,2,11,O,"[20, 1, 2]",40,84.511,0,84.511,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910999434.259,38841.723
+dflash,4,2,11,Down,"[20, 1, 2]",40,183.04,0,183.04,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707910999988.593,38841.723
+dflash,4,2,12,O,"[20, 1, 2]",40,83.168,0,83.168,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911000381.072,38841.723
+dflash,4,2,12,Down,"[20, 1, 2]",40,181.407,0,181.407,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911000925.679,38841.723
+dflash,4,2,13,O,"[20, 1, 2]",40,84.128,0,84.128,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911001318.381,38841.723
+dflash,4,2,13,Down,"[20, 1, 2]",40,183.519,0,183.519,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911001866.956,38841.723
+dflash,4,2,14,O,"[20, 1, 2]",40,84.48,0,84.48,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911002260.843,38841.723
+dflash,4,2,14,Down,"[20, 1, 2]",40,181.759,0,181.759,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911002800.938,38841.723
+dflash,4,2,15,O,"[20, 1, 2]",40,83.935,0,83.935,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911003195.753,38841.723
+dflash,4,2,15,Down,"[20, 1, 2]",40,181.056,0,181.056,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911003739.655,38841.723
+dflash,4,2,16,O,"[20, 1, 2]",40,84.032,0,84.032,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911004129.894,38841.723
+dflash,4,2,16,Down,"[20, 1, 2]",40,184.799,0,184.799,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911004664.325,38841.723
+dflash,4,2,17,O,"[20, 1, 2]",40,83.936,0,83.936,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911005058.5,38841.723
+dflash,4,2,17,Down,"[20, 1, 2]",40,199.456,0,199.456,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911005615.202,38841.723
+dflash,4,2,18,O,"[20, 1, 2]",40,83.744,0,83.744,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911006031.553,38841.723
+dflash,4,2,18,Down,"[20, 1, 2]",40,182.783,0,182.783,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911006591.936,38841.723
+dflash,4,2,19,O,"[20, 1, 2]",40,83.424,0,83.424,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911007568.765,38841.723
+dflash,4,2,19,Down,"[20, 1, 2]",40,180.863,0,180.863,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911008099.196,38841.723
+dflash,4,2,20,O,"[20, 1, 2]",40,84.831,0,84.831,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911008490.875,38841.723
+dflash,4,2,20,Down,"[20, 1, 2]",40,183.744,0,183.744,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911009054.457,38841.723
+dflash,4,2,21,O,"[20, 1, 2]",40,84.16,0,84.16,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911009448.184,38841.723
+dflash,4,2,21,Down,"[20, 1, 2]",40,184.607,0,184.607,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911009981.047,38841.723
+dflash,4,2,22,O,"[20, 1, 2]",40,84.223,0,84.223,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911010376.022,38841.723
+dflash,4,2,22,Down,"[20, 1, 2]",40,184.192,0,184.192,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911010923.7,38841.723
+dflash,4,2,23,O,"[20, 1, 2]",40,83.968,0,83.968,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911011317.299,38841.723
+dflash,4,2,23,Down,"[20, 1, 2]",40,180.991,0,180.991,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911011836.85,38841.723
+dflash,4,2,24,O,"[20, 1, 2]",40,85.119,0,85.119,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911012227.921,38841.723
+dflash,4,2,24,Down,"[20, 1, 2]",40,184.288,0,184.288,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911012746.063,38841.723
+dflash,4,2,25,O,"[20, 1, 2]",40,84.255,0,84.255,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911013140.687,38841.723
+dflash,4,2,25,Down,"[20, 1, 2]",40,182.432,0,182.432,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911013691.757,38841.723
+dflash,4,2,26,O,"[20, 1, 2]",40,83.104,0,83.104,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911014086.444,38841.723
+dflash,4,2,26,Down,"[20, 1, 2]",40,183.007,0,183.007,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911014614.987,38841.723
+dflash,4,2,27,O,"[20, 1, 2]",40,83.52,0,83.52,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911015019.689,38841.723
+dflash,4,2,27,Down,"[20, 1, 2]",40,181.216,0,181.216,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911015547.208,38841.723
+dflash,4,2,28,O,"[20, 1, 2]",40,83.104,0,83.104,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911015939.463,38841.723
+dflash,4,2,28,Down,"[20, 1, 2]",40,182.24,0,182.24,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911016481.861,38841.723
+dflash,4,2,29,O,"[20, 1, 2]",40,84.159,0,84.159,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911016874.405,38841.723
+dflash,4,2,29,Down,"[20, 1, 2]",40,184.383,0,184.383,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911017421.795,38841.723
+dflash,4,2,30,O,"[20, 1, 2]",40,83.456,0,83.456,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911017815.138,38841.723
+dflash,4,2,30,Down,"[20, 1, 2]",40,180.896,0,180.896,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911018370.976,38841.723
+dflash,4,2,31,O,"[20, 1, 2]",40,84.095,0,84.095,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911018762.688,38841.723
+dflash,4,2,31,Down,"[20, 1, 2]",40,183.648,0,183.648,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911019299.262,38841.723
+dflash,4,2,32,O,"[20, 1, 2]",40,83.232,0,83.232,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911019693.213,38841.723
+dflash,4,2,32,Down,"[20, 1, 2]",40,182.272,0,182.272,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911020197.212,38841.723
+dflash,4,2,33,O,"[20, 1, 2]",40,84.0,0,84.0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911020589.883,38841.723
+dflash,4,2,33,Down,"[20, 1, 2]",40,183.967,0,183.967,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911021083.002,38841.723
+dflash,4,2,34,O,"[20, 1, 2]",40,84.031,0,84.031,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911021480.153,38841.723
+dflash,4,2,34,Down,"[20, 1, 2]",40,180.64,0,180.64,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911022000.311,38841.723
+dflash,4,2,35,O,"[20, 1, 2]",40,83.392,0,83.392,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911022393.462,38841.723
+dflash,4,2,35,Down,"[20, 1, 2]",40,182.815,0,182.815,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn,6707911022938.517,38841.723

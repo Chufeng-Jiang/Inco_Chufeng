@@ -1,0 +1,12 @@
+{
+  "activities": [
+    "CPU",
+    "GPU"
+  ],
+  "profile_by_stage": true,
+  "num_steps": 2,
+  "record_shapes": true,
+  "with_stack": false,
+  "output_dir": "/home/chufeng/Desktop/profiling/experiment/e01_RTX3080Ti-Laptop-Qwen3-4B_AR-DFlash/traces",
+  "profile_prefix": "dflash-bs3"
+}

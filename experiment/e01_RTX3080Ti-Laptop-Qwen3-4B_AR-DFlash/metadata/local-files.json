@@ -1,1 +1,20 @@
-{"scripts/commands.sh":"scripts/commands.sh","scripts/experiment.py":"scripts/experiment.py"}
+{
+  "scripts/commands.sh": "scripts/commands.sh",
+  "scripts/experiment.py": "scripts/experiment.py",
+  "scripts/benchmark.py": "scripts/benchmark.py",
+  "scripts/inputs.py": "scripts/inputs.py",
+  "scripts/test_pipeline.py": "scripts/test_pipeline.py",
+  "scripts/profiler.py": "scripts/profiler.py",
+  "scripts/projection_grid.py": "scripts/projection_grid.py",
+  "scripts/profile_matrix.py": "scripts/profile_matrix.py",
+  "scripts/counter_analysis.py": "scripts/counter_analysis.py",
+  "scripts/counters.sh": "scripts/counters.sh",
+  "scripts/counter_probe.py": "scripts/counter_probe.py",
+  "scripts/capacity.py": "scripts/capacity.py",
+  "scripts/e2e.py": "scripts/e2e.py",
+  "scripts/e2e_analysis.py": "scripts/e2e_analysis.py",
+  "archive/e2e-nonstream-pilot.py": "archive/e2e-nonstream-pilot.py",
+  "scripts/full_analysis.py": "scripts/full_analysis.py",
+  "scripts/full_counters.sh": "scripts/full_counters.sh",
+  "scripts/full_probe.py": "scripts/full_probe.py"
+}

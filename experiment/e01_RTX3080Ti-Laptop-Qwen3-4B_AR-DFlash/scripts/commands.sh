@@ -13,5 +13,10 @@ for cuda in "${CUDA_HOME:-}" "$root"/.venv/lib/python*/site-packages/nvidia/cu{1
   fi
 done
 mkdir -p logs metadata
+if [[ "$1" == profile-* ]]; then
+    umask 077
+    mkdir -p traces inference_responses tables
+    export SGLANG_PROFILE_V2=0 SGLANG_PROFILE_BY_STAGE_DECODE_MIN_BS=0 SGLANG_PROFILE_RECORD_SHAPES=1
+fi
 stamp=$(date +%Y%m%d-%H%M%S-%N)
-python -u scripts/experiment.py "$1" "$stamp" 2>&1 | tee "logs/$1-$stamp.log"
+python -B -u scripts/experiment.py "$1" "$stamp" 2>&1 | tee "logs/$1-$stamp.log"

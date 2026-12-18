@@ -1,0 +1,11 @@
+{
+  "scripts/analysis.py": "scripts/analysis.py",
+  "scripts/commands.sh": "scripts/commands.sh",
+  "scripts/scan.py": "scripts/scan.py",
+  "scripts/ncu.sh": "scripts/ncu.sh",
+  "scripts/experiment.py": "scripts/experiment.py",
+  "scripts/live.py": "scripts/live.py",
+  "scripts/verify.py": "scripts/verify.py",
+  "scripts/verify_analysis.py": "scripts/verify_analysis.py",
+  "archive/live-all-pilot.py": "archive/live-all-pilot.py"
+}

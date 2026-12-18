@@ -1,0 +1,414 @@
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2025 NVIDIA Corporation
+Version 2025.1.1.0 (build 35528883) (public-release)
+Fri Dec 18 01:38:43 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.47.03              KMD Version: 610.60        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 ...    On  |   00000000:01:00.0 Off |                  N/A |
+| N/A   69C    P8             16W /   90W |    1719MiB /  16384MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+fd8c58b44defdded3b9238fc13e06c73f59dbdd4
++ /opt/nvidia/nsight-compute/2025.1.1/ncu --profile-from-start off --graph-profiling node --clock-control none --cache-control all --metrics sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,launch__grid_size,launch__block_size,gpu__time_duration.sum,sm__throughput.avg.pct_of_peak_sustained_elapsed,dram__throughput.avg.pct_of_peak_sustained_elapsed,sm__warps_active.avg.pct_of_peak_sustained_active,sm__cycles_active.avg.pct_of_peak_sustained_elapsed,dram__bytes_read.sum,dram__bytes_write.sum,sm__cycles_elapsed.avg.per_second --export traces/boundary python -B scripts/experiment.py probe
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 783235 (/home/chufeng/.local/share/uv/python/cpython-3.12.2-linux-x86_64-gnu/bin/python3.12)
+==PROF== Connected to process 783513 (/usr/lib/wsl/lib/nvidia-smi)
+Fri Dec 18 01:38:46 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.47.03              KMD Version: 610.60        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 ...    On  |   00000000:01:00.0 Off |                  N/A |
+| N/A   68C    P8             17W /   91W |    1719MiB /  16384MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+==PROF== Disconnected from process 783513
+Chufeng 3.12.2 (main, Feb 25 2024, 04:38:01) [Clang 17.0.6 ] 2.15.0+cu132 13.2 _CudaDeviceProperties(name='NVIDIA GeForce RTX 3080 Ti Laptop GPU', major=8, minor=6, total_memory=16383MB, multi_processor_count=58, uuid=d0ad2716-9bfd-9ea0-d588-3fb4c5f6d550, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=4MB) 731
+4B QKV 1
+==PROF== Profiling "gemv2T_kernel_val" - 0: 0%....50%....100% - 7 passes
+4B QKV 2
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 1: 0%....50%....100% - 7 passes
+4B QKV 16
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 2: 0%....50%....100% - 7 passes
+4B QKV 17
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 3: 0%....50%....100% - 7 passes
+4B QKV 21
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 4: 0%....50%....100% - 7 passes
+4B QKV 22
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 5: 0%....50%....100% - 7 passes
+4B QKV 30
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 6: 0%....50%....100% - 7 passes
+4B QKV 31
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 7: 0%....50%....100% - 7 passes
+4B QKV 32
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 8: 0%....50%....100% - 7 passes
+4B QKV 33
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 9: 0%....50%....100% - 7 passes
+4B QKV 48
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 10: 0%....50%....100% - 7 passes
+4B QKV 54
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 11: 0%....50%....100% - 7 passes
+4B QKV 55
+==PROF== Profiling "Kernel2" - 12: 0%....50%....100% - 7 passes
+4B QKV 57
+==PROF== Profiling "Kernel2" - 13: 0%....50%....100% - 7 passes
+4B QKV 58
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 14: 0%....50%....100% - 7 passes
+4B QKV 63
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 15: 0%....50%....100% - 7 passes
+4B QKV 64
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 16: 0%....50%....100% - 7 passes
+4B QKV 65
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 17: 0%....50%....100% - 7 passes
+4B QKV 72
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 18: 0%....50%....100% - 7 passes
+4B QKV 73
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 19: 0%....50%....100% - 7 passes
+4B O 1
+==PROF== Profiling "Kernel2" - 20: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 21: 0%....50%....100% - 7 passes
+4B O 2
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 22: 0%....50%....100% - 7 passes
+4B O 16
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 23: 0%....50%....100% - 7 passes
+4B O 17
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 24: 0%....50%....100% - 7 passes
+4B O 31
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 25: 0%....50%....100% - 7 passes
+4B O 32
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 26: 0%....50%....100% - 7 passes
+4B O 33
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 27: 0%....50%....100% - 7 passes
+4B O 34
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 28: 0%....50%....100% - 7 passes
+4B O 35
+==PROF== Profiling "Kernel2" - 29: 0%....50%....100% - 7 passes
+4B O 48
+==PROF== Profiling "Kernel2" - 30: 0%....50%....100% - 7 passes
+4B O 56
+==PROF== Profiling "Kernel2" - 31: 0%....50%....100% - 7 passes
+4B O 57
+==PROF== Profiling "Kernel2" - 32: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 33: 0%....50%....100% - 7 passes
+4B O 63
+==PROF== Profiling "Kernel2" - 34: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 35: 0%....50%....100% - 7 passes
+4B O 64
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 36: 0%....50%....100% - 7 passes
+4B O 65
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 37: 0%....50%....100% - 7 passes
+4B O 82
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 38: 0%....50%....100% - 7 passes
+4B O 83
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 39: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 40: 0%....50%....100% - 7 passes
+4B O 90
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 41: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 42: 0%....50%....100% - 7 passes
+4B O 91
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 43: 0%....50%....100% - 7 passes
+4B GateUp 1
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 44: 0%....50%....100% - 7 passes
+4B GateUp 2
+==PROF== Profiling "Kernel2" - 45: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 46: 0%....50%....100% - 7 passes
+4B GateUp 16
+==PROF== Profiling "Kernel2" - 47: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 48: 0%....50%....100% - 7 passes
+4B GateUp 17
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 49: 0%....50%....100% - 7 passes
+4B GateUp 26
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 50: 0%....50%....100% - 7 passes
+4B GateUp 27
+==PROF== Profiling "Kernel2" - 51: 0%....50%....100% - 7 passes
+4B GateUp 31
+==PROF== Profiling "Kernel2" - 52: 0%....50%....100% - 7 passes
+4B GateUp 32
+==PROF== Profiling "Kernel2" - 53: 0%....50%....100% - 7 passes
+4B GateUp 33
+==PROF== Profiling "Kernel2" - 54: 0%....50%....100% - 7 passes
+4B GateUp 39
+==PROF== Profiling "Kernel2" - 55: 0%....50%....100% - 7 passes
+4B GateUp 40
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 56: 0%....50%....100% - 7 passes
+4B GateUp 48
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 57: 0%....50%....100% - 7 passes
+4B GateUp 64
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 58: 0%....50%....100% - 7 passes
+4B GateUp 65
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 59: 0%....50%....100% - 7 passes
+4B GateUp 94
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 60: 0%....50%....100% - 7 passes
+4B GateUp 95
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 61: 0%....50%....100% - 7 passes
+4B Down 1
+==PROF== Profiling "Kernel2" - 62: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 63: 0%....50%....100% - 7 passes
+4B Down 2
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 64: 0%....50%....100% - 7 passes
+4B Down 16
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 65: 0%....50%....100% - 7 passes
+4B Down 17
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 66: 0%....50%....100% - 7 passes
+4B Down 31
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 67: 0%....50%....100% - 7 passes
+4B Down 32
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 68: 0%....50%....100% - 7 passes
+4B Down 33
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 69: 0%....50%....100% - 7 passes
+4B Down 34
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 70: 0%....50%....100% - 7 passes
+4B Down 35
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 71: 0%....50%....100% - 7 passes
+4B Down 48
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 72: 0%....50%....100% - 7 passes
+4B Down 56
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 73: 0%....50%....100% - 7 passes
+4B Down 57
+==PROF== Profiling "Kernel2" - 74: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 75: 0%....50%....100% - 7 passes
+4B Down 63
+==PROF== Profiling "Kernel2" - 76: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 77: 0%....50%....100% - 7 passes
+4B Down 64
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 78: 0%....50%....100% - 7 passes
+4B Down 65
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 79: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 80: 0%....50%....100% - 7 passes
+4B Down 82
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 81: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 82: 0%....50%....100% - 7 passes
+4B Down 83
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 83: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 84: 0%....50%....100% - 7 passes
+4B LMHead 1
+==PROF== Profiling "gemv2T_kernel_val" - 85: 0%....50%....100% - 7 passes
+4B LMHead 2
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 86: 0%....50%....100% - 7 passes
+4B LMHead 16
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 87: 0%....50%....100% - 7 passes
+4B LMHead 17
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 88: 0%....50%....100% - 7 passes
+4B LMHead 31
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 89: 0%....50%....100% - 7 passes
+4B LMHead 32
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 90: 0%....50%....100% - 7 passes
+4B LMHead 33
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 91: 0%....50%....100% - 7 passes
+4B LMHead 48
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 92: 0%....50%....100% - 7 passes
+4B LMHead 64
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 93: 0%....50%....100% - 7 passes
+4B LMHead 65
+==PROF== Profiling "Kernel2" - 94: 0%....50%....100% - 7 passes
+8B QKV 1
+==PROF== Profiling "Kernel2" - 95: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 96: 0%....50%....100% - 7 passes
+8B QKV 2
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 97: 0%....50%....100% - 7 passes
+8B QKV 16
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 98: 0%....50%....100% - 7 passes
+8B QKV 17
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 99: 0%....50%....100% - 7 passes
+8B QKV 21
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 100: 0%....50%....100% - 7 passes
+8B QKV 22
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 101: 0%....50%....100% - 7 passes
+8B QKV 23
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 102: 0%....50%....100% - 7 passes
+8B QKV 24
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 103: 0%....50%....100% - 7 passes
+8B QKV 30
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 104: 0%....50%....100% - 7 passes
+8B QKV 31
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 105: 0%....50%....100% - 7 passes
+8B QKV 32
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 106: 0%....50%....100% - 7 passes
+8B QKV 33
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 107: 0%....50%....100% - 7 passes
+8B QKV 48
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 108: 0%....50%....100% - 7 passes
+8B QKV 54
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 109: 0%....50%....100% - 7 passes
+8B QKV 55
+==PROF== Profiling "Kernel2" - 110: 0%....50%....100% - 7 passes
+8B QKV 57
+==PROF== Profiling "Kernel2" - 111: 0%....50%....100% - 7 passes
+8B QKV 58
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 112: 0%....50%....100% - 7 passes
+8B QKV 63
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 113: 0%....50%....100% - 7 passes
+8B QKV 64
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 114: 0%....50%....100% - 7 passes
+8B QKV 65
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 115: 0%....50%....100% - 7 passes
+8B QKV 86
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 116: 0%....50%....100% - 7 passes
+8B QKV 87
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 117: 0%....50%....100% - 7 passes
+8B QKV 98
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 118: 0%....50%....100% - 7 passes
+8B QKV 99
+==PROF== Profiling "Kernel2" - 119: 0%....50%....100% - 7 passes
+8B O 1
+==PROF== Profiling "Kernel2" - 120: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 121: 0%....50%....100% - 7 passes
+8B O 2
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 122: 0%....50%....100% - 7 passes
+8B O 5
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 123: 0%....50%....100% - 7 passes
+8B O 6
+==PROF== Profiling "Kernel2" - 124: 0%....50%....100% - 7 passes
+8B O 16
+==PROF== Profiling "Kernel2" - 125: 0%....50%....100% - 7 passes
+8B O 17
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 126: 0%....50%....100% - 7 passes
+8B O 31
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 127: 0%....50%....100% - 7 passes
+8B O 32
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 128: 0%....50%....100% - 7 passes
+8B O 33
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 129: 0%....50%....100% - 7 passes
+8B O 34
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 130: 0%....50%....100% - 7 passes
+8B O 35
+==PROF== Profiling "Kernel2" - 131: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 132: 0%....50%....100% - 7 passes
+8B O 48
+==PROF== Profiling "Kernel2" - 133: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 134: 0%....50%....100% - 7 passes
+8B O 56
+==PROF== Profiling "Kernel2" - 135: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 136: 0%....50%....100% - 7 passes
+8B O 57
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 137: 0%....50%....100% - 7 passes
+8B O 64
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 138: 0%....50%....100% - 7 passes
+8B O 65
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 139: 0%....50%....100% - 7 passes
+8B O 66
+==PROF== Profiling "Kernel2" - 140: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 141: 0%....50%....100% - 7 passes
+8B O 82
+==PROF== Profiling "Kernel2" - 142: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 143: 0%....50%....100% - 7 passes
+8B O 83
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 144: 0%....50%....100% - 7 passes
+8B GateUp 16
+==PROF== Profiling "Kernel2" - 145: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 146: 0%....50%....100% - 7 passes
+8B GateUp 17
+==PROF== Profiling "Kernel2" - 147: 0%....50%....100% - 7 passes
+8B GateUp 29
+==PROF== Profiling "Kernel2" - 148: 0%....50%....100% - 7 passes
+8B GateUp 30
+==PROF== Profiling "Kernel2" - 149: 0%....50%....100% - 7 passes
+8B GateUp 31
+==PROF== Profiling "Kernel2" - 150: 0%....50%....100% - 7 passes
+8B GateUp 32
+==PROF== Profiling "Kernel2" - 151: 0%....50%....100% - 7 passes
+8B GateUp 33
+==PROF== Profiling "Kernel2" - 152: 0%....50%....100% - 7 passes
+8B GateUp 48
+==PROF== Profiling "Kernel2" - 153: 0%....50%....100% - 7 passes
+8B GateUp 64
+==PROF== Profiling "Kernel2" - 154: 0%....50%....100% - 7 passes
+8B GateUp 65
+==PROF== Profiling "Kernel2" - 155: 0%....50%....100% - 7 passes
+8B GateUp 77
+==PROF== Profiling "Kernel2" - 156: 0%....50%....100% - 7 passes
+8B GateUp 78
+==PROF== Profiling "Kernel2" - 157: 0%....50%....100% - 7 passes
+8B GateUp 87
+==PROF== Profiling "Kernel2" - 158: 0%....50%....100% - 7 passes
+8B GateUp 88
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 159: 0%....50%....100% - 7 passes
+8B Down 1
+==PROF== Profiling "kernel" - 160: 0%....50%....100% - 7 passes
+8B Down 2
+==PROF== Profiling "Kernel2" - 161: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 162: 0%....50%....100% - 7 passes
+8B Down 16
+==PROF== Profiling "Kernel2" - 163: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 164: 0%....50%....100% - 7 passes
+8B Down 17
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 165: 0%....50%....100% - 7 passes
+8B Down 31
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 166: 0%....50%....100% - 7 passes
+8B Down 32
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 167: 0%....50%....100% - 7 passes
+8B Down 33
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 168: 0%....50%....100% - 7 passes
+8B Down 34
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 169: 0%....50%....100% - 7 passes
+8B Down 35
+==PROF== Profiling "Kernel2" - 170: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 171: 0%....50%....100% - 7 passes
+8B Down 48
+==PROF== Profiling "Kernel2" - 172: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 173: 0%....50%....100% - 7 passes
+8B Down 56
+==PROF== Profiling "Kernel2" - 174: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 175: 0%....50%....100% - 7 passes
+8B Down 57
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 176: 0%....50%....100% - 7 passes
+8B Down 64
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 177: 0%....50%....100% - 7 passes
+8B Down 65
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 178: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 179: 0%....50%....100% - 7 passes
+8B Down 66
+==PROF== Profiling "Kernel2" - 180: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 181: 0%....50%....100% - 7 passes
+8B Down 82
+==PROF== Profiling "Kernel2" - 182: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 183: 0%....50%....100% - 7 passes
+8B Down 83
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 184: 0%....50%....100% - 7 passes
+8B LMHead 1
+==PROF== Profiling "kernel" - 185: 0%....50%....100% - 7 passes
+8B LMHead 2
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 186: 0%....50%....100% - 7 passes
+8B LMHead 16
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 187: 0%....50%....100% - 7 passes
+8B LMHead 17
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 188: 0%....50%....100% - 7 passes
+8B LMHead 31
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 189: 0%....50%....100% - 7 passes
+8B LMHead 32
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 190: 0%....50%....100% - 7 passes
+8B LMHead 33
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 191: 0%....50%....100% - 7 passes
+8B LMHead 48
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 192: 0%....50%....100% - 7 passes
+8B LMHead 64
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 193: 0%....50%....100% - 7 passes
+8B LMHead 65
+==PROF== Profiling "Kernel2" - 194: 0%....50%....100% - 7 passes
+==PROF== Disconnected from process 783235
+==PROF== Report: /home/chufeng/Desktop/profiling/experiment/e02_RTX3080Ti-Laptop-MultiModel_GEMM-M1-128/traces/boundary.ncu-rep
++ /opt/nvidia/nsight-compute/2025.1.1/ncu --import traces/boundary.ncu-rep --page raw --csv --print-units base

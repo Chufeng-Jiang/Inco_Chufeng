@@ -1,0 +1,6 @@
+['ar', 1, 0, 1.881754, 4.18994, 6.071694, 21.299862, 28.506]
+['ar', 2, 0, 1.902522, 4.218074, 6.120596, 20.918378, 29.259]
+['dflash', 1, 72, 2.10249, 5.087102, 7.189592, 23.895784, 30.087]
+['dflash', 2, 72, 2.134549, 4.685048, 6.819597, 24.446912, 27.896]
+/home/chufeng/Desktop/profiling/experiment/e01_RTX3080Ti-Laptop-Qwen3-4B_AR-DFlash/tables/projection-layers.csv 288 rows
+/home/chufeng/Desktop/profiling/experiment/e01_RTX3080Ti-Laptop-Qwen3-4B_AR-DFlash/tables/projection-rounds.csv 4 rows

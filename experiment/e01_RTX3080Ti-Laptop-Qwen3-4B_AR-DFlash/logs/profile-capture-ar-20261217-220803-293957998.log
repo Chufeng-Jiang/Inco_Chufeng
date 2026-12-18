@@ -1,0 +1,5 @@
+Start profiling.
+
+ar capture {'prompt_tokens': 512, 'completion_tokens': 128, 'cached_tokens': 0}
+traces/ar-1797563283.370846-TP-0-DECODE.trace.json.gz
+traces/ar-1797563283.370846-TP-0-EXTEND.trace.json.gz

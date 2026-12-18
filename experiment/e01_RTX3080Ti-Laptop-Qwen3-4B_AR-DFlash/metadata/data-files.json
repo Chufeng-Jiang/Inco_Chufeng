@@ -4,5 +4,19 @@
   "prompt": {
     "path": "data/prompts/explain-gpu-en.txt",
     "sha256": "bcd72d7681981e8d20b5c0335c2dd1089640c968b8ddee39e136e1934ec193cb"
-  }
+  },
+  "benchmark_prompt": {
+    "path": "data/prompts/qwen3-4b-field-notes.json",
+    "sha256": "f8418e3e8af178afc68a217e91636caf9465ec13d569a6198ffa48575dacfc10"
+  },
+  "benchmark_texts": [
+    {
+      "path": "data/prompts/field-notes-a.txt",
+      "sha256": "fa87301763d48bb9cce1a6732c13eb777e5e73fe36cfdd9a05dccc4f42641d51"
+    },
+    {
+      "path": "data/prompts/field-notes-b.txt",
+      "sha256": "ca08bfc42c32541b31e209bb5008bd8885f47cc751f076bcb30d8edfb25e7cdc"
+    }
+  ]
 }

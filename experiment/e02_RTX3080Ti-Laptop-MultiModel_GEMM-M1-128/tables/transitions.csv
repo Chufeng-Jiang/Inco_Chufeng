@@ -1,0 +1,98 @@
+model,op,M,K,N,us,p25,p75,change_pct,dispatch_change,tflops,effective_GBs,blocks,grid,block,reductions,kernel
+4B,QKV,2,2560,6144,88.064,87.04,89.088,6.17,1,0.7144,357.605,96,"[96, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn
+4B,QKV,17,2560,6144,87.04,87.04,87.04,-2.3,1,6.144,364.812,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+4B,QKV,22,2560,6144,89.088,88.064,89.088,2.35,1,7.7683,357.402,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn
+4B,QKV,31,2560,6144,87.04,86.016,87.04,-2.3,1,11.2038,367.612,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+4B,QKV,55,2560,6144,87.04,87.04,88.064,-1.16,1,19.8776,372.412,48,"[8, 6, 1]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_128x64_64x3_tn_align2>(cutlass_80_tensorop_bf16_s16816gemm_bf16_128x64_64x3_tn_align2::Params)
+4B,QKV,58,2560,6144,88.064,87.04,88.064,0.0,1,20.7181,368.674,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+4B,QKV,64,2560,6144,89.088,88.064,89.088,1.16,1,22.5986,365.609,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn
+4B,QKV,65,2560,6144,131.072,131.072,131.072,47.13,1,15.6,248.633,96,"[96, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x128_ldg8_f2f_stages_32x6_tn
+4B,QKV,73,2560,6144,131.072,131.072,131.072,-0.0,1,17.52,249.695,96,"[48, 2, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn
+4B,O,2,4096,2560,68.832,68.384,72.928,-0.19,1,0.6094,305.064,40,"[40, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn
+4B,O,17,4096,2560,92.736,92.64,92.8,35.61,1,3.8444,228.582,20,"[20, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn
+4B,O,35,4096,2560,68.16,67.392,68.704,-26.42,1,10.7688,314.516,40,"[8, 5, 1]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_64x64_64x6_tn_align8::Params)
+4B,O,57,4096,2560,78.72,78.304,79.584,14.95,1,15.1852,276.046,48,"[8, 2, 3]","[128, 1, 1]",1,void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_s16816gemm_bf16_256x64_32x4_tn_align8::Params)
+4B,O,64,4096,2560,70.944,70.848,71.488,-11.46,1,18.9188,307.616,40,"[20, 1, 2]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+4B,O,65,4096,2560,100.16,99.968,101.312,41.18,1,13.6097,218.019,80,"[20, 2, 2]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+4B,O,83,4096,2560,89.056,88.928,91.392,-11.31,1,19.5454,247.894,50,"[10, 1, 5]","[256, 1, 1]",1,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+4B,O,91,4096,2560,93.696,93.536,93.728,5.67,1,20.3681,236.754,40,"[20, 2, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn
+4B,GateUp,2,2560,19456,271.296,267.872,285.248,10.53,1,0.7344,367.506,320,"[8, 10, 4]","[128, 1, 1]",1,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params)
+4B,GateUp,17,2560,19456,279.904,274.88,281.6,0.48,1,6.0501,358.563,152,"[152, 1, 1]","[64, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_tn
+4B,GateUp,27,2560,19456,265.28,263.936,267.744,-3.85,1,10.1387,379.989,456,"[8, 19, 3]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x64_32x6_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x64_32x6_tn_align8::Params)
+4B,GateUp,40,2560,19456,312.992,310.528,325.056,16.12,1,12.7306,323.893,76,"[76, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x64_ldg8_f2f_tn
+4B,GateUp,65,2560,19456,340.864,312.672,394.272,-3.27,1,18.9957,300.638,152,"[152, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x128_ldg8_f2f_stages_32x5_tn
+4B,Down,2,9728,2560,180.608,175.712,182.304,3.85,1,0.5516,276.048,40,"[40, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn
+4B,Down,17,9728,2560,220.192,220.16,220.672,23.69,1,3.8454,228.097,20,"[20, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn
+4B,Down,35,9728,2560,187.072,185.28,187.552,-15.29,1,9.3186,270.845,520,"[20, 1, 26]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn
+4B,Down,57,9728,2560,189.28,187.808,192.256,-0.74,1,14.999,270.542,48,"[8, 2, 3]","[128, 1, 1]",1,void cutlass::Kernel2<cutlass_80_tensorop_s16816gemm_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_s16816gemm_bf16_256x64_32x4_tn_align8::Params)
+4B,Down,64,9728,2560,184.448,184.192,184.64,-3.87,1,17.2822,278.562,40,"[20, 1, 2]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+4B,Down,65,9728,2560,288.288,286.432,290.144,56.3,1,11.23,178.311,70,"[10, 1, 7]","[256, 1, 1]",1,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+4B,Down,83,9728,2560,200.384,198.56,204.512,-32.46,1,20.6304,258.739,50,"[10, 1, 5]","[256, 1, 1]",1,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+4B,LMHead,2,2560,151936,2092.864,1881.92,2095.84,1.0,1,0.7434,371.993,2374,"[2374, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x64_ldg8_f2f_stages_64x6_tn
+4B,LMHead,17,2560,151936,1949.472,1902.5919,2136.704,-1.36,1,6.7836,401.732,1187,"[1187, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn
+4B,LMHead,65,2560,151936,3719.9359,3048.2881,3777.2479,90.3,1,13.5928,214.519,600,"[8, 75, 1]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+4B,LMHead,70,2560,151936,3612.288,3033.1521,3749.0239,20.1,0,15.0746,221.339,600,"[8, 75, 1]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+4B,LMHead,72,2560,151936,3666.2719,3009.088,3776.576,20.25,0,15.277,218.249,600,"[8, 75, 1]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+4B,LMHead,88,2560,151936,3671.7119,3049.5999,3837.024,20.82,0,18.6442,219.272,600,"[8, 75, 1]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+4B,LMHead,101,2560,151936,3668.0961,3017.024,3898.304,20.11,0,21.4196,220.583,600,"[8, 75, 1]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+4B,LMHead,109,2560,151936,3744.704,3036.1919,3811.8401,22.58,0,22.6433,216.731,600,"[8, 75, 1]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+4B,LMHead,125,2560,151936,3754.2081,3047.2319,3824.544,23.17,0,25.9013,217.499,600,"[8, 75, 1]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+8B,QKV,2,4096,6144,149.696,134.24,150.624,2.23,1,0.6725,336.499,96,"[96, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x6_tn
+8B,QKV,17,4096,6144,150.24,132.288,150.24,1.27,1,5.6951,337.326,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+8B,QKV,22,4096,6144,148.48,130.88,149.024,-1.67,1,7.4575,342.014,96,"[96, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+8B,QKV,24,4096,6144,149.728,133.408,150.176,0.17,1,8.0677,339.437,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn
+8B,QKV,31,4096,6144,150.624,133.824,152.128,-0.57,1,10.3588,338.369,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+8B,QKV,55,4096,6144,149.856,134.88,150.784,-0.11,1,18.4727,343.383,48,"[8, 6, 1]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_128x64_64x3_tn_align2>(cutlass_80_tensorop_bf16_s16816gemm_bf16_128x64_64x3_tn_align2::Params)
+8B,QKV,58,4096,6144,149.856,138.688,150.592,-0.34,1,19.4803,343.793,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+8B,QKV,64,4096,6144,145.632,130.24,147.84,-2.92,1,22.1189,354.609,48,"[48, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn
+8B,QKV,65,4096,6144,174.176,172.16,174.912,19.6,1,18.7831,296.613,96,"[96, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x128_ldg8_f2f_stages_32x6_tn
+8B,QKV,87,4096,6144,177.632,176.832,178.688,0.36,1,24.6513,293.378,96,"[48, 2, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn
+8B,QKV,99,4096,6144,170.656,169.536,171.84,-4.43,1,29.1981,306.811,48,"[8, 3, 2]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+8B,O,2,4096,4096,151.232,150.08,153.824,17.18,1,0.4437,222.091,128,"[64, 1, 2]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x64_ldg8_f2f_stages_64x5_tn
+8B,O,6,4096,4096,124.288,124.16,124.768,-18.04,1,1.6198,270.764,256,"[8, 32, 1]","[32, 1, 1]",0,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x2_tn_align8::Params)
+8B,O,17,4096,4096,137.728,137.472,138.816,9.54,1,4.1417,245.651,32,"[32, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn
+8B,O,35,4096,4096,140.736,138.464,141.824,0.99,1,8.3447,242.496,48,"[8, 2, 3]","[128, 1, 1]",1,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_256x64_32x4_tn_align2>(cutlass_80_tensorop_bf16_s16816gemm_bf16_256x64_32x4_tn_align2::Params)
+8B,O,57,4096,4096,137.376,136.768,139.808,-3.66,1,13.9224,251.051,32,"[32, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+8B,O,65,4096,4096,283.392,282.208,284.864,105.95,1,7.6962,122.161,128,"[64, 2, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x64_sliced1x2_ldg8_f2f_stages_64x5_tn
+8B,O,66,4096,4096,196.416,196.064,196.736,-30.69,1,11.275,176.339,48,"[8, 2, 3]","[256, 1, 1]",1,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+8B,O,83,4096,4096,204.768,204.736,205.088,3.54,1,13.6008,170.507,48,"[16, 1, 3]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,17,4096,24576,480.736,472.032,487.488,-4.26,1,7.1194,420.816,768,"[8, 96, 1]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align8>(cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_32x32_128x2_tn_align8::Params)
+8B,GateUp,30,4096,24576,525.312,494.56,539.808,7.56,1,11.4975,386.526,96,"[8, 12, 1]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params)
+8B,GateUp,65,4096,24576,841.408,637.216,874.24,62.54,1,15.5528,243.703,576,"[8, 24, 3]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8::Params)
+8B,GateUp,68,4096,24576,838.752,761.376,884.8,27.29,0,16.3221,244.68,576,"[8, 24, 3]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8::Params)
+8B,GateUp,69,4096,24576,613.056,609.312,867.008,-26.91,0,22.6595,334.852,576,"[8, 24, 3]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8::Params)
+8B,GateUp,70,4096,24576,832.864,663.52,875.072,35.85,0,16.921,246.548,576,"[8, 24, 3]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8::Params)
+8B,GateUp,71,4096,24576,615.296,614.624,873.696,-26.12,0,23.2314,333.82,576,"[8, 24, 3]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8::Params)
+8B,GateUp,72,4096,24576,774.048,616.416,822.592,25.8,0,18.7269,265.43,576,"[8, 24, 3]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8::Params)
+8B,GateUp,75,4096,24576,861.856,762.24,875.104,22.92,0,17.5197,238.587,576,"[8, 24, 3]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8::Params)
+8B,GateUp,77,4096,24576,623.488,616.544,688.448,-24.12,0,24.8636,329.986,576,"[8, 24, 3]","[128, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_128x128_32x4_tn_align8::Params)
+8B,GateUp,78,4096,24576,662.4,624.64,760.384,6.24,1,23.7069,310.688,288,"[8, 12, 3]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+8B,GateUp,83,4096,24576,761.536,614.368,866.208,21.65,0,21.9426,270.619,288,"[8, 12, 3]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+8B,GateUp,86,4096,24576,629.504,607.872,806.784,-21.71,0,27.5043,327.652,288,"[8, 12, 3]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+8B,GateUp,88,4096,24576,905.536,694.56,945.088,48.71,1,19.5649,227.901,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,90,4096,24576,638.528,637.632,976.448,-29.43,0,28.3768,323.381,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,94,4096,24576,904.832,682.656,983.616,27.81,0,20.9152,228.459,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,98,4096,24576,643.008,640.48,956.96,-29.02,0,30.6839,321.841,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,99,4096,24576,958.432,641.28,977.6,49.05,0,20.7958,215.982,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,101,4096,24576,644.48,640.256,957.728,-23.01,0,31.551,321.373,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,102,4096,24576,850.304,681.696,928.64,31.94,0,24.1506,243.649,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,106,4096,24576,904.096,644.736,927.104,31.62,0,23.6044,229.406,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,108,4096,24576,647.84,643.136,768.48,-31.54,0,33.5627,320.326,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,109,4096,24576,906.304,683.712,934.848,39.9,0,24.2133,229.037,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,110,4096,24576,711.008,644.928,965.472,-21.55,0,31.1472,292.028,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,115,4096,24576,935.264,906.176,958.752,21.41,0,24.7551,222.313,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,117,4096,24576,650.752,647.84,909.472,-28.27,0,36.1969,319.685,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,118,4096,24576,906.784,841.248,930.528,39.34,0,26.1987,229.485,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,120,4096,24576,711.136,652.256,852.928,-21.62,0,33.9727,292.782,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,125,4096,24576,929.984,717.504,949.92,30.07,0,27.0605,224.192,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,GateUp,128,4096,24576,654.048,652.672,769.696,-29.24,0,39.4005,319.039,96,"[96, 1, 1]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,Down,2,12288,4096,307.008,292.32,308.416,24.89,1,0.6558,328.098,192,"[8, 2, 12]","[128, 1, 1]",1,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x64_32x4_tn_align8::Params)
+8B,Down,17,12288,4096,251.936,245.824,284.16,-10.72,1,6.7925,401.77,32,"[32, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x4_tn
+8B,Down,35,12288,4096,258.144,256.096,296.128,3.97,1,13.6483,394.393,48,"[8, 2, 3]","[128, 1, 1]",1,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_bf16_256x64_32x4_tn_align2>(cutlass_80_tensorop_bf16_s16816gemm_bf16_256x64_32x4_tn_align2::Params)
+8B,Down,57,12288,4096,301.792,264.8,306.016,15.76,1,19.0125,339.741,32,"[32, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_64x3_tn
+8B,Down,65,12288,4096,332.256,318.496,400.352,25.46,1,19.693,309.38,48,"[16, 1, 3]","[256, 1, 1]",1,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,Down,66,12288,4096,321.728,320.16,401.28,-3.17,1,20.6503,319.605,48,"[8, 2, 3]","[256, 1, 1]",1,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)
+8B,Down,83,12288,4096,386.656,377.728,462.848,18.96,1,21.6085,267.377,128,"[16, 1, 8]","[256, 1, 1]",0,ampere_bf16_s16816gemm_bf16_256x128_ldg8_f2f_stages_32x3_tn
+8B,LMHead,2,4096,151936,3332.9921,3317.9841,3352.16,1.12,1,0.7469,373.623,2374,"[2374, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_64x64_ldg8_f2f_stages_64x6_tn
+8B,LMHead,17,4096,151936,3409.5039,3401.088,3412.1921,0.47,1,6.206,366.612,1187,"[1187, 1, 1]","[128, 1, 1]",0,ampere_bf16_s16816gemm_bf16_128x64_ldg8_f2f_stages_32x6_tn
+8B,LMHead,65,4096,151936,4842.2718,4810.2722,4899.7121,37.78,1,16.7076,261.229,600,"[8, 75, 1]","[256, 1, 1]",0,void cutlass::Kernel2<cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8>(cutlass_80_tensorop_bf16_s16816gemm_relu_bf16_256x128_32x3_tn_align8::Params)

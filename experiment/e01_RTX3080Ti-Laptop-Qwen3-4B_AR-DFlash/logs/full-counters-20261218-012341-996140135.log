@@ -1,0 +1,118 @@
+NVIDIA (R) Nsight Compute Command Line Profiler
+Copyright (c) 2018-2025 NVIDIA Corporation
+Version 2025.1.1.0 (build 35528883) (public-release)
+Fri Dec 18 01:23:42 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.47.03              KMD Version: 610.60        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 ...    On  |   00000000:01:00.0  On |                  N/A |
+| N/A   72C    P8             19W /   95W |    2498MiB /  16384MiB |      5%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+fd8c58b44defdded3b9238fc13e06c73f59dbdd4
++ /opt/nvidia/nsight-compute/2025.1.1/ncu --profile-from-start off --graph-profiling node --clock-control none --cache-control all --metrics sm__pipe_tensor_cycles_active.avg.pct_of_peak_sustained_elapsed,launch__grid_size,launch__block_size,gpu__time_duration.sum,sm__throughput.avg.pct_of_peak_sustained_elapsed,dram__throughput.avg.pct_of_peak_sustained_elapsed,sm__warps_active.avg.pct_of_peak_sustained_active,sm__cycles_active.avg.pct_of_peak_sustained_elapsed,dram__bytes_read.sum,dram__bytes_write.sum,sm__cycles_elapsed.avg.per_second --export traces/full-gemm python -B scripts/full_probe.py
+==WARNING== Note: Running with unmodified GPU clocks. If not controlled otherwise, profiling results may be inconsistent.
+==PROF== Connected to process 761280 (/home/chufeng/.local/share/uv/python/cpython-3.12.2-linux-x86_64-gnu/bin/python3.12)
+Chufeng 2.15.0+cu132 13.2 _CudaDeviceProperties(name='NVIDIA GeForce RTX 3080 Ti Laptop GPU', major=8, minor=6, total_memory=16383MB, multi_processor_count=58, uuid=d0ad2716-9bfd-9ea0-d588-3fb4c5f6d550, pci_bus_id=1, pci_device_id=0, pci_domain_id=0, L2_cache_size=4MB)
+model-00001-of-00003.safetensors 328a91d3122359d5547f9d79521205bc0a46e1f79a792dfe650e99fc2d651223
+1 QKV
+==PROF== Profiling "gemv2T_kernel_val" - 0: 0%....50%....100% - 7 passes
+1 O
+==PROF== Profiling "Kernel2" - 1: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 2: 0%....50%....100% - 7 passes
+1 GateUp
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 3: 0%....50%....100% - 7 passes
+1 Down
+==PROF== Profiling "Kernel2" - 4: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 5: 0%....50%....100% - 7 passes
+1 LMHead
+==PROF== Profiling "gemv2T_kernel_val" - 6: 0%....50%....100% - 7 passes
+2 QKV
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 7: 0%....50%....100% - 7 passes
+2 O
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 8: 0%....50%....100% - 7 passes
+2 GateUp
+==PROF== Profiling "Kernel2" - 9: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 10: 0%....50%....100% - 7 passes
+2 Down
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 11: 0%....50%....100% - 7 passes
+2 LMHead
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 12: 0%....50%....100% - 7 passes
+3 QKV
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 13: 0%....50%....100% - 7 passes
+3 O
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 14: 0%....50%....100% - 7 passes
+3 GateUp
+==PROF== Profiling "Kernel2" - 15: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 16: 0%....50%....100% - 7 passes
+3 Down
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 17: 0%....50%....100% - 7 passes
+3 LMHead
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 18: 0%....50%....100% - 7 passes
+4 QKV
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 19: 0%....50%....100% - 7 passes
+4 O
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 20: 0%....50%....100% - 7 passes
+4 GateUp
+==PROF== Profiling "Kernel2" - 21: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 22: 0%....50%....100% - 7 passes
+4 Down
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 23: 0%....50%....100% - 7 passes
+4 LMHead
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 24: 0%....50%....100% - 7 passes
+16 QKV
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 25: 0%....50%....100% - 7 passes
+16 O
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 26: 0%....50%....100% - 7 passes
+16 GateUp
+==PROF== Profiling "Kernel2" - 27: 0%....50%....100% - 7 passes
+==PROF== Profiling "splitKreduce_kernel" - 28: 0%....50%....100% - 7 passes
+16 Down
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 29: 0%....50%....100% - 7 passes
+16 LMHead
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_6..." - 30: 0%....50%....100% - 7 passes
+32 QKV
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 31: 0%....50%....100% - 7 passes
+32 O
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 32: 0%....50%....100% - 7 passes
+32 GateUp
+==PROF== Profiling "Kernel2" - 33: 0%....50%....100% - 7 passes
+32 Down
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 34: 0%....50%....100% - 7 passes
+32 LMHead
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 35: 0%....50%....100% - 7 passes
+48 QKV
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 36: 0%....50%....100% - 7 passes
+48 O
+==PROF== Profiling "Kernel2" - 37: 0%....50%....100% - 7 passes
+48 GateUp
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 38: 0%....50%....100% - 7 passes
+48 Down
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 39: 0%....50%....100% - 7 passes
+48 LMHead
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 40: 0%....50%....100% - 7 passes
+64 QKV
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 41: 0%....50%....100% - 7 passes
+64 O
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 42: 0%....50%....100% - 7 passes
+64 GateUp
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_2..." - 43: 0%....50%....100% - 7 passes
+64 Down
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 44: 0%....50%....100% - 7 passes
+64 LMHead
+==PROF== Profiling "ampere_bf16_s16816gemm_bf16_1..." - 45: 0%....50%....100% - 7 passes
+==PROF== Disconnected from process 761280
+==PROF== Report: /home/chufeng/Desktop/profiling/experiment/e01_RTX3080Ti-Laptop-Qwen3-4B_AR-DFlash/traces/full-gemm.ncu-rep
++ /opt/nvidia/nsight-compute/2025.1.1/ncu --import traces/full-gemm.ncu-rep --page raw --csv --print-units base

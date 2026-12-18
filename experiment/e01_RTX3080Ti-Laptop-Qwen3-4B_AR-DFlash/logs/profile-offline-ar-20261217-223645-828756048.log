@@ -1,0 +1,2 @@
+ar EXTEND {'cpu_op': 1375, 'cuda_runtime': 409, 'kernel': 468}
+ar DECODE {'cpu_op': 276, 'cuda_runtime': 116, 'kernel': 1049}

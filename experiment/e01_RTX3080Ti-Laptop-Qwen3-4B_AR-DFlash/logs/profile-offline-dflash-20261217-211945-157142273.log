@@ -1,0 +1,2 @@
+dflash EXTEND {'cpu_op': 1507, 'cuda_runtime': 443, 'kernel': 490}
+dflash DECODE {'cpu_op': 704, 'cuda_runtime': 207, 'kernel': 1302}

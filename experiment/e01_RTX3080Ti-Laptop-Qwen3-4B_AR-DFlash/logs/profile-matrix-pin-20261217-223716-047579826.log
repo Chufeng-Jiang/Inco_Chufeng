@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/home/chufeng/Desktop/profiling/experiment/e01_RTX3080Ti-Laptop-Qwen3-4B_AR-DFlash/scripts/experiment.py", line 206, in <module>
+    main(*sys.argv[1:])
+  File "/home/chufeng/Desktop/profiling/experiment/e01_RTX3080Ti-Laptop-Qwen3-4B_AR-DFlash/scripts/experiment.py", line 143, in main
+    return profile_matrix.pin()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "/home/chufeng/Desktop/profiling/experiment/e01_RTX3080Ti-Laptop-Qwen3-4B_AR-DFlash/scripts/profile_matrix.py", line 66, in pin
+    check(len(files)==1,files)
+  File "/home/chufeng/Desktop/profiling/experiment/e01_RTX3080Ti-Laptop-Qwen3-4B_AR-DFlash/scripts/profile_matrix.py", line 7, in check
+    raise ValueError(msg)
+ValueError: []

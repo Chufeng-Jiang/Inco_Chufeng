@@ -1,0 +1,1 @@
+dflash warmup {'prompt_tokens': 512, 'completion_tokens': 128, 'cached_tokens': 0, 'spec_verify_ct': 54, 'spec_accept_length': 2.3703703703703702}
